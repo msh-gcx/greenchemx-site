@@ -698,6 +698,7 @@ p {
   align-items: center;
   min-height: 2.75rem;
   padding: 0.5rem 0.75rem;
+  white-space: nowrap;
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--fg-muted);
@@ -881,7 +882,7 @@ p {
   line-height: 1.5;
 }
 
-@media (max-width: 63.999rem) {
+@media (max-width: 79.999rem) {
   /* Below the nav breakpoint the drawer carries this content instead. */
   .megamenu {
     display: none !important;
@@ -940,13 +941,16 @@ p {
   display: inline-flex;
 }
 
-@media (min-width: 64rem) {
-  .nav__links {
-    display: flex;
-  }
-
+@media (min-width: 40rem) {
   .nav__cta {
     display: inline-flex;
+  }
+}
+
+/* The full menu needs about 76rem; keep 80rem in step with main.js. */
+@media (min-width: 80rem) {
+  .nav__links {
+    display: flex;
   }
 
   .nav__toggle {

@@ -111,7 +111,7 @@
     });
 
     // Leaving the mobile breakpoint with the drawer open would trap the page.
-    window.matchMedia('(min-width: 64rem)').addEventListener('change', function (e) {
+    window.matchMedia('(min-width: 80rem)').addEventListener('change', function (e) {
       if (e.matches && drawer.classList.contains('is-open')) close();
     });
   }
@@ -129,7 +129,7 @@
     var triggers = Array.prototype.slice.call(header.querySelectorAll('[data-menu-trigger]'));
     if (!triggers.length) return;
 
-    var desktop = window.matchMedia('(min-width: 64rem)');
+    var desktop = window.matchMedia('(min-width: 80rem)');
     var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
     var openKey = null;
     var hoverTimer = null;
