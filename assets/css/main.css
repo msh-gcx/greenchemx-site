@@ -19,12 +19,10 @@
   --emerald-400: #34d399;
   --emerald-050: #e9f7f1;
 
-  /* Sector signal colours. Chroma is deliberately pulled back so the six read
+  /* Sector signal colours. Chroma is deliberately pulled back so they read
      as one tonal family rather than a rainbow when the grid shows them all at
      once; full saturation is a hover reward, not the resting state. Dark
      enough to carry 10px tag text at AA on a light surface. */
-  --sig-semi: #245c7d;
-  --sig-solar: #6f541c;
   --sig-batt: #2a6049;
   --sig-chem: #1d5c59;
   --sig-adhesive: #77492c;
@@ -155,8 +153,6 @@
   --success: var(--emerald-400);
 
   /* Sector signals lifted for dark surfaces, same restrained chroma. */
-  --sig-semi: #7cabc6;
-  --sig-solar: #c9b183;
   --sig-batt: #82c0a1;
   --sig-chem: #74b6b1;
   --sig-adhesive: #c99e83;
@@ -1104,12 +1100,6 @@ body.nav-open {
 
 /* A relative url() inside a custom property resolves against the stylesheet that
    consumes it, not the element that declares it — so the paths must live here. */
-.art--semiconductors {
-  --art: url('../img/semiconductors.svg');
-}
-.art--solar {
-  --art: url('../img/solar.svg');
-}
 .art--batteries {
   --art: url('../img/batteries.svg');
 }
