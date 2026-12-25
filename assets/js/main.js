@@ -345,6 +345,12 @@
     var failedEl = form.querySelector('[data-status="failed"]');
     var submitBtn = form.querySelector('[type="submit"]');
 
+    // A tool page can name its topic. Its figures stay behind: the form asks for a general description.
+    var question = form.querySelector('#problem');
+    if (question && !question.value && location.hash === '#from=epoxy-amine-calculator') {
+      question.value = 'Epoxy–amine mix ratio: ';
+    }
+
     function fieldOf(input) {
       return input.closest('.field');
     }

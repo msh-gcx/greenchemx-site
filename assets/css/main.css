@@ -2140,3 +2140,39 @@ article.prose .sources {
 .cs-cta { margin-top: var(--sp-8); padding: var(--sp-6); border: 1px solid var(--border); border-radius: 16px; background: var(--bg-subtle);
   display: flex; gap: var(--sp-5); align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .cs-cta h2 { font-size: var(--step-2, 1.6rem); margin: 0 0 var(--sp-2); }
+
+/* ==========================================================================
+   Calculator
+   ========================================================================== */
+
+.calc [hidden] { display: none; }
+.calc__group { display: grid; gap: var(--sp-5); padding-bottom: var(--sp-5); border-bottom: 1px solid var(--border); }
+.calc legend { font-size: var(--step-1); }
+.calc__row { display: grid; gap: var(--sp-4); align-items: start; }
+.calc__actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+.calc input,
+.calc__results dd,
+.calc__results td { font-variant-numeric: tabular-nums; }
+.calc__results { display: grid; gap: var(--sp-4); padding: var(--sp-5); border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-subtle); }
+.calc__results h2 { font-size: var(--step-2); }
+.calc__message { color: var(--fg-muted); }
+.calc__results > div { display: grid; gap: var(--sp-4); justify-items: start; }
+.calc__results dl,
+.calc__results table { width: 100%; margin: 0; border-collapse: collapse; }
+.calc__results dl > div { display: flex; justify-content: space-between; gap: var(--sp-4); padding-block: var(--sp-2); border-top: 1px solid var(--border); }
+.calc__results dd { margin: 0; font-weight: 600; text-align: right; }
+.calc__results .calc__main { display: grid; gap: var(--sp-1); }
+.calc__main dd { font-size: var(--step-5); line-height: 1.1; text-align: left; }
+.calc__results caption { text-align: left; font-weight: 600; padding-block: var(--sp-2); }
+.calc__results tbody th { text-align: left; font-weight: 400; }
+.calc__results tbody td { text-align: right; font-weight: 600; }
+.calc__results tbody :is(th, td) { padding-block: var(--sp-2); border-top: 1px solid var(--border); }
+.calc__formula { padding: var(--sp-3) var(--sp-4); border-left: 3px solid var(--accent); background: var(--surface); font-weight: 600; }
+
+@media (min-width: 40rem) {
+  .calc__row { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+}
+
+@media (min-width: 62rem) {
+  .calc__results { position: sticky; top: 7rem; }
+}
