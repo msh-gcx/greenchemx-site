@@ -2146,6 +2146,9 @@ article.prose .sources {
    ========================================================================== */
 
 .calc [hidden] { display: none; }
+.calc > *,
+.calc fieldset,
+.calc .field { min-width: 0; }
 .calc__group { display: grid; gap: var(--sp-5); padding-bottom: var(--sp-5); border-bottom: 1px solid var(--border); }
 .calc legend { font-size: var(--step-1); }
 .calc__row { display: grid; gap: var(--sp-4); align-items: start; }
@@ -2175,4 +2178,19 @@ article.prose .sources {
 
 @media (min-width: 62rem) {
   .calc__results { position: sticky; top: 7rem; }
+}
+
+/* Solvent selector: result tables with several columns. */
+.calc__row--solvent { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.calc--wide .calc__results { align-content: start; }
+.calc--wide .calc__results > div { justify-items: stretch; }
+.calc--wide .calc__results table { font-size: 0.9375rem; }
+.calc--wide .calc__results td { white-space: nowrap; }
+.calc__results thead th { padding-block: var(--sp-2); font-size: var(--step--1); font-weight: 600; text-align: right; vertical-align: bottom; color: var(--fg-muted); }
+.calc__results thead th:first-child { text-align: left; }
+.calc--wide .calc__results :is(th, td) + :is(th, td) { padding-left: var(--sp-3); }
+
+@media (min-width: 62rem) {
+  .split--form.calc--wide { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--sp-7); }
+  .calc--wide .calc__results { position: static; }
 }
