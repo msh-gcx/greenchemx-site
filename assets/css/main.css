@@ -75,8 +75,8 @@
   --step-1: clamp(1.15rem, 1.1rem + 0.25vw, 1.3rem);
   --step-2: clamp(1.4rem, 1.3rem + 0.5vw, 1.75rem);
   --step-3: clamp(1.75rem, 1.55rem + 1vw, 2.5rem);
-  --step-4: clamp(2.3rem, 1.8rem + 2.2vw, 3.75rem);
-  --step-5: clamp(3rem, 2rem + 4.2vw, 6rem);
+  --step-4: clamp(1.95rem, 1.6rem + 1.4vw, 2.875rem);
+  --step-5: clamp(2.5rem, 1.9rem + 2.6vw, 4.5rem);
 
   /* --- Space (8px base, 4px half-steps) -------------------------------- */
   --sp-1: 0.25rem;
@@ -90,7 +90,7 @@
   --sp-9: 6rem;
   --sp-10: 8rem;
 
-  --section-y: clamp(4rem, 3rem + 5vw, 8rem);
+  --section-y: clamp(3.5rem, 2.75rem + 3.4vw, 6.5rem);
   --gutter: clamp(1.25rem, 0.75rem + 2.5vw, 3rem);
   --measure: 68ch;
   --container: 1280px;
@@ -113,10 +113,6 @@
   --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
   /* Expo-out. Long tail, almost no overshoot — reads composed rather than bouncy. */
   --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
-
-  /* Fine film grain. Gives dark surfaces tooth so large flat fields don't read
-     as flat digital black. Kept under 4% so it is felt, not seen. */
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)' opacity='0.38'/%3E%3C/svg%3E");
 
   /* --- Layers ----------------------------------------------------------- */
   --z-base: 0;
@@ -332,53 +328,6 @@ p {
   color: var(--fg-muted);
 }
 
-.subtle {
-  color: var(--fg-subtle);
-}
-
-/* Instrument Serif italic is the accent voice — used sparingly, never decoratively. */
-.emph {
-  font-style: italic;
-  color: var(--accent);
-}
-
-/* Section eyebrow: mono, uppercase, tracked. The "lab label" register. */
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--fg-subtle);
-  margin-bottom: var(--sp-4);
-}
-
-.eyebrow::before {
-  content: '';
-  width: 1.75rem;
-  height: 1px;
-  background: var(--accent);
-  flex: none;
-}
-
-.eyebrow--inverse {
-  color: var(--fg-muted-on-inverse);
-}
-
-.eyebrow--inverse::before {
-  background: var(--accent-on-inverse);
-}
-
-.mono {
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  letter-spacing: 0.02em;
-  font-variant-numeric: tabular-nums;
-}
-
 /* ==========================================================================
    Layout primitives
    ========================================================================== */
@@ -388,10 +337,6 @@ p {
   max-width: var(--container);
   margin-inline: auto;
   padding-inline: var(--gutter);
-}
-
-.container--narrow {
-  max-width: var(--container-narrow);
 }
 
 .section {
@@ -407,37 +352,10 @@ p {
   background: var(--bg-subtle);
 }
 
-.section--inverse {
-  background-color: var(--surface-inverse);
-  background-image: var(--grain);
-  color: var(--fg-on-inverse);
-}
-
-.section--inverse h2,
-.section--inverse h3 {
-  color: var(--fg-on-inverse);
-}
-
-.section--inverse .lede,
-.section--inverse .muted,
-.section--inverse .subtle,
-.section--inverse figcaption,
-.section--inverse p {
-  color: var(--fg-muted-on-inverse);
-}
-
 .section-head {
   display: grid;
   gap: var(--sp-5);
   margin-bottom: var(--sp-8);
-}
-
-@media (min-width: 62rem) {
-  .section-head--split {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    align-items: end;
-    gap: var(--sp-7);
-  }
 }
 
 .grid {
@@ -445,45 +363,14 @@ p {
   gap: var(--sp-5);
 }
 
-.grid--2 {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-}
-
-.grid--3 {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-}
-
-.grid--4 {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-}
-
 /* Fixed column counts rather than auto-fit: six items in an auto-fit grid can
    wrap 4-then-2, which reads lopsided. Used for the homepage industries
    teaser, where the count is always six. */
-.grid--sectors {
-  grid-template-columns: repeat(1, minmax(0, 1fr));
-}
-
-@media (min-width: 40rem) {
-  .grid--sectors {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 64rem) {
-  .grid--sectors {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
 
 .stack {
   display: grid;
   gap: var(--sp-4);
   align-content: start;
-}
-
-.stack--lg {
-  gap: var(--sp-6);
 }
 
 .rule {
@@ -567,16 +454,6 @@ p {
 .btn--secondary:hover {
   border-color: var(--fg);
   background: var(--bg-subtle);
-}
-
-.btn--ghost {
-  background: transparent;
-  color: var(--fg-muted);
-  padding-inline: var(--sp-3);
-}
-
-.btn--ghost:hover {
-  color: var(--fg);
 }
 
 .btn--on-inverse {
@@ -793,11 +670,8 @@ p {
 }
 
 .megamenu__label {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 600;
   color: var(--fg-subtle);
   padding: 0 var(--sp-3) var(--sp-3);
   margin: 0;
@@ -1086,7 +960,7 @@ body.nav-open {
   isolation: isolate;
 }
 
-/* Photographic backdrop, behind the lattice. Decorative only — the headline
+/* Photographic backdrop. Decorative only — the headline
    carries the meaning, so it is aria-hidden with an empty alt. */
 .hero__photo {
   position: absolute;
@@ -1105,17 +979,6 @@ body.nav-open {
   pointer-events: none;
 }
 
-.hero__canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -2;
-  /* Dialled back from 0.85: the lattice and the molecule are the same visual
-     language, and at full strength they compete instead of layering. */
-  opacity: 0.3;
-}
-
 /* Vignette keeps headline contrast well above 4.5:1 over both layers. */
 .hero::after {
   content: '';
@@ -1126,7 +989,6 @@ body.nav-open {
      L=0.74 on specular highlights, so the text side needs ~0.92 coverage to
      keep the 18px lede above 4.5:1. */
   background:
-    var(--grain),
     linear-gradient(100deg, rgba(7, 19, 25, 0.97) 0%, rgba(7, 19, 25, 0.92) 40%, rgba(7, 19, 25, 0.45) 72%, rgba(7, 19, 25, 0.32) 100%),
     radial-gradient(120% 90% at 15% 30%, rgba(7, 19, 25, 0.62) 0%, rgba(7, 19, 25, 0.32) 45%, rgba(7, 19, 25, 0.5) 100%);
   pointer-events: none;
@@ -1141,7 +1003,6 @@ body.nav-open {
 @media (max-width: 67.999rem) {
   .hero::after {
     background:
-      var(--grain),
       linear-gradient(180deg, rgba(7, 19, 25, 0.88) 0%, rgba(7, 19, 25, 0.93) 42%, rgba(7, 19, 25, 0.96) 100%);
   }
 
@@ -1150,51 +1011,24 @@ body.nav-open {
     object-position: 62% 24%;
   }
 
-  .hero__inner {
-    gap: var(--sp-7);
-  }
-
-  .hero h1 {
-    max-width: 12ch;
-    font-size: clamp(3.1rem, 2.1rem + 6.4vw, 4.5rem);
-    letter-spacing: -0.03em;
-  }
-
   .hero__lede {
     font-size: 1.0625rem;
-    max-width: 40ch;
   }
 
   .hero__actions {
     margin-top: var(--sp-6);
   }
 
-  .hero__actions .btn {
-    width: 100%;
-  }
 }
 
 .hero__inner {
-  padding-block: clamp(5rem, 4rem + 9vw, 10rem);
-  display: grid;
-  gap: var(--sp-8);
-}
-
-@media (min-width: 68rem) {
-  .hero__inner {
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-    align-items: center;
-    gap: var(--sp-9);
-  }
+  padding-block: clamp(4.5rem, 3rem + 7vw, 8.5rem) clamp(3rem, 2rem + 4vw, 5rem);
 }
 
 .hero h1 {
   color: #fff;
-  max-width: 16ch;
-}
-
-.hero h1 .emph {
-  color: var(--emerald-400);
+  max-width: 15ch;
+  font-size: clamp(2.875rem, 2rem + 3.8vw, 5.25rem);
 }
 
 .hero__lede {
@@ -1218,187 +1052,9 @@ body.nav-open {
   border-color: rgba(255, 255, 255, 0.5);
 }
 
-.hero__aside {
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: var(--radius-lg);
-  /* Was 0.55, which was fine over a flat colour. Over the photograph a
-     highlight behind an 11px label drops it to ~4.1:1, so the panel has to
-     carry more of the contrast itself. The blur keeps it reading as glass. */
-  background: rgba(8, 21, 28, 0.92);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  padding: var(--sp-6);
-  display: grid;
-  gap: var(--sp-5);
-}
-
-.hero__aside dt {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #8fa8b1;
-  margin-bottom: var(--sp-1);
-}
-
-.hero__aside dd {
-  margin: 0;
-  color: #e5eef0;
-  font-size: 0.9375rem;
-  line-height: 1.5;
-}
-
-.hero__aside dd strong {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-3);
-  line-height: 1;
-  color: var(--emerald-400);
-  margin-bottom: 0.2rem;
-}
-
-/* Phone: the boxed glass panel becomes a rule-separated editorial list, and
-   the figure sets inline ahead of its sentence instead of stacking above it.
-   Placed after the base rules above — at equal specificity, source order
-   decides, and a media query does not raise specificity. */
-@media (max-width: 67.999rem) {
-  .hero__aside {
-    border: 0;
-    border-radius: 0;
-    background: none;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    padding: 0;
-    gap: 0;
-  }
-
-  .hero__aside > div {
-    padding: var(--sp-4) 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-  }
-
-  .hero__aside dt {
-    margin-bottom: var(--sp-2);
-  }
-
-  .hero__aside dd {
-    font-size: 0.875rem;
-    line-height: 1.5;
-  }
-
-  .hero__aside dd strong {
-    display: inline-block;
-    margin: 0 0.55rem 0 0;
-    font-size: 1.9rem;
-    vertical-align: baseline;
-  }
-}
-
 /* ==========================================================================
-   Credibility strip
+   Bulleted lists
    ========================================================================== */
-
-.credstrip {
-  border-block: 1px solid var(--border);
-  background: var(--bg-subtle);
-  padding-block: var(--sp-5);
-}
-
-.credstrip__inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--sp-4) var(--sp-7);
-}
-
-.credstrip__label {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--fg-subtle);
-  flex: none;
-}
-
-.credstrip__items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-3) var(--sp-6);
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.credstrip__items li {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--fg-muted);
-  letter-spacing: -0.01em;
-}
-
-/* ==========================================================================
-   Cards
-   ========================================================================== */
-
-.card {
-  position: relative;
-  display: grid;
-  align-content: start;
-  gap: var(--sp-3);
-  padding: var(--sp-6);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  transition: border-color var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out),
-    transform var(--dur) var(--ease-out);
-}
-
-.card--link:hover {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow);
-  transform: translateY(-2px);
-}
-
-/* Set as an oversized italic serif figure in the corner rather than a small
-   mono tag. Costs no vertical space and reads editorial instead of utilitarian. */
-.card__index {
-  position: absolute;
-  top: var(--sp-4);
-  right: var(--sp-5);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 400;
-  font-size: 2.75rem;
-  line-height: 1;
-  letter-spacing: -0.02em;
-  color: var(--fg);
-  opacity: 0.14;
-  pointer-events: none;
-  transition: opacity var(--dur) var(--ease-out), color var(--dur) var(--ease-out);
-}
-
-.card:hover .card__index {
-  opacity: 0.3;
-  color: var(--accent);
-}
-
-.card__icon {
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--accent);
-  margin-bottom: var(--sp-2);
-}
-
-.card h3 {
-  font-size: var(--step-1);
-  letter-spacing: -0.012em;
-}
-
-.card p {
-  color: var(--fg-muted);
-  font-size: 0.9375rem;
-}
 
 .card__list {
   list-style: none;
@@ -1411,7 +1067,6 @@ body.nav-open {
 .card__list li {
   position: relative;
   padding-left: 1.125rem;
-  font-size: 0.875rem;
   color: var(--fg-muted);
 }
 
@@ -1424,110 +1079,6 @@ body.nav-open {
   height: 5px;
   border-radius: 50%;
   background: var(--accent);
-}
-
-/* Compact variant for homepage teaser grids: one line of copy, not a detail
-   card's worth. Tighter padding and a smaller icon so six of these read as a
-   scannable index, not six more full cards. */
-.card--compact {
-  padding: var(--sp-5);
-  gap: var(--sp-2);
-}
-
-.card--compact .card__icon {
-  width: 1.75rem;
-  height: 1.75rem;
-  margin-bottom: 0;
-}
-
-.card--compact h3 {
-  font-size: 1.0625rem;
-}
-
-.card--compact p {
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-
-/* Sector-tinted variant: same card, coloured per industry via the --sector
-   custom property set inline on each article (matches .industry and the
-   mega-menu). Used for the condensed homepage teaser so six sectors read as
-   six sectors, not six identical grey tiles. */
-.card--sector .card__icon {
-  color: var(--sector, var(--accent));
-}
-
-.card--sector .card__index,
-.card--sector:hover .card__index {
-  color: var(--sector, var(--accent));
-}
-
-/* Full-card click target without nesting interactive elements. */
-.stretched::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-}
-
-/* ==========================================================================
-   Industry cards — the illustrated grid
-   ========================================================================== */
-
-.industry-grid {
-  display: grid;
-  gap: var(--sp-4);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-}
-
-.industry {
-  position: relative;
-  display: grid;
-  grid-template-rows: auto 1fr;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  transition: border-color var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out),
-    transform var(--dur) var(--ease-out);
-}
-
-.industry:hover {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-lg);
-  transform: translateY(-3px);
-}
-
-/* Every figure is a drop-in slot: put a photo at the same path and it takes over. */
-.industry__figure {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  background: var(--bg-sunken);
-  overflow: hidden;
-  color: var(--sector, var(--accent));
-}
-
-.industry__figure > .art,
-.industry__figure img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform var(--dur-slow) var(--ease-out);
-}
-
-.industry:hover .industry__figure > .art,
-.industry:hover .industry__figure img {
-  transform: scale(1.03);
-}
-
-/* The colour is held back at rest and paid out on interaction. */
-.industry__figure {
-  transition: filter var(--dur-slow) var(--ease-out);
-}
-
-.industry:hover .industry__figure,
-.industry:focus-within .industry__figure {
-  filter: saturate(1.85);
 }
 
 /* --------------------------------------------------------------------------
@@ -1549,11 +1100,6 @@ body.nav-open {
   mask-position: center;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-}
-
-.art--contain {
-  -webkit-mask-size: contain;
-  mask-size: contain;
 }
 
 /* A relative url() inside a custom property resolves against the stylesheet that
@@ -1583,55 +1129,6 @@ body.nav-open {
   --art: url('../img/reliability.svg');
 }
 
-.industry__tag {
-  position: absolute;
-  left: var(--sp-4);
-  top: var(--sp-4);
-  z-index: 2;
-  padding: 0.25rem 0.5rem;
-  border-radius: var(--radius-sm);
-  background: var(--bg);
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--sector, var(--accent));
-  border: 1px solid var(--border);
-}
-
-.industry__body {
-  padding: var(--sp-5);
-  display: grid;
-  align-content: start;
-  gap: var(--sp-3);
-}
-
-.industry__body h3 {
-  font-size: var(--step-1);
-}
-
-.industry__body p {
-  color: var(--fg-muted);
-  font-size: 0.9375rem;
-}
-
-.industry__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-2);
-  margin-top: var(--sp-1);
-}
-
-.chip {
-  display: inline-block;
-  padding: 0.2rem 0.5rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  font-size: 0.75rem;
-  color: var(--fg-subtle);
-  background: var(--bg-subtle);
-}
-
 /* ==========================================================================
    Split feature (art + copy)
    ========================================================================== */
@@ -1648,42 +1145,6 @@ body.nav-open {
     gap: var(--sp-9);
   }
 
-  .split--reverse .split__media {
-    order: 2;
-  }
-}
-
-.split__media {
-  position: relative;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--bg-sunken);
-  border: 1px solid var(--border);
-  aspect-ratio: 4 / 3;
-  color: var(--accent);
-}
-
-.split__media > .art,
-.split__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.split__caption {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: var(--sp-4) var(--sp-5);
-  /* A fade-to-transparent scrim leaves the top of the text over a light
-     figure. Keep it fully opaque behind the text itself. */
-  background: rgba(7, 19, 25, 0.92);
-  color: #dbe6e9;
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 /* ==========================================================================
@@ -1722,7 +1183,7 @@ body.nav-open {
   right: 0;
   top: 0;
   height: 1px;
-  background: var(--border-inverse);
+  background: var(--border-strong);
 }
 
 .process__step::after {
@@ -1732,21 +1193,12 @@ body.nav-open {
   top: 0;
   width: 0;
   height: 1px;
-  background: var(--accent-on-inverse);
+  background: var(--accent);
   transition: width 900ms var(--ease-out);
 }
 
 .process__step.is-visible::after {
   width: 100%;
-}
-
-.process__num {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.14em;
-  color: var(--accent-on-inverse);
-  display: block;
-  margin-bottom: var(--sp-4);
 }
 
 .process__step h3 {
@@ -1755,80 +1207,7 @@ body.nav-open {
 }
 
 .process__step p {
-  font-size: 0.9375rem;
-  color: var(--fg-muted-on-inverse);
-}
-
-/* ==========================================================================
-   Metrics
-   ========================================================================== */
-
-.metrics {
-  display: grid;
-  gap: var(--sp-5);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-}
-
-.metric {
-  padding-top: var(--sp-5);
-  border-top: 2px solid var(--accent);
-}
-
-.metric__value {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-4);
-  line-height: 1;
-  letter-spacing: -0.02em;
-  font-variant-numeric: tabular-nums;
-  display: block;
-  margin-bottom: var(--sp-2);
-}
-
-.metric__label {
-  font-size: 0.875rem;
-  color: var(--fg-muted);
-  line-height: 1.5;
-}
-
-/* ==========================================================================
-   Quote
-   ========================================================================== */
-
-.quote {
-  display: grid;
-  gap: var(--sp-5);
-  max-width: 46rem;
-}
-
-.quote blockquote {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-3);
-  line-height: 1.3;
-  letter-spacing: -0.015em;
-  margin: 0;
-}
-
-.quote figcaption {
-  font-size: 0.875rem;
-  color: var(--fg-muted);
-}
-
-/* Must out-specify .quote figcaption above, which would otherwise put dark
-   grey on the dark inverse surface. */
-.section--inverse .quote figcaption {
-  color: var(--fg-muted-on-inverse);
-}
-
-.quote figcaption strong {
-  color: var(--fg);
-  display: block;
-  font-weight: 600;
-}
-
-.section--inverse .quote figcaption strong {
-  color: var(--fg-on-inverse);
+    color: var(--fg-muted);
 }
 
 /* ==========================================================================
@@ -1863,10 +1242,7 @@ body.nav-open {
 }
 
 .article__meta {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   color: var(--fg-subtle);
 }
 
@@ -1883,10 +1259,7 @@ body.nav-open {
 }
 
 .article__read {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   color: var(--fg-subtle);
   justify-self: start;
 }
@@ -2075,18 +1448,9 @@ legend {
 
 .cta-band {
   background-color: var(--ink-900);
-  background-image: var(--grain);
   color: var(--fg-on-inverse);
   position: relative;
   overflow: hidden;
-}
-
-.cta-band__grid {
-  position: absolute;
-  inset: 0;
-  opacity: 0.35;
-  color: var(--emerald-400);
-  pointer-events: none;
 }
 
 .cta-band__inner {
@@ -2095,13 +1459,6 @@ legend {
   display: grid;
   gap: var(--sp-6);
   align-items: center;
-}
-
-/* Mirrors .section--tight. Used on the homepage, whose closing CTA sits
-   directly under a short capability row rather than a full page of content —
-   the generous default rhythm reads as excess air there, not breathing room. */
-.cta-band--tight .cta-band__inner {
-  padding-block: calc(var(--section-y) * 0.6);
 }
 
 @media (min-width: 62rem) {
@@ -2153,11 +1510,8 @@ legend {
 }
 
 .footer__col h2 {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 600;
   color: var(--fg-subtle);
   margin-bottom: var(--sp-4);
 }
@@ -2202,7 +1556,7 @@ legend {
 }
 
 .page-head h1 {
-  max-width: 18ch;
+  max-width: 22ch;
 }
 
 .page-head .lede {
@@ -2217,10 +1571,7 @@ legend {
   list-style: none;
   padding: 0;
   margin-bottom: var(--sp-5);
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   color: var(--fg-subtle);
 }
 
@@ -2247,7 +1598,7 @@ legend {
 
 @media (min-width: 62rem) {
   .detail {
-    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
     gap: var(--sp-8);
   }
 }
@@ -2390,16 +1741,8 @@ legend {
   border: 0;
 }
 
-.text-center {
-  text-align: center;
-}
-
 .mt-6 {
   margin-top: var(--sp-6);
-}
-
-.mt-7 {
-  margin-top: var(--sp-7);
 }
 
 /* ==========================================================================
@@ -2437,8 +1780,7 @@ legend {
 @media print {
   .site-header,
   .mobile-nav,
-  .cta-band,
-  .hero__canvas {
+  .cta-band {
     display: none !important;
   }
 
@@ -2448,7 +1790,295 @@ legend {
   }
 }
 
-/* Case studies (pages built by the publisher) */
+/* ==========================================================================
+   Ruled lists: capabilities, sectors, principles, standards
+   ========================================================================== */
+
+.rows {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--border-strong);
+}
+
+.row {
+  position: relative;
+  display: grid;
+  gap: var(--sp-2) var(--sp-6);
+  padding-block: var(--sp-5);
+  border-bottom: 1px solid var(--border);
+}
+
+.row h3 {
+  font-size: 1.25rem;
+}
+
+.row p {
+  color: var(--fg-muted);
+  max-width: 58ch;
+}
+
+.row a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.row h3 a {
+  transition: color var(--dur) var(--ease-out);
+}
+
+.row:hover h3 a {
+  color: var(--accent);
+}
+
+@media (min-width: 56rem) {
+  .row {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: baseline;
+  }
+
+  .rows--pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--sp-8);
+  }
+
+  .rows--pair .row {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+}
+
+/* Section intros share the ruled lists' column line. */
+@media (min-width: 56rem) {
+  .section-head--split,
+  .split--top {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--sp-6);
+    align-items: baseline;
+  }
+}
+
+.section-head + .rows,
+.section-head + .accordion {
+  margin-top: calc(var(--sp-3) * -1);
+}
+
+.footer__col h2 {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: var(--fg);
+}
+
+.field-row {
+  display: grid;
+  row-gap: var(--sp-5);
+}
+
+.checks {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 40rem) {
+  .checks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Stacked layouts: the diagram is a band, not a full screen. */
+@media (max-width: 61.999rem) {
+  .detail__figure {
+    aspect-ratio: 16 / 7;
+  }
+}
+
+.detail:first-child {
+  padding-top: 0;
+}
+
+.case-study + .cs-cta {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+
+/* Hero facts: one ruled line under the headline. */
+.hero__facts {
+  display: grid;
+  gap: var(--sp-5) var(--sp-7);
+  margin-top: clamp(3rem, 2rem + 4vw, 5.5rem);
+  padding-top: var(--sp-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero__facts dt {
+  font-weight: 600;
+  color: #fff;
+}
+
+.hero__facts dd {
+  margin: 0;
+  color: #b9cbd2;
+}
+
+@media (min-width: 48rem) {
+  .hero__facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* In-page links under a page heading. */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-5);
+  list-style: none;
+  padding: 0;
+  margin-top: var(--sp-5);
+}
+
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 0.35em;
+}
+
+.jump a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+/* Detail blocks: an introduction, then columns of specifics. */
+.detail__body > p {
+  max-width: var(--measure);
+}
+
+.detail__body > p + p {
+  margin-top: var(--sp-4);
+}
+
+.detail__cols {
+  display: grid;
+  gap: var(--sp-6) var(--sp-7);
+  margin-top: var(--sp-6);
+}
+
+@media (min-width: 48rem) {
+  .detail__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.detail__cols h3 {
+  margin-bottom: var(--sp-3);
+  font-size: 1.0625rem;
+}
+
+.detail__cols .card__list {
+  margin-top: 0;
+}
+
+.codes {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.codes dt {
+  font-weight: 600;
+}
+
+.codes dd {
+  margin: 0;
+  color: var(--fg-muted);
+}
+
+@media (min-width: 62rem) {
+  .detail__aside {
+    position: sticky;
+    top: 7rem;
+  }
+
+  /* Contact: a wider form beside a plain ruled aside. */
+  .split--form {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    align-items: start;
+  }
+
+  .split--top {
+    align-items: start;
+  }
+}
+
+.notes {
+  display: grid;
+  gap: var(--sp-6);
+}
+
+.notes > div {
+  display: grid;
+  gap: var(--sp-3);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--border-strong);
+}
+
+.notes h3 {
+  font-size: 1.125rem;
+}
+
+.notes p,
+.notes li {
+  color: var(--fg-muted);
+}
+
+.notes ol {
+  padding-left: 1.25rem;
+  display: grid;
+  gap: var(--sp-2);
+}
+
+/* ==========================================================================
+   Articles and case studies (pages built by the publisher)
+   Heading and text share one centred reading column.
+   ========================================================================== */
+
+/* The publisher still emits an eyebrow above case-study titles; the meta line
+   already carries the same words. */
+.page-head .eyebrow {
+  display: none;
+}
+
+.page-head:has(+ .section article.prose) .container > *,
+article.prose {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.page-head:has(+ .section article.prose) h1 {
+  font-size: clamp(2.125rem, 1.7rem + 1.9vw, 3.25rem);
+  line-height: 1.1;
+}
+
+article.prose h3 {
+  font-size: 1.375rem;
+}
+
+article.prose .link {
+  display: inline;
+  font-size: inherit;
+  overflow-wrap: anywhere;
+}
+
+article.prose .sources {
+  gap: var(--sp-3);
+}
+
 .cs-figure { margin: var(--sp-6) 0; max-width: none; }
 .cs-figure svg { width: 100%; height: auto; display: block; color: var(--fg); background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
 .cs-figure figcaption { margin-top: var(--sp-3); font-size: 0.95rem; color: var(--fg-muted); }
