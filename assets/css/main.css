@@ -2194,3 +2194,13 @@ article.prose .sources {
   .split--form.calc--wide { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--sp-7); }
   .calc--wide .calc__results { position: static; }
 }
+
+@media (max-width: 39.99rem) {
+  .calc--wide .calc__results { padding: var(--sp-4); }
+  .calc--wide .calc__results > div,
+  .calc--wide [data-list] { min-width: 0; }
+  .calc--wide .calc__results table { font-size: 0.8125rem; }
+  .calc--wide .calc__results thead th { font-size: 0.75rem; }
+  .calc--wide .calc__results tbody th { overflow-wrap: anywhere; }
+  .calc--wide .calc__results :is(th, td) + :is(th, td) { padding-left: var(--sp-2); }
+}
