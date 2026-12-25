@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var CAS = 1, BP = 5, FLASH = 6, HEALTH = 7;
+  var CAS = 1, BP = 5, FLASH = 6, HEALTH = 7, PEROXIDES = 8;
   var WATER = '7732-18-5';
   // shortcut: a fixed distance stands in for miscibility data; replace it if such data is added.
   var MAX_PAIR_DISTANCE = 12;
@@ -91,7 +91,7 @@
   }
 
   if (typeof module !== 'undefined') {
-    module.exports = { distance: distance, mix: mix, select: select, encode: encode, decode: decode };
+    module.exports = { distance: distance, mix: mix, select: select, encode: encode, decode: decode, shown: shown };
     return;
   }
 
@@ -132,13 +132,21 @@
     update();
   }
 
+  // A close match is never shown as exact.
+  function shown(ra) { return ra > 0 && ra < 0.05 ? '<0.1' : ra.toFixed(1); }
+
   function degrees(v) { return v === null ? 'not on file' : String(Math.round(v)); }
   function range(a, b) {
     if (a === null || b === null) return 'not on file';
     var lo = Math.round(Math.min(a, b)), hi = Math.round(Math.max(a, b));
     return lo === hi ? String(lo) : lo + '–' + hi;
   }
-  function label(s) { return s[0] + (s[HEALTH] === 1 ? ' (suspected health hazard)' : ''); }
+  function label(s) {
+    var notes = [];
+    if (s[HEALTH] === 1) notes.push('suspected health hazard');
+    if (s[PEROXIDES]) notes.push('peroxide former');
+    return s[0] + (notes.length ? ' (' + notes.join('; ') + ')' : '');
+  }
 
   // Blend rows are long, so "Methyl ethyl ketone (MEK)" is shown as "Methyl ethyl ketone".
   function short(s) { return label([s[0].replace(/ \(.*\)$/, '')].concat(s.slice(1))); }
@@ -180,11 +188,11 @@
     var h = mix(target).map(function (v) { return v.toFixed(1); });
     out.querySelector('[data-target]').textContent = 'δD ' + h[0] + ', δP ' + h[1] + ', δH ' + h[2];
     fill('singles', r.singles.map(function (x) {
-      return [label(x.solvent), x.ra.toFixed(1), degrees(x.solvent[BP]), degrees(x.solvent[FLASH])];
+      return [label(x.solvent), shown(x.ra), degrees(x.solvent[BP]), degrees(x.solvent[FLASH])];
     }));
     fill('blends', r.blends.map(function (x) {
       var f = x.a[FLASH] === null || x.b[FLASH] === null ? null : Math.min(x.a[FLASH], x.b[FLASH]);
-      return [x.share + '% ' + short(x.a) + ' + ' + (100 - x.share) + '% ' + short(x.b), x.ra.toFixed(1), range(x.a[BP], x.b[BP]), degrees(f)];
+      return [x.share + '% ' + short(x.a) + ' + ' + (100 - x.share) + '% ' + short(x.b), shown(x.ra), range(x.a[BP], x.b[BP]), degrees(f)];
     }));
   }
 

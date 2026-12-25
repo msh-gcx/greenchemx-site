@@ -330,7 +330,7 @@
                 </div>
               </div>
               <label class="check"><input type="checkbox" name="suspected"> Include solvents with a suspected health hazard</label>
-              <p class="field__hint">Suspected means EU category 2 for cancer, genetic damage or harm to reproduction.</p>
+              <p class="field__hint">Suspected means EU category 2 for cancer, genetic damage or harm to reproduction, or listed as probably or possibly carcinogenic (group 2A or 2B) by the International Agency for Research on Cancer. These solvents are left out unless the box is ticked.</p>
             </fieldset>
           </form>
         </div>
@@ -339,7 +339,8 @@
           <h2 id="results-title">Closest alternatives</h2>
           <p class="calc__message" role="status" data-message></p>
           <div data-results hidden>
-            <p class="field__hint">Hansen parameters to match: <span data-target></span> MPa<sup>½</sup>. Distance 0 is an exact match; smaller is closer.</p>
+            <p class="field__hint">Hansen parameters to match: <span data-target></span> MPa<sup>½</sup>. A smaller distance is a closer match. It does not show equal performance or safety.</p>
+            <p class="field__hint">Boiling and flash points are those of the separate solvents. A blend can flash below the limit set here and needs its own measurement. “Not on file” does not mean non-flammable; a solvent with a missing value is left out when that limit is set.</p>
             <div data-list="singles">
               <table>
                 <caption>Single solvents</caption>
@@ -353,7 +354,6 @@
                 <thead><tr><th scope="col">Blend</th><th scope="col">Distance</th><th scope="col">Boils, °C</th><th scope="col">Lowest flash, °C</th></tr></thead>
                 <tbody></tbody>
               </table>
-              <p class="field__hint">Boiling and flash points are those of the separate solvents. The blend needs its own measurement.</p>
             </div>
             <div class="calc__actions">
               <a class="btn btn--secondary" href="https://www.knowde.com/b/technologies-chemicals-monomers-intermediates/solvents" rel="noopener" target="_blank">Browse solvents on Knowde<span class="sr-only"> (opens in a new tab)</span></a>
@@ -376,25 +376,29 @@
           <p class="calc__formula">Ra² = 4(ΔδD)² + (ΔδP)² + (ΔδH)²</p>
           <p>For example, acetone (15.5, 10.4, 7.0) and methyl ethyl ketone (16.0, 9.0, 5.1) are 2.6 apart.</p>
           <h3>Blends</h3>
-          <p>The parameters of a blend are the averages of its parts by volume, so two solvents on opposite sides of a target can match it together. Pairs more than 12 apart are left out, because they may not mix. That limit is a cautious working rule.</p>
+          <p>The parameters of a blend are estimated as the averages of its parts by volume, so two solvents on opposite sides of a target can match it together. Pairs more than 12 apart are left out, because they may not mix. That limit is a working rule and does not prove that the remaining pairs mix. Check that a blend stays clear at the proportions and lowest temperature of use.</p>
           <h3>What is left out</h3>
-          <p>The list covers 107 common solvents. Any of them can be replaced, but some are never suggested: those in EU category 1 for cancer, genetic damage or harm to reproduction, those that can cause serious organ damage, ozone-depleting solvents, and a few with reactivity or stability concerns. Water is also left out, because Hansen distance describes it poorly.</p>
+          <p>The list covers 107 common solvents. Any of them can be entered, but some are never suggested: those in EU category 1 for cancer, genetic damage, harm to reproduction or organ damage, those classed as fatal on short exposure, ozone-depleting solvents, and a few held back as a precaution because of toxicity, flammability, reactivity or stability. An EU classification counts here if it is harmonised or reported by at least 10% of notifiers. Diethyl carbonate and dimethyl carbonate are held back because published Hansen values disagree. Water is not suggested, because Hansen distance describes it poorly.</p>
+          <p>Other hazards, such as poisoning below the fatal category, burns, skin allergy, damage to organs in EU category 2, and harm to aquatic life, are not screened.</p>
         </div>
         <div class="prose" data-reveal>
           <h2>Before changing a solvent</h2>
           <ul>
             <li>Hansen distance is a screening guide. Confirm that the resin or active ingredient dissolves and stays dissolved, including at the lowest storage temperature.</li>
             <li>Match evaporation as well as solubility. A blend changes composition as it dries.</li>
-            <li>Check the reaction with other ingredients. Alcohols, for example, react with isocyanates, and ketones react with amine hardeners.</li>
-            <li>A blend can have a lower flash point than expected. Measure it before setting storage and transport rules.</li>
-            <li>Read the current safety data sheet and check local rules on emissions, exposure and restricted substances. Classifications change.</li>
+            <li>Check the reaction with other ingredients. Alcohols, for example, react with isocyanates. Ketones, including Cyrene, can react with amine hardeners, and so can esters, lactones and carbonates.</li>
+            <li>Compare flash points before any trial. A close match can be far more flammable than the solvent it replaces, and a small share of a volatile solvent can set the flash point of the whole blend. Measure the blend before setting handling, storage and transport rules.</li>
+            <li>Solvents marked “peroxide former” can form explosive peroxides in storage or when concentrated. Others may do so too. Check the inhibitor and storage life. Test for peroxides before concentrating the solvent. Never distil or evaporate it to dryness. Do not open or move a container showing crystals or deposits. <a class="link" href="#src-5">[5]</a></li>
+            <li>Read the current safety data sheet and check local rules on emissions, exposure and restricted substances. Gamma-butyrolactone, for example, is a controlled substance in some countries. Classifications change.</li>
             <li>A solvent without a hazard note here is not necessarily safe. It may simply have no entry on file.</li>
           </ul>
           <h3>Sources</h3>
           <ol class="sources">
             <li><a class="link" href="https://stenutz.eu/chem/solv24.php" rel="noopener">Stenutz, table of Hansen solubility parameters</a>, converted to MPa<sup>½</sup></li>
-            <li><a class="link" href="https://pubs.acs.org/doi/full/10.1021/acs.oprd.3c00211" rel="noopener">Green solvent selection for emulsifiable concentrate agrochemical formulations</a>, Hansen values for 12 solvents (CC BY 4.0)</li>
-            <li><a class="link" href="https://pubchem.ncbi.nlm.nih.gov/" rel="noopener">PubChem</a>, boiling points, flash points and EU hazard classifications, read in December 2026</li>
+            <li>Hansen values for 12 solvents: Pacheco and others (2023), CC BY 4.0, <a class="link" href="https://pubs.acs.org/doi/full/10.1021/acs.oprd.3c00211" rel="noopener">Green solvent selection for emulsifiable concentrate agrochemical formulations</a></li>
+            <li><a class="link" href="https://pubchem.ncbi.nlm.nih.gov/" rel="noopener">PubChem</a>, boiling points, lowest reported closed-cup flash points, peroxide warnings and EU hazard classifications, read in December 2026. Supplier data were used for 2-methyltetrahydrofuran and Cyrene</li>
+            <li><a class="link" href="https://monographs.iarc.who.int/list-of-classifications" rel="noopener">International Agency for Research on Cancer, list of classifications</a>, read in December 2026</li>
+            <li id="src-5"><a class="link" href="https://ehs.utexas.edu/peroxide-forming-chemicals" rel="noopener">University of Texas at Austin, peroxide-forming chemicals</a></li>
           </ol>
         </div>
       </div>

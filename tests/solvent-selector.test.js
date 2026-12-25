@@ -2,7 +2,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const data = require('../assets/js/solvents.js');
-const { distance, mix, select, encode, decode } = require('../assets/js/solvent-selector.js');
+const { distance, mix, select, encode, decode, shown } = require('../assets/js/solvent-selector.js');
 
 const get = (cas) => data.find((s) => s[1] === cas);
 const TOLUENE = '108-88-3', HEPTANE = '142-82-5', METHANOL = '67-56-1', THF = '109-99-9', WATER = '7732-18-5';
@@ -46,6 +46,17 @@ test('the replaced solvents, water and serious health classes are never suggeste
       }
     }
   }
+});
+
+test('solvents held back or flagged in review keep their class', () => {
+  for (const cas of ['646-06-0', '105-58-8', '616-38-6', '109-66-0']) assert.equal(get(cas)[7], 2);
+  for (const cas of ['100-41-4', '98-56-6', '119-64-2', '123-42-2', '110-12-3']) assert.equal(get(cas)[7], 1);
+  for (const cas of [THF, '96-47-9', '142-96-1', '119-64-2', '67-63-0', '78-92-2', '108-93-0']) assert.equal(get(cas)[8], 1);
+  assert.ok(!select(data, target('108-38-3'), { ...none, flash: 34 }).singles.some((x) => x.solvent[1] === '107-98-2'));
+});
+
+test('a close match is never shown as exact', () => {
+  assert.deepEqual([0, 0.01, 0.05, 2.56].map(shown), ['0.0', '<0.1', '0.1', '2.6']);
 });
 
 test('suggestions are ranked, and a blend always beats both of its parts', () => {
