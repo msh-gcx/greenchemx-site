@@ -133,7 +133,7 @@
       rise: rise, peak: v.start + rise,
       main: ['Temperature with no heat loss', fmt(v.start + rise) + ' °C'],
       rows: [['Temperature rise', fmt(rise) + ' °C'], ['Heat released per gram of mix', fmt(rise * v.cp) + ' J/g']],
-      notes: ['This is the full-cure, no-heat-loss case. Thin sections stay well below it; the centre of a thick section can approach it.',
+      notes: ['This is the full-cure, no-heat-loss case. Thin sections usually lose heat more readily. The centre of a thick section can approach this temperature.',
         'Heat from decomposition is not counted. Check the thermal stability of the formulation and the supplier’s processing limits before mixing.']
     };
     return r;
@@ -188,14 +188,14 @@
   var PEAKS = [
     ['C 1s', 'Carbide', 282, 283.5, 1], ['C 1s', 'Graphitic carbon (sp²)', 284, 284.5, 1],
     ['C 1s', 'C–C and C–H, including surface contamination', 284.8, 285, 1], ['C 1s', 'C–O', 286, 286, 1],
-    ['C 1s', 'C–N or C–S', 286.1, 286.3, 2], ['C 1s', 'C=O', 288, 289, 1], ['C 1s', 'Carbonate', 288, 290, 1],
+    ['C 1s', 'C–N or C–S', 286.1, 287, 2], ['C 1s', 'C=O, including carboxyl and ester', 287.5, 289, '1, 9'], ['C 1s', 'Carbonate', 288, 290, 1],
     ['C 1s', 'CF₂', 292, 292, 1], ['C 1s', 'CF₃', 293, 293, 1],
     ['O 1s', 'Aluminium oxide', 531.1, 531.1, 1], ['O 1s', 'Metal carbonate', 531, 532, 1],
     ['O 1s', 'Organic oxygen (C–O and C=O overlap)', 531.5, 533, 1], ['O 1s', 'Silica', 532.9, 532.9, 1],
-    ['N 1s', 'Amine', 399.5, 399.9, '2, 3'], ['N 1s', 'Protonated amine', 401.6, 401.9, '2, 3'], ['N 1s', 'Nitrate', 407.3, 407.3, 2],
+    ['N 1s', 'Amine', 399.5, 400, '2, 3'], ['N 1s', 'Protonated amine', 400.9, 401.9, '2, 3'], ['N 1s', 'Nitrate', 407.1, 409.1, 2],
     ['F 1s', 'Organic fluorine (C–F)', 687.2, 689, '4, 7'],
     ['Si 2p', 'Silicone (Si–C)', 102.6, 102.6, 5], ['Si 2p', 'Silica (Si–O)', 103.2, 103.5, '2, 5'],
-    ['S 2p', 'Thiol, thioether or disulfide', 163.2, 163.6, '2, 6'], ['S 2p', 'Oxidised sulfur, such as sulfite or sulfate', 167.5, 168.9, 6],
+    ['S 2p', 'Thiol, thioether or disulfide', 163.1, 163.7, '2, 6'], ['S 2p', 'Oxidised sulfur, such as sulfite or sulfate', 167.5, 168.9, '2, 6'],
     ['Ti 2p₃/₂', 'Titanium metal', 454.1, 454.1, 1], ['Ti 2p₃/₂', 'Titanium nitride', 454.9, 454.9, 1], ['Ti 2p₃/₂', 'Titanium dioxide', 458.2, 458.5, 1]
   ];
 
@@ -239,7 +239,7 @@
     { name: 'Aromatic amine', app: 'coating adhesive composite casting', temp: 'hot', time: 'hours', good: 'heat chemical', poor: 'viscosity colour flexible',
       why: 'high glass transition (about 160–220 °C in some formulations) and strength after a heated cure', trade: 'needs a hot cure, is often solid, and some types carry serious health classifications', test: 'glass transition after the full cure schedule; check the safety data sheet and local rules first' },
     { name: 'Anhydride', app: 'composite casting', temp: 'hot', time: 'hours', good: 'heat viscosity', poor: 'damp flexible',
-      why: 'long working time and low heat release, which suit large castings and electrical insulation', trade: 'needs a hot cure and an accelerator, and must be kept dry', test: 'heat build-up in small monitored trials, and electrical properties' },
+      why: 'long working time and low heat release, which suit large castings and electrical insulation', trade: 'usually needs a heated cure, often with an accelerator, and must be kept dry', test: 'heat build-up in small monitored trials, and electrical properties' },
     { name: 'Dicyandiamide', app: 'coating adhesive composite', temp: 'hot', time: 'onepart', good: 'heat', poor: 'flexible',
       why: 'one-part systems with a storage life of months', trade: 'cures at about 160–180 °C unless accelerated, and releases much heat, so it suits thin sections', test: 'storage stability with the chosen accelerator, and heat release in small monitored trials' },
     { name: 'Mercaptan', app: 'adhesive', temp: 'cold room', time: 'minutes', good: '', poor: 'odour heat chemical',
@@ -284,7 +284,7 @@
       };
     }
 
-    // No match: show which single answer to change, and what that would give.
+    // No match: show which temperature or working time to change, and what that would give.
     var changes = [];
     ['time', 'temp'].forEach(function (key) {
       Object.keys(WORDS[key]).forEach(function (alt) {
@@ -294,8 +294,8 @@
       });
     });
     return {
-      names: [], changes: changes, main: ['No common chemistry fits all three', 'Change one answer'], rows: [], notes: [],
-      cards: [{ title: 'What changing one answer gives', rows: changes.length ? changes : [['Next step', 'Change both the cure temperature and the working time.']] }]
+      names: [], changes: changes, main: ['No common chemistry fits all three', 'Change temperature or time'], rows: [], notes: [],
+      cards: [{ title: 'What one change gives', rows: changes.length ? changes : [['Next step', 'Change both the cure temperature and the working time.']] }]
     };
   }
 

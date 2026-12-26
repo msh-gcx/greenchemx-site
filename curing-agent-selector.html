@@ -304,8 +304,8 @@
               <legend>Priorities</legend>
               <div class="calc__row">
                 <div class="field">
-                  <label class="field__label" for="limit">Any limit</label>
-                  <select id="limit" name="limit" data-name="any limit" data-example="none"><option value="none">None</option><option value="odour">Low odour</option><option value="viscosity">Low viscosity</option></select>
+                  <label class="field__label" for="limit">Also prefer</label>
+                  <select id="limit" name="limit" data-name="the preference" data-example="none"><option value="none">No preference</option><option value="odour">Low odour</option><option value="viscosity">Low viscosity</option></select>
                 </div>
               </div>
               <fieldset class="calc__checks">
@@ -342,7 +342,7 @@
       <div class="split split--top">
         <div class="prose" data-reveal>
           <h2>How the selector works</h2>
-          <p>Ten common chemistries are compared with the application, the cure temperature and the working time. Those that fit all three are ranked by the priorities and the limit. If none fits, the tool shows what changing one answer would give.</p>
+          <p>Ten common chemistries are compared with the application, the cure temperature and the working time. Those that fit all three are ranked by the priorities and the preference, which do not exclude any. If none fits, the tool shows what a different cure temperature or working time would give.</p>
           <p>The rules are generalisations for standard bisphenol A epoxy resins:</p>
           <ul>
             <li><strong>Aliphatic amines</strong> cure at room temperature with a short pot life, about 20 to 40 minutes for 100 g. <a class="link" href="#src-1">[1]</a></li>
