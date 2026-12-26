@@ -2212,7 +2212,31 @@ article.prose .sources {
 .calc__results .calc__card dd { font-weight: 400; text-align: left; }
 .calc__results .calc__card dt { font-weight: 600; }
 .calc__checks { display: grid; gap: var(--sp-2); margin-top: var(--sp-4); }
+/* Result cards, shared by every calculator. */
+.calc__results dl,
+.calc__results table { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.calc__results table { border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; }
+.calc__results [data-results] > dl dd { white-space: nowrap; }
+.calc__results dl > div { padding-inline: var(--sp-4); font-size: 0.9375rem; line-height: 1.5; }
+.calc__results dl > div:first-child,
+.calc__results caption + tbody tr:first-child > * { border-top: 0; }
+.calc__results dt,
+.calc__results tbody th { color: var(--fg-muted); }
+.calc__results .calc__main { padding-block: var(--sp-4); background: var(--accent-quiet); }
+.calc__main dt { color: var(--fg); font-weight: 600; }
+.calc__main dd { color: var(--accent); font-size: var(--step-4); line-height: 1.2; }
+.calc__results :is(th, td):first-child { padding-left: var(--sp-4); }
+.calc__results :is(th, td):last-child { padding-right: var(--sp-4); }
+.calc__results .calc__card dt { color: var(--fg); }
+@media (max-width: 39.99rem) {
+  .calc--wide .calc__results { padding: var(--sp-3); }
+  .calc--wide .calc__results :is(th, td):first-child { padding-left: var(--sp-2); }
+  .calc--wide .calc__results :is(th, td):last-child { padding-right: var(--sp-2); }
+}
 /* Curing agent shortlist. */
+.calc__results .agent dl { border: 0; border-radius: 0; background: none; }
+.calc__results .agent dl > div { padding-inline: 0; }
+.calc__results .agent dl > div:first-child { border-top: 1px solid var(--border); }
 .agent { display: grid; gap: var(--sp-3); padding: var(--sp-4); border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
 .agent--first { border-color: var(--accent); }
 .agent__flag { justify-self: start; padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--accent); color: var(--accent-fg); font-size: var(--step--1); font-weight: 600; }
