@@ -2204,3 +2204,15 @@ article.prose .sources {
   .calc--wide .calc__results tbody th { overflow-wrap: anywhere; }
   .calc--wide .calc__results :is(th, td) + :is(th, td) { padding-left: var(--sp-2); }
 }
+
+/* Calculator pages that share calculators.js. */
+.calc__body { display: grid; gap: var(--sp-4); width: 100%; }
+.calc__body h3 { font-size: var(--step-1); }
+.calc__results .calc__card > div { display: grid; gap: 0; }
+.calc__results .calc__card dd { font-weight: 400; text-align: left; }
+.calc__results .calc__card dt { font-weight: 600; }
+.calc__checks { display: grid; gap: var(--sp-2); margin-top: var(--sp-4); }
+.calc--wide .calc__results .calc__body .is-text { text-align: left; white-space: normal; }
+[data-tool] .calc__row { align-items: stretch; }
+[data-tool] .calc__row > .field { display: grid; grid-template-rows: 1fr auto auto; }
+[data-tool] .calc__row .field__label { align-self: end; }

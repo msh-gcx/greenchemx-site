@@ -347,7 +347,19 @@
 
     // A tool page can name its topic. Its figures stay behind: the form asks for a general description.
     var question = form.querySelector('#problem');
-    var topic = { '#from=epoxy-amine-calculator': 'Epoxy–amine mix ratio: ', '#from=solvent-selector': 'Solvent change: ' }[location.hash];
+    var topic = {
+      '#from=epoxy-amine-calculator': 'Epoxy–amine mix ratio: ',
+      '#from=solvent-selector': 'Solvent change: ',
+      '#from=curing-agent-selector': 'Curing agent choice: ',
+      '#from=cure-glass-transition-calculator': 'Cure and glass transition: ',
+      '#from=epoxy-exotherm-calculator': 'Heat build-up during cure: ',
+      '#from=resin-solvent-match': 'Resin and solvent match: ',
+      '#from=coating-coverage-voc-calculator': 'Coating coverage and VOC: ',
+      '#from=surface-energy-calculator': 'Surface energy and wetting: ',
+      '#from=xps-peak-finder': 'XPS analysis: ',
+      '#from=composite-laminate-calculator': 'Composite laminate: ',
+      '#from=battery-electrode-calculator': 'Battery electrode: '
+    }[location.hash];
     if (question && !question.value && topic) {
       question.value = topic;
     }
