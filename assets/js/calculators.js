@@ -5,7 +5,7 @@
 
   function fmt(n) {
     var a = Math.abs(n), d = a >= 9.995 || a < 0.0005 ? 1 : a >= 0.0995 ? 2 : 3;
-    var s = n.toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
+    var s = n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
     return s.replace(/^-(?=[0.,]*$)/, '').replace('-', '−');
   }
   function has() { return Array.prototype.every.call(arguments, function (x) { return x !== null && x !== undefined; }); }
@@ -105,22 +105,22 @@
   // ------------------------------------------------------------ composite laminate
   function laminate(v) {
     var vf = v.plies * v.faw / (1000 * v.rhof * v.thickness);
-    if (vf >= 1) return { error: 'The fibre alone would fill more than the measured thickness. Check the fibre areal weight, the number of plies and the thickness.' };
+    if (vf >= 1) return { error: 'The fiber alone would fill more than the measured thickness. Check the fiber areal weight, the number of plies and the thickness.' };
     var r = {
-      vf: vf, main: ['Fibre volume fraction from thickness', fmt(100 * vf) + '%'],
+      vf: vf, main: ['Fiber volume fraction from thickness', fmt(100 * vf) + '%'],
       rows: [['Cured ply thickness (mm)', fmt(v.thickness / v.plies)]], notes: []
     };
-    if (vf > 0.785) r.notes.push('That is a very high fibre content. Parallel round fibres in a square pattern touch at 78.5%, so check the inputs.');
+    if (vf > 0.785) r.notes.push('That is a very high fiber content. Parallel round fibers in a square pattern touch at 78.5%, so check the inputs.');
     if (has(v.target)) {
       r.need = v.plies * v.faw / (1000 * v.rhof * v.target / 100);
-      r.rows.push(['Laminate thickness for the target fibre content (mm)', fmt(r.need)]);
+      r.rows.push(['Laminate thickness for the target fiber content (mm)', fmt(r.need)]);
     }
     if (has(v.wf, v.rhom, v.density)) {
       var w = v.wf / 100;
       r.voids = 1 - v.density * (w / v.rhof + (1 - w) / v.rhom);
       r.vfd = v.density * w / v.rhof;
-      r.rows.push(['Fibre volume fraction from density', fmt(100 * r.vfd) + '%'], ['Void content', fmt(100 * r.voids) + '%']);
-      if (r.voids < 0) r.notes.push('The void content is below zero, which is not physical. A small error in a density or in the fibre weight content is enough to cause this.');
+      r.rows.push(['Fiber volume fraction from density', fmt(100 * r.vfd) + '%'], ['Void content', fmt(100 * r.voids) + '%']);
+      if (r.voids < 0) r.notes.push('The void content is below zero, which is not physical. A small error in a density or in the fiber weight content is enough to cause this.');
       else r.notes.push('Void content is a small difference between large numbers. An error of 0.01 g/cm³ in the laminate density changes it by about ' + fmt(1 / (v.density / (1 - r.voids))) + ' percentage points.');
     }
     return r;
@@ -133,7 +133,7 @@
       rise: rise, peak: v.start + rise,
       main: ['Temperature with no heat loss', fmt(v.start + rise) + ' °C'],
       rows: [['Temperature rise', fmt(rise) + ' °C'], ['Heat released per gram of mix', fmt(rise * v.cp) + ' J/g']],
-      notes: ['This is the full-cure, no-heat-loss case. Thin sections usually lose heat more readily. The centre of a thick section can approach this temperature.',
+      notes: ['This is the full-cure, no-heat-loss case. Thin sections usually lose heat more readily. The center of a thick section can approach this temperature.',
         'Heat from decomposition is not counted. Check the thermal stability of the formulation and the supplier’s processing limits before mixing.']
     };
     return r;
@@ -144,16 +144,16 @@
     var solids = v.solids / (1 + v.thinner / 100);
     var r = {
       wet: 100 * v.dry / solids, spread: 10 * v.solids / v.dry,
-      litres: v.area * v.dry / (10 * v.solids) / (1 - v.loss / 100), notes: []
+      liters: v.area * v.dry / (10 * v.solids) / (1 - v.loss / 100), notes: []
     };
     r.main = ['Wet film thickness (µm)', fmt(r.wet)];
-    r.rows = [['Theoretical coverage (m² per litre of paint)', fmt(r.spread)], ['Paint needed, with losses (litres)', fmt(r.litres)]];
-    if (v.thinner) r.rows.push(['Thinner needed (litres)', fmt(r.litres * v.thinner / 100)]);
+    r.rows = [['Theoretical coverage (m² per liter of paint)', fmt(r.spread)], ['Paint needed, with losses (liters)', fmt(r.liters)]];
+    if (v.thinner) r.rows.push(['Thinner needed (liters)', fmt(r.liters * v.thinner / 100)]);
     if (has(v.density, v.weight)) {
       var water = v.water || 0, voc = 10 * v.density * (100 - v.weight - water);
       var rest = 1 - v.density * water / 100;
       if (v.weight + water > 100) return { error: 'Solids and water add up to more than 100% by weight.' };
-      if (rest <= 0) return { error: 'The water would fill the whole litre of paint. Check the density and the water content.' };
+      if (rest <= 0) return { error: 'The water would fill the whole liter of paint. Check the density and the water content.' };
       r.voc = voc;
       r.vocLess = voc / rest;
       r.rows.push(['VOC of the paint as supplied (g/L)', fmt(voc)]);
@@ -190,12 +190,12 @@
     ['C 1s', 'C–C and C–H, including surface contamination', 284.8, 285, 1], ['C 1s', 'C–O', 286, 286, 1],
     ['C 1s', 'C–N or C–S', 286.1, 287, 2], ['C 1s', 'C=O, including carboxyl and ester', 287.5, 289, '1, 9'], ['C 1s', 'Carbonate', 288, 290, 1],
     ['C 1s', 'CF₂', 292, 292, 1], ['C 1s', 'CF₃', 293, 293, 1],
-    ['O 1s', 'Aluminium oxide', 531.1, 531.1, 1], ['O 1s', 'Metal carbonate', 531, 532, 1],
+    ['O 1s', 'Aluminum oxide', 531.1, 531.1, 1], ['O 1s', 'Metal carbonate', 531, 532, 1],
     ['O 1s', 'Organic oxygen (C–O and C=O overlap)', 531.5, 533, 1], ['O 1s', 'Silica', 532.9, 532.9, 1],
     ['N 1s', 'Amine', 399.5, 400, '2, 3'], ['N 1s', 'Protonated amine', 400.9, 401.9, '2, 3'], ['N 1s', 'Nitrate', 407.1, 409.1, 2],
     ['F 1s', 'Organic fluorine (C–F)', 687.2, 689, '4, 7'],
     ['Si 2p', 'Silicone (Si–C)', 102.6, 102.6, 5], ['Si 2p', 'Silica (Si–O)', 103.2, 103.5, '2, 5'],
-    ['S 2p', 'Thiol, thioether or disulfide', 163.1, 163.7, '2, 6'], ['S 2p', 'Oxidised sulfur, such as sulfite or sulfate', 167.5, 168.9, '2, 6'],
+    ['S 2p', 'Thiol, thioether or disulfide', 163.1, 163.7, '2, 6'], ['S 2p', 'Oxidized sulfur, such as sulfite or sulfate', 167.5, 168.9, '2, 6'],
     ['Ti 2p₃/₂', 'Titanium metal', 454.1, 454.1, 1], ['Ti 2p₃/₂', 'Titanium nitride', 454.9, 454.9, 1], ['Ti 2p₃/₂', 'Titanium dioxide', 458.2, 458.5, 1]
   ];
 
@@ -224,39 +224,39 @@
   // ------------------------------------------------------------ curing agent selector
   // temp and time: conditions the chemistry normally meets. good and poor: scored against priorities and limits.
   var AGENTS = [
-    { name: 'Aliphatic amine', app: 'coating adhesive composite flooring casting', temp: 'room warm', time: 'minutes', good: 'chemical viscosity', poor: 'flexible odour damp',
-      why: 'cures quickly at room temperature, with low viscosity', trade: 'short working time, high heat release, odour, and surface blush in humid air', test: 'heat build-up in small monitored trials, and surface appearance in humid air' },
-    { name: 'Polyetheramine', app: 'adhesive composite flooring casting', temp: 'room warm', time: 'hours', good: 'flexible colour viscosity odour', poor: 'heat',
-      why: 'long working time, low viscosity, very low colour and good flexibility', trade: 'slow cure and a moderate glass transition (about 25–100 °C)', test: 'time to handling strength at the lowest cure temperature, and glass transition' },
-    { name: 'Cycloaliphatic amine', app: 'coating adhesive composite flooring casting', temp: 'room warm hot', time: 'hour', good: 'heat colour chemical viscosity', poor: 'flexible',
-      why: 'very low colour, with a high glass transition after a baked cure', trade: 'somewhat brittle, and full properties need heat', test: 'glass transition and impact after the real cure schedule' },
-    { name: 'Polyamide', app: 'coating adhesive', temp: 'room', time: 'hour hours', good: 'flexible', poor: 'viscosity colour heat',
-      why: 'flexible, with very good corrosion resistance and a forgiving mix ratio', trade: 'higher viscosity, colour, and sluggish cure in the cold', test: 'cure at the lowest site temperature, and corrosion resistance' },
-    { name: 'Amidoamine', app: 'coating adhesive flooring', temp: 'room', time: 'hour', good: '', poor: 'colour heat',
-      why: 'properties between those of amines and polyamides', trade: 'coloured, with a moderate glass transition', test: 'adhesion to the real substrate, and chemical resistance' },
-    { name: 'Phenalkamine', app: 'coating flooring', temp: 'cold room', time: 'hour', good: 'damp chemical', poor: 'colour viscosity heat flexible',
-      why: 'cures at temperatures down to about freezing, with chemical resistance', trade: 'dark colour and high viscosity', test: 'through-cure and surface tack at the lowest site temperature and highest humidity' },
-    { name: 'Aromatic amine', app: 'coating adhesive composite casting', temp: 'hot', time: 'hours', good: 'heat chemical', poor: 'viscosity colour flexible',
+    { name: 'Aliphatic amine', app: 'coating adhesive composite flooring casting', temp: 'room warm', time: 'minutes', good: 'chemical viscosity', poor: 'flexible odor damp',
+      why: 'cures quickly at room temperature, with low viscosity', trade: 'short working time, high heat release, odor, and surface blush in humid air', test: 'heat build-up in small monitored trials, and surface appearance in humid air' },
+    { name: 'Polyetheramine', app: 'adhesive composite flooring casting', temp: 'room warm', time: 'hours', good: 'flexible color viscosity odor', poor: 'heat',
+      why: 'long working time, low viscosity, very low color and good flexibility', trade: 'slow cure and a moderate glass transition (about 25–100 °C)', test: 'time to handling strength at the lowest cure temperature, and glass transition' },
+    { name: 'Cycloaliphatic amine', app: 'coating adhesive composite flooring casting', temp: 'room warm hot', time: 'hour', good: 'heat color chemical viscosity', poor: 'flexible',
+      why: 'very low color, with a high glass transition after a baked cure', trade: 'somewhat brittle, and full properties need heat', test: 'glass transition and impact after the real cure schedule' },
+    { name: 'Polyamide', app: 'coating adhesive', temp: 'room', time: 'hour hours', good: 'flexible', poor: 'viscosity color heat',
+      why: 'flexible, with very good corrosion resistance and a forgiving mix ratio', trade: 'higher viscosity, color, and sluggish cure in the cold', test: 'cure at the lowest site temperature, and corrosion resistance' },
+    { name: 'Amidoamine', app: 'coating adhesive flooring', temp: 'room', time: 'hour', good: '', poor: 'color heat',
+      why: 'properties between those of amines and polyamides', trade: 'colored, with a moderate glass transition', test: 'adhesion to the real substrate, and chemical resistance' },
+    { name: 'Phenalkamine', app: 'coating flooring', temp: 'cold room', time: 'hour', good: 'damp chemical', poor: 'color viscosity heat flexible',
+      why: 'cures at temperatures down to about freezing, with chemical resistance', trade: 'dark color and high viscosity', test: 'through-cure and surface tack at the lowest site temperature and highest humidity' },
+    { name: 'Aromatic amine', app: 'coating adhesive composite casting', temp: 'hot', time: 'hours', good: 'heat chemical', poor: 'viscosity color flexible',
       why: 'high glass transition (about 160–220 °C in some formulations) and strength after a heated cure', trade: 'needs a hot cure, is often solid, and some types carry serious health classifications', test: 'glass transition after the full cure schedule; check the safety data sheet and local rules first' },
     { name: 'Anhydride', app: 'composite casting', temp: 'hot', time: 'hours', good: 'heat viscosity', poor: 'damp flexible',
       why: 'long working time and low heat release, which suit large castings and electrical insulation', trade: 'usually needs a heated cure, often with an accelerator, and must be kept dry', test: 'heat build-up in small monitored trials, and electrical properties' },
     { name: 'Dicyandiamide', app: 'coating adhesive composite', temp: 'hot', time: 'onepart', good: 'heat', poor: 'flexible',
       why: 'one-part systems with a storage life of months', trade: 'cures at about 160–180 °C unless accelerated, and releases much heat, so it suits thin sections', test: 'storage stability with the chosen accelerator, and heat release in small monitored trials' },
-    { name: 'Mercaptan', app: 'adhesive', temp: 'cold room', time: 'minutes', good: '', poor: 'odour heat chemical',
-      why: 'sets in minutes and cures below 0 °C with an amine accelerator', trade: 'very short working time and odour', test: 'strength development at the lowest use temperature, and long-term heat and water exposure' }
+    { name: 'Mercaptan', app: 'adhesive', temp: 'cold room', time: 'minutes', good: '', poor: 'odor heat chemical',
+      why: 'sets in minutes and cures below 0 °C with an amine accelerator', trade: 'very short working time and odor', test: 'strength development at the lowest use temperature, and long-term heat and water exposure' }
   ];
   var WORDS = {
     app: { coating: 'coating', adhesive: 'adhesive', composite: 'composite', flooring: 'flooring', casting: 'casting' },
     temp: { cold: '0–10 °C', room: 'room temperature', warm: '60–100 °C', hot: 'above 120 °C' },
     time: { minutes: 'minutes', hour: 'about an hour', hours: 'several hours', onepart: 'one-part storage' },
-    want: { chemical: 'chemical resistance', flexible: 'flexibility', heat: 'heat resistance', damp: 'damp conditions', colour: 'low colour' },
-    limit: { odour: 'low odour', viscosity: 'low viscosity' }
+    want: { chemical: 'chemical resistance', flexible: 'flexibility', heat: 'heat resistance', damp: 'damp conditions', color: 'low color' },
+    limit: { odor: 'low odor', viscosity: 'low viscosity' }
   };
 
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function fits(a, key, value) { return a[key].split(' ').indexOf(value) >= 0; }
 
-  // Search on Knowde by chemistry, so no single supplier is favoured. Knowde lists mercaptan hardeners as thiols.
+  // Search on Knowde by chemistry, so no single supplier is favored. Knowde lists mercaptan hardeners as thiols.
   function knowde(name) {
     var term = (name === 'Mercaptan' ? 'thiol' : name.toLowerCase()) + ' curing agent';
     return 'https://www.knowde.com/f/k_' + encodeURIComponent(term) + '/products';

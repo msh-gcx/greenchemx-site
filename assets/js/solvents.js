@@ -3,7 +3,7 @@
    boiling point (C), lowest reported closed-cup flash point (C), suggestion class, and 1 for a peroxide former
    (PubChem reactivity alert or chemical dangers; cyclohexanol from the University of Texas list).
    Class 0: none on file.
-   Class 1: suspected. EU category 2 for cancer, genetic damage or reproduction, harmonised or reported by at
+   Class 1: suspected. EU category 2 for cancer, genetic damage or reproduction, harmonized or reported by at
    least 10% of notifiers, or IARC group 2A or 2B.
    Class 2: never suggested. EU category 1 for the same (same rule), or for organ damage; fatal on short
    exposure; ozone-depleting. Held back by hand: sulfolane, pyridine, morpholine (react with many resins),

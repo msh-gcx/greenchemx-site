@@ -52,7 +52,7 @@ test('exotherm and coating', () => {
   const e = { heat: 450, reactive: 100, cp: 1.8, start: 25, cured: 0 };
   near(c.exotherm(e).peak, 275); near(c.exotherm({ ...e, reactive: 50, cured: 50 }).rise, 62.5);
   const p = { dry: 100, solids: 65, thinner: 0, area: 100, loss: 0, density: null, weight: null, water: null };
-  near(c.coating(p).spread, 6.5); near(c.coating(p).wet, 153.85); near(c.coating(p).litres, 15.38); near(c.coating({ ...p, loss: 50 }).litres, 30.77);
+  near(c.coating(p).spread, 6.5); near(c.coating(p).wet, 153.85); near(c.coating(p).liters, 15.38); near(c.coating({ ...p, loss: 50 }).liters, 30.77);
   // Solids volume laid down is the same with thinner: wet film x reduced solids = dry film.
   near(c.coating({ ...p, thinner: 10 }).wet * 0.65 / 1.1, 100, 1e-9);
   const w = c.coating({ ...p, density: 1.2, weight: 50, water: 40 });
@@ -80,7 +80,7 @@ test('curing agents: every combination gives an answer or a way forward', () => 
   const on = (list) => Object.fromEntries(Object.keys(c.WORDS.want).map((k) => [k, list.includes(k)]));
   const wants = Object.keys(c.WORDS.want), sets = [[], ...wants.map((w) => [w]), ...wants.flatMap((a, i) => wants.slice(i + 1).map((b) => [a, b]))];
   for (const app in c.WORDS.app) for (const temp in c.WORDS.temp) for (const time in c.WORDS.time)
-    for (const w of sets) for (const limit of ['none', 'odour', 'viscosity']) {
+    for (const w of sets) for (const limit of ['none', 'odor', 'viscosity']) {
       const r = c.curing({ app, temp, time, limit, ...on(w) });
       assert.ok(!r.error && r.cards.length && r.cards.every((k) => k.rows.length));
       if (r.names.length) r.cards.forEach((k) => assert.match(k.find, /^https:\/\/www\.knowde\.com\/f\/k_[a-z%0-9]+\/products$/));
@@ -89,7 +89,7 @@ test('curing agents: every combination gives an answer or a way forward', () => 
   assert.equal(c.curing({ app: 'coating', temp: 'cold', time: 'hour', limit: 'none', ...on(['damp']) }).names[0], 'Phenalkamine');
   assert.equal(c.curing({ app: 'adhesive', temp: 'hot', time: 'onepart', limit: 'none', ...on([]) }).names[0], 'Dicyandiamide');
   assert.equal(c.curing({ app: 'composite', temp: 'warm', time: 'hours', limit: 'none', ...on(['flexible']) }).names[0], 'Polyetheramine');
-  assert.ok(c.curing({ app: 'coating', temp: 'room', time: 'hour', limit: 'none', ...on(['heat', 'damp', 'colour']) }).error);
+  assert.ok(c.curing({ app: 'coating', temp: 'room', time: 'hour', limit: 'none', ...on(['heat', 'damp', 'color']) }).error);
 });
 
 test('numbers read cleanly', () => {

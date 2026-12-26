@@ -45,7 +45,7 @@
   }
 
   function format(n) {
-    if (n >= 9.995) return n.toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    if (n >= 9.995) return n.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     return n >= 0.005 ? n.toFixed(2) : String(Number(n.toPrecision(1)));
   }
 
@@ -174,7 +174,7 @@
     put('volume', r.volume ? '100 : ' + format(r.volume) : 'Add every density');
     put('eew', format(r.eew));
     put('ahew', format(r.ahew));
-    put('batch', Number(s.batch).toLocaleString('en-GB'));
+    put('batch', Number(s.batch).toLocaleString('en-US'));
 
     var body = out.querySelector('tbody');
     body.textContent = '';

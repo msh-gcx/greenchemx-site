@@ -1,5 +1,5 @@
 /* =============================================================================
-   GreenChemX — site behaviour
+   GreenChemX — site behavior
    No dependencies. Every animation is opt-out via prefers-reduced-motion.
    ============================================================================= */
 
