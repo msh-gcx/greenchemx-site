@@ -83,6 +83,7 @@ test('curing agents: every combination gives an answer or a way forward', () => 
     for (const w of sets) for (const limit of ['none', 'odour', 'viscosity']) {
       const r = c.curing({ app, temp, time, limit, ...on(w) });
       assert.ok(!r.error && r.cards.length && r.cards.every((k) => k.rows.length));
+      if (r.names.length) r.cards.forEach((k) => assert.match(k.find, /^https:\/\/www\.knowde\.com\/f\/k_[a-z%0-9]+\/products$/));
       r.names.forEach((n) => { const a = c.AGENTS.find((x) => x.name === n); assert.ok(a.app.includes(app) && a.temp.includes(temp) && a.time.split(' ').includes(time)); });
     }
   assert.equal(c.curing({ app: 'coating', temp: 'cold', time: 'hour', limit: 'none', ...on(['damp']) }).names[0], 'Phenalkamine');

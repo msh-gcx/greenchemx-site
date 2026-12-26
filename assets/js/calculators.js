@@ -256,6 +256,12 @@
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function fits(a, key, value) { return a[key].split(' ').indexOf(value) >= 0; }
 
+  // Search on Knowde by chemistry, so no single supplier is favoured. Knowde lists mercaptan hardeners as thiols.
+  function knowde(name) {
+    var term = (name === 'Mercaptan' ? 'thiol' : name.toLowerCase()) + ' curing agent';
+    return 'https://www.knowde.com/f/k_' + encodeURIComponent(term) + '/products';
+  }
+
   function curing(v) {
     var wants = Object.keys(WORDS.want).filter(function (k) { return v[k]; });
     if (wants.length > 2) return { error: 'Choose up to two priorities.' };
@@ -274,12 +280,13 @@
     if (found.length) {
       return {
         names: found.map(function (f) { return f.a.name; }), main: ['Consider first', found[0].a.name], rows: [],
-        notes: ['Temperature and working time are broad ranges. Confirm both for the chosen grade at the real mixing temperature and batch size.'],
+        notes: ['Temperature and working time are broad ranges. Confirm both for the chosen grade at the real mixing temperature and batch size.',
+          'Knowde is an independent marketplace. Its listings are search results, not recommendations.'],
         cards: found.map(function (f) {
-          var rows = [['Why it fits', cap(f.a.why)], ['Trade-off', cap(f.a.trade)], ['Test first', cap(f.a.test)]];
-          if (f.good.length) rows.unshift(['Meets', cap(f.good.map(label).join(', '))]);
-          if (f.poor.length) rows.splice(f.good.length ? 1 : 0, 0, ['Weak on', cap(f.poor.map(label).join(', '))]);
-          return { title: f.a.name, rows: rows };
+          return {
+            title: f.a.name, good: f.good.map(label), poor: f.poor.map(label), find: knowde(f.a.name),
+            rows: [['Why it fits', cap(f.a.why)], ['Trade-off', cap(f.a.trade)], ['Test first', cap(f.a.test)]]
+          };
         })
       };
     }
@@ -348,6 +355,19 @@
     });
     return dl;
   }
+  function agentCard(c, first) {
+    var card = el('article', '', 'agent' + (first ? ' agent--first' : '')), tags = el('ul', '', 'agent__tags'), a = el('a', 'Find suppliers on Knowde', 'agent__find');
+    if (first) card.appendChild(el('p', 'Consider first', 'agent__flag'));
+    card.appendChild(el('h3', c.title));
+    c.good.forEach(function (t) { tags.appendChild(el('li', 'Meets: ' + t, 'is-good')); });
+    c.poor.forEach(function (t) { tags.appendChild(el('li', 'Weak on: ' + t)); });
+    if (tags.firstChild) card.appendChild(tags);
+    card.appendChild(list(c.rows));
+    a.href = c.find; a.target = '_blank'; a.rel = 'noopener';
+    a.appendChild(el('span', ' for ' + c.title.toLowerCase() + ' curing agents (opens in a new tab)', 'sr-only'));
+    card.appendChild(a);
+    return card;
+  }
   function table(t) {
     var e = el('table'), head = e.createTHead().insertRow(), tb;
     e.insertBefore(el('caption', t.caption), e.firstChild);
@@ -375,9 +395,11 @@
     message.textContent = r.error || r.main[0] + ': ' + r.main[1];
     if (r.error) return;
     body.textContent = '';
-    body.appendChild(list(r.rows, r.main));
+    var agents = r.cards && r.cards[0].find;
+    if (!agents) body.appendChild(list(r.rows, r.main));
     if (r.table) body.appendChild(table(r.table));
-    (r.cards || []).forEach(function (c) {
+    (r.cards || []).forEach(function (c, i) {
+      if (agents) return body.appendChild(agentCard(c, !i));
       body.appendChild(el('h3', c.title));
       var dl = list(c.rows); dl.className = 'calc__card'; body.appendChild(dl);
     });
