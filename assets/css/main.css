@@ -526,7 +526,7 @@ p {
 .nav {
   display: flex;
   align-items: center;
-  gap: var(--sp-5);
+  gap: var(--sp-4);
   min-height: 4.5rem;
 }
 
@@ -570,9 +570,9 @@ p {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  padding: 0.5rem 0.75rem;
+  padding: 0.5rem;
   white-space: nowrap;
-  font-size: 0.9375rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--fg-muted);
   border-radius: var(--radius);
@@ -594,8 +594,8 @@ p {
 .nav__link.is-current::after {
   content: '';
   position: absolute;
-  left: 0.75rem;
-  right: 0.75rem;
+  left: 0.5rem;
+  right: 0.5rem;
   bottom: 0.1rem;
   height: 2px;
   background: var(--accent);
