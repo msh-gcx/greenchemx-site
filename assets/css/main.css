@@ -526,7 +526,7 @@ p {
 .nav {
   display: flex;
   align-items: center;
-  gap: var(--sp-4);
+  gap: var(--sp-3);
   min-height: 4.5rem;
 }
 
@@ -561,7 +561,6 @@ p {
 .nav__links {
   display: none;
   align-items: center;
-  gap: var(--sp-1);
   list-style: none;
   padding: 0;
 }
@@ -768,7 +767,7 @@ p {
 .nav__actions {
   display: flex;
   align-items: center;
-  gap: var(--sp-2);
+  gap: var(--sp-1);
   flex: none;
 }
 
@@ -803,12 +802,39 @@ p {
   display: block;
 }
 
+.nav__account {
+  padding: 0.625rem 0.25rem;
+  margin-right: 0.25rem;
+  color: var(--fg);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nav__account:hover {
+  text-decoration: underline;
+}
+
 .nav__cta {
   display: none;
 }
 
 .nav__toggle {
   display: inline-flex;
+}
+
+@media (max-width: 39.999rem) {
+  .nav__actions {
+    gap: 0;
+  }
+}
+
+/* The smallest screens keep the logo mark; the link still has its name. */
+@media (max-width: 23.4rem) {
+  .nav .brand__name {
+    position: absolute;
+    clip-path: inset(50%);
+  }
 }
 
 @media (min-width: 40rem) {
