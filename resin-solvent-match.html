@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,66 +274,28 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc calc--wide">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="resin-match" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/resin-solvent-match.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/resin-solvent-match.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Resin or Polymer (MPa<sup>½</sup>)</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="d">Dispersion, δD</label>
-                  <input type="number" inputmode="decimal" step="any" id="d" name="d" data-name="the dispersion parameter" data-rule="Enter a number above 0." data-example="18" aria-describedby="d-error" data-above="0">
-                  <p class="field__error" id="d-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="p">Polar, δP</label>
-                  <input type="number" inputmode="decimal" step="any" id="p" name="p" data-name="the polar parameter" data-rule="Enter a number from 0." data-example="10" aria-describedby="p-error" min="0">
-                  <p class="field__error" id="p-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="h">Hydrogen bonding, δH</label>
-                  <input type="number" inputmode="decimal" step="any" id="h" name="h" data-name="the hydrogen-bonding parameter" data-rule="Enter a number from 0." data-example="8" aria-describedby="h-error" min="0">
-                  <p class="field__error" id="h-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="r">Radius, R<sub>0</sub></label>
-                  <input type="number" inputmode="decimal" step="any" id="r" name="r" data-name="the radius" data-rule="Enter a number above 0." data-example="8" aria-describedby="r-error" data-above="0">
-                  <p class="field__error" id="r-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Take all four from the same supplier or publication. The example values are illustrative and do not describe a product.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Limit</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="flash">Lowest flash point (°C) (optional)</label>
-                  <input type="number" inputmode="text" step="any" id="flash" name="flash" data-name="the lowest flash point" data-rule="Enter a number from -100." data-example="" aria-describedby="flash-error" min="-100" data-optional>
-                  <p class="field__error" id="flash-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">A solvent with no flash point on file is left out when this limit is set.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Resin or Polymer (MPa½)</h3>
+            <dl><div><dt>Dispersion, δD</dt><dd>18</dd></div><div><dt>Polar, δP</dt><dd>10</dd></div><div><dt>Hydrogen bonding, δH</dt><dd>8</dd></div><div><dt>Radius, R0</dt><dd>8</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Solvents inside the radius</dt><dd>29 of 65</dd></div></dl><table><caption>Closest solvents</caption><thead><tr><th scope="col">Solvent</th><th scope="col">RED</th><th scope="col">Boils, °C</th><th scope="col">Flash, °C</th></tr></thead><tbody><tr><th scope="row">gamma-Valerolactone</th><td>0.38</td><td>207.8</td><td>81.1</td></tr><tr><th scope="row">Cyrene (dihydrolevoglucosenone)</th><td>0.39</td><td>227</td><td>108</td></tr><tr><th scope="row">Cyclohexanone (can form peroxides)</th><td>0.42</td><td>156</td><td>44</td></tr><tr><th scope="row">Methyl ethyl ketone (MEK)</th><td>0.63</td><td>80</td><td>-9</td></tr><tr><th scope="row">Acetone</th><td>0.64</td><td>56</td><td>-20</td></tr><tr><th scope="row">Acetophenone</th><td>0.69</td><td>202</td><td>76</td></tr><tr><th scope="row">Diethylene glycol monobutyl ether (can form peroxides)</th><td>0.70</td><td>230</td><td>78</td></tr><tr><th scope="row">Diethylene glycol monoethyl ether (can form peroxides)</th><td>0.71</td><td>202</td><td>91.1</td></tr><tr><th scope="row">Methyl acetate</th><td>0.72</td><td>57</td><td>-13</td></tr><tr><th scope="row">3-Pentanone</th><td>0.75</td><td>102</td><td>12.8</td></tr><tr><th scope="row">Dimethyl adipate</th><td>0.78</td><td>Not on file</td><td>107</td></tr><tr><th scope="row">n-Butyl lactate</th><td>0.79</td><td>187.8</td><td>71.1</td></tr><tr><th scope="row">Ethyl lactate</th><td>0.81</td><td>154</td><td>46.1</td></tr><tr><th scope="row">Ethyl acetate (can form peroxides)</th><td>0.81</td><td>77</td><td>-4</td></tr><tr><th scope="row">2-Methyltetrahydrofuran (can form peroxides)</th><td>0.82</td><td>80</td><td>-10</td></tr></tbody></table><p class="field__hint">Below 1 suggests the solvent dissolves the resin, near 1 is uncertain, and above 1 suggests it does not.</p></div>
           </div>
         </div>
 
@@ -351,7 +313,7 @@
           <p>The relative energy difference compares the distance with the radius: <a class="link" href="#src-1">[1]</a></p>
           <p class="calc__formula">RED = R<sub>a</sub> ÷ R<sub>0</sub></p>
           <p>Below 1 the solvent is likely to dissolve the resin. Close to 1 the result is uncertain, and above 1 it is unlikely.</p>
-          <p>Solvent values and their sources are those of the <a class="link" href="solvent-selector.html">Solvent Selector</a>, which finds a replacement for a known solvent.</p>
+          <p>Solvent values and their sources are those of the <a class="link" href="https://data.greenchemx.com/tools/solvent-selector.html">Solvent Selector</a>, which finds a replacement for a known solvent.</p>
         </div>
         <div class="prose" data-reveal>
           <h2>Limits and Checks</h2>
@@ -359,7 +321,7 @@
             <li>RED is a screening guide. It does not give the amount that dissolves, the speed or the viscosity.</li>
             <li>Crystalline and crosslinked polymers may swell or stay solid even when RED is below 1.</li>
             <li>Resins can react with some solvents. Ketones react with amine hardeners, and alcohols with isocyanates.</li>
-            <li>Water and solvents flagged by the hazard screen of the <a class="link" href="solvent-selector.html">Solvent Selector</a> are left out. The screen does not cover every hazard, so check the current safety data sheet of each candidate.</li>
+            <li>Water and solvents flagged by the hazard screen of the <a class="link" href="https://data.greenchemx.com/tools/solvent-selector.html">Solvent Selector</a> are left out. The screen does not cover every hazard, so check the current safety data sheet of each candidate.</li>
             <li>A missing flash point does not mean non-flammable.</li>
           </ul>
           <h3>Sources</h3>
@@ -439,8 +401,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/solvents.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/resin-solvent-match.html' + location.hash);
+</script>
 </body>
 </html>

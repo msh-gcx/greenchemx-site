@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,103 +274,34 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="electrode" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/battery-electrode-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/battery-electrode-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Coating, One Side</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="loading">Dry coating weight (mg/cm²)</label>
-                  <input type="number" inputmode="decimal" step="any" id="loading" name="loading" data-name="the coating weight" data-rule="Enter a number above 0." data-example="24" aria-describedby="loading-error" data-above="0">
-                  <p class="field__error" id="loading-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="thickness">Coating thickness, without foil (µm)</label>
-                  <input type="number" inputmode="decimal" step="any" id="thickness" name="thickness" data-name="the coating thickness" data-rule="Enter a number above 0." data-example="80" aria-describedby="thickness-error" data-above="0">
-                  <p class="field__error" id="thickness-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Composition (% by Weight)</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="active">Active material</label>
-                  <input type="number" inputmode="decimal" step="any" id="active" name="active" data-name="the active material content" data-rule="Enter a number above 0 and up to 100." data-example="95" aria-describedby="active-error" data-above="0" max="100">
-                  <p class="field__error" id="active-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="carbon">Conductive additive</label>
-                  <input type="number" inputmode="decimal" step="any" id="carbon" name="carbon" data-name="the conductive additive content" data-rule="Enter a number from 0 up to 100." data-example="2" aria-describedby="carbon-error" min="0" max="100">
-                  <p class="field__error" id="carbon-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="binder">Binder</label>
-                  <input type="number" inputmode="decimal" step="any" id="binder" name="binder" data-name="the binder content" data-rule="Enter a number from 0 up to 100." data-example="3" aria-describedby="binder-error" min="0" max="100">
-                  <p class="field__error" id="binder-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Densities (g/cm³)</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="rhoa">Active material</label>
-                  <input type="number" inputmode="decimal" step="any" id="rhoa" name="rhoa" data-name="the density of the active material" data-rule="Enter a number above 0." data-example="4.76" aria-describedby="rhoa-error" data-above="0">
-                  <p class="field__error" id="rhoa-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="rhoc">Conductive additive (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="rhoc" name="rhoc" data-name="the density of the conductive additive" data-rule="Enter a number above 0." data-example="2.25" aria-describedby="rhoc-error" data-above="0" data-optional>
-                  <p class="field__error" id="rhoc-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="rhob">Binder (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="rhob" name="rhob" data-name="the density of the binder" data-rule="Enter a number above 0." data-example="1.77" aria-describedby="rhob-error" data-above="0" data-optional>
-                  <p class="field__error" id="rhob-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Capacity</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="capacity">Reversible capacity of the active material (mAh/g)</label>
-                  <input type="number" inputmode="decimal" step="any" id="capacity" name="capacity" data-name="the capacity of the active material" data-rule="Enter a number above 0." data-example="175" aria-describedby="capacity-error" data-above="0">
-                  <p class="field__error" id="capacity-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="role">This electrode is the</label>
-                  <select id="role" name="role" data-name="which electrode this is" data-example="positive"><option value="positive">positive electrode</option><option value="negative">negative electrode</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="other">Areal capacity of the opposite electrode (mAh/cm²) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="other" name="other" data-name="the areal capacity of the opposite electrode" data-rule="Enter a number above 0." data-example="4.5" aria-describedby="other-error" data-above="0" data-optional>
-                  <p class="field__error" id="other-error"></p>
-                </div>
-              </div>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Coating, One Side</h3>
+            <dl><div><dt>Dry coating weight (mg/cm²)</dt><dd>24</dd></div><div><dt>Coating thickness, without foil (µm)</dt><dd>80</dd></div></dl>
+            <h3>Composition (% by Weight)</h3>
+            <dl><div><dt>Active material</dt><dd>95</dd></div><div><dt>Conductive additive</dt><dd>2</dd></div><div><dt>Binder</dt><dd>3</dd></div></dl>
+            <h3>Densities (g/cm³)</h3>
+            <dl><div><dt>Active material</dt><dd>4.76</dd></div><div><dt>Conductive additive</dt><dd>2.25</dd></div><div><dt>Binder</dt><dd>1.77</dd></div></dl>
+            <h3>Capacity</h3>
+            <dl><div><dt>Reversible capacity of the active material (mAh/g)</dt><dd>175</dd></div><div><dt>This electrode is the</dt><dd>positive electrode</dd></div><div><dt>Areal capacity of the opposite electrode (mAh/cm²)</dt><dd>4.5</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Porosity</dt><dd>32.4%</dd></div><div><dt>Coating density (g/cm³)</dt><dd>3.00</dd></div><div><dt>Density of the solids (g/cm³)</dt><dd>4.44</dd></div><div><dt>Areal capacity, one side (mAh/cm²)</dt><dd>3.99</dd></div><div><dt>Capacity per coating volume (mAh/cm³)</dt><dd>498.8</dd></div><div><dt>Negative to positive capacity ratio (N/P)</dt><dd>1.13</dd></div></dl></div>
           </div>
         </div>
 
@@ -478,7 +409,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/battery-electrode-calculator.html' + location.hash);
+</script>
 </body>
 </html>

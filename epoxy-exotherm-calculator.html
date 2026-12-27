@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,65 +274,30 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="exotherm" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/epoxy-exotherm-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/epoxy-exotherm-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Material</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="heat">Heat of cure (J/g of resin and hardener)</label>
-                  <input type="number" inputmode="decimal" step="any" id="heat" name="heat" data-name="the heat of cure" data-rule="Enter a number above 0." data-example="450" aria-describedby="heat-error" data-above="0">
-                  <p class="field__error" id="heat-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="reactive">Resin and hardener in the mix (% by weight)</label>
-                  <input type="number" inputmode="decimal" step="any" id="reactive" name="reactive" data-name="the resin and hardener content" data-rule="Enter a number above 0 and up to 100." data-example="100" aria-describedby="reactive-error" data-above="0" max="100" value="100">
-                  <p class="field__error" id="reactive-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="cp">Specific heat of the mix (J/g·°C)</label>
-                  <input type="number" inputmode="decimal" step="any" id="cp" name="cp" data-name="the specific heat" data-rule="Enter a number above 0." data-example="1.8" aria-describedby="cp-error" data-above="0">
-                  <p class="field__error" id="cp-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Lower the resin and hardener content when the mix contains filler. The specific heat is for the whole mix.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Start</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="start">Starting temperature (°C)</label>
-                  <input type="number" inputmode="text" step="any" id="start" name="start" data-name="the starting temperature" data-rule="Enter a number from -50 up to 250." data-example="25" aria-describedby="start-error" min="-50" max="250">
-                  <p class="field__error" id="start-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="cured">Cure already completed (%)</label>
-                  <input type="number" inputmode="decimal" step="any" id="cured" name="cured" data-name="the cure already completed" data-rule="Enter a number from 0 up to 99.9." data-example="0" aria-describedby="cured-error" min="0" max="99.9" value="0">
-                  <p class="field__error" id="cured-error"></p>
-                </div>
-              </div>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Material</h3>
+            <dl><div><dt>Heat of cure (J/g of resin and hardener)</dt><dd>450</dd></div><div><dt>Resin and hardener in the mix (% by weight)</dt><dd>100</dd></div><div><dt>Specific heat of the mix (J/g·°C)</dt><dd>1.8</dd></div></dl>
+            <h3>Start</h3>
+            <dl><div><dt>Starting temperature (°C)</dt><dd>25</dd></div><div><dt>Cure already completed (%)</dt><dd>0</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Temperature with no heat loss</dt><dd>275.0&nbsp;°C</dd></div><div><dt>Temperature rise</dt><dd>250.0&nbsp;°C</dd></div><div><dt>Heat released per gram of mix</dt><dd>450.0 J/g</dd></div></dl><p class="field__hint">This is the full-cure, no-heat-loss case. Thin sections usually lose heat more readily. The center of a thick section can approach this temperature.</p><p class="field__hint">Heat from decomposition is not counted. Check the thermal stability of the formulation and the supplier’s processing limits before mixing.</p></div>
           </div>
         </div>
 
@@ -438,7 +403,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html' + location.hash);
+</script>
 </body>
 </html>

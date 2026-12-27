@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,80 +274,30 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="laminate" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/composite-laminate-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/composite-laminate-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Laminate</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="faw">Fiber areal weight per ply (g/m²)</label>
-                  <input type="number" inputmode="decimal" step="any" id="faw" name="faw" data-name="the fiber areal weight" data-rule="Enter a number above 0." data-example="200" aria-describedby="faw-error" data-above="0">
-                  <p class="field__error" id="faw-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="plies">Number of plies</label>
-                  <input type="number" inputmode="decimal" step="any" id="plies" name="plies" data-name="the number of plies" data-rule="Enter a number above 0." data-example="8" aria-describedby="plies-error" data-above="0">
-                  <p class="field__error" id="plies-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="rhof">Fiber density (g/cm³)</label>
-                  <input type="number" inputmode="decimal" step="any" id="rhof" name="rhof" data-name="the fiber density" data-rule="Enter a number above 0." data-example="1.79" aria-describedby="rhof-error" data-above="0">
-                  <p class="field__error" id="rhof-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="thickness">Laminate thickness (mm)</label>
-                  <input type="number" inputmode="decimal" step="any" id="thickness" name="thickness" data-name="the laminate thickness" data-rule="Enter a number above 0." data-example="1.6" aria-describedby="thickness-error" data-above="0">
-                  <p class="field__error" id="thickness-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="target">Target fiber volume (%) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="target" name="target" data-name="the target fiber volume" data-rule="Enter a number above 0 and up to 90." data-example="60" aria-describedby="target-error" data-above="0" max="90" data-optional>
-                  <p class="field__error" id="target-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Void Content</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="wf">Fiber content (% by weight) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="wf" name="wf" data-name="the fiber weight content" data-rule="Enter a number above 0 and up to 99.9." data-example="66" aria-describedby="wf-error" data-above="0" max="99.9" data-optional>
-                  <p class="field__error" id="wf-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="rhom">Cured resin density (g/cm³) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="rhom" name="rhom" data-name="the cured resin density" data-rule="Enter a number above 0." data-example="1.2" aria-describedby="rhom-error" data-above="0" data-optional>
-                  <p class="field__error" id="rhom-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="density">Laminate density (g/cm³) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="density" name="density" data-name="the laminate density" data-rule="Enter a number above 0." data-example="1.52" aria-describedby="density-error" data-above="0" data-optional>
-                  <p class="field__error" id="density-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">All three are needed. Use a resin removal method that preserves the fiber. Burn-off can oxidize carbon fiber and lower the result.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Laminate</h3>
+            <dl><div><dt>Fiber areal weight per ply (g/m²)</dt><dd>200</dd></div><div><dt>Number of plies</dt><dd>8</dd></div><div><dt>Fiber density (g/cm³)</dt><dd>1.79</dd></div><div><dt>Laminate thickness (mm)</dt><dd>1.6</dd></div><div><dt>Target fiber volume (%)</dt><dd>60</dd></div></dl>
+            <h3>Void Content</h3>
+            <dl><div><dt>Fiber content (% by weight)</dt><dd>66</dd></div><div><dt>Cured resin density (g/cm³)</dt><dd>1.2</dd></div><div><dt>Laminate density (g/cm³)</dt><dd>1.52</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Fiber volume fraction from thickness</dt><dd>55.9%</dd></div><div><dt>Cured ply thickness (mm)</dt><dd>0.20</dd></div><div><dt>Laminate thickness for the target fiber content (mm)</dt><dd>1.49</dd></div><div><dt>Fiber volume fraction from density</dt><dd>56.0%</dd></div><div><dt>Void content</dt><dd>0.89%</dd></div></dl><p class="field__hint">Void content is a small difference between large numbers. An error of 0.01 g/cm³ in the laminate density changes it by about 0.65 percentage points.</p></div>
           </div>
         </div>
 
@@ -454,7 +404,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/composite-laminate-calculator.html' + location.hash);
+</script>
 </body>
 </html>

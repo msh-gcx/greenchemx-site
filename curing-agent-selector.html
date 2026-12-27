@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,63 +274,32 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="curing" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/curing-agent-selector.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/curing-agent-selector.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Application and Cure</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="app">Application</label>
-                  <select id="app" name="app" data-name="the application" data-example="coating"><option value="">Choose</option><option value="coating">Coating</option><option value="adhesive">Adhesive</option><option value="composite">Composite</option><option value="flooring">Flooring</option><option value="casting">Casting or potting</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="temp">Cure temperature</label>
-                  <select id="temp" name="temp" data-name="the cure temperature" data-example="cold"><option value="">Choose</option><option value="cold">0–10 °C</option><option value="room">Room temperature</option><option value="warm">60–100 °C</option><option value="hot">Above 120 °C</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="time">Working time after mixing</label>
-                  <select id="time" name="time" data-name="the working time" data-example="hour"><option value="">Choose</option><option value="minutes">Minutes</option><option value="hour">About an hour</option><option value="hours">Several hours</option><option value="onepart">One-part, stored ready mixed</option></select>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Priorities</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="limit">Also prefer</label>
-                  <select id="limit" name="limit" data-name="the preference" data-example="none"><option value="none">No preference</option><option value="odor">Low odor</option><option value="viscosity">Low viscosity</option></select>
-                </div>
-              </div>
-              <fieldset class="calc__checks">
-                <legend class="field__label">What Matters Most (Up to Two)</legend>
-                <label class="check"><input type="checkbox" name="chemical"> Chemical resistance</label>
-                <label class="check"><input type="checkbox" name="flexible"> Flexibility</label>
-                <label class="check"><input type="checkbox" name="heat"> Heat resistance</label>
-                <label class="check"><input type="checkbox" name="damp" data-example=1> Damp conditions</label>
-                <label class="check"><input type="checkbox" name="color"> Low color</label>
-              </fieldset>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Application and Cure</h3>
+            <dl><div><dt>Application</dt><dd>Coating</dd></div><div><dt>Cure temperature</dt><dd>0–10 °C</dd></div><div><dt>Working time after mixing</dt><dd>About an hour</dd></div></dl>
+            <h3>Priorities</h3>
+            <dl><div><dt>Also prefer</dt><dd>No preference</dd></div></dl>
+            <h3>What Matters Most</h3>
+            <dl><div><dt>Chosen</dt><dd>Damp conditions</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Shortlist</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><article class="agent agent--first"><p class="agent__flag">Consider first</p><h3>Phenalkamine</h3><ul class="agent__tags"><li class="is-good">Meets: damp conditions</li></ul><dl><div><dt>Why it fits</dt><dd>Cures at temperatures down to about freezing, with chemical resistance</dd></div><div><dt>Trade-off</dt><dd>Dark color and high viscosity</dd></div><div><dt>Test first</dt><dd>Through-cure and surface tack at the lowest site temperature and highest humidity</dd></div></dl><a class="agent__find" href="https://www.knowde.com/f/k_phenalkamine%20curing%20agent/products" target="_blank" rel="noopener">Find suppliers on Knowde<span class="sr-only">, search for phenalkamine curing agent (opens in a new tab)</span></a></article><p class="field__hint">Temperature and working time are broad ranges. Confirm both for the chosen grade at the real mixing temperature and batch size.</p><p class="field__hint">Knowde is an independent marketplace. Its listings are search results, not recommendations, and may include unrelated products. Check the supplier’s technical and safety data sheets.</p></div>
           </div>
         </div>
 
@@ -363,8 +332,8 @@
             <li>The temperature and working time ranges are broad. Check that the selected grade reaches the required cure at the proposed temperature and time. Modified grades, adducts, blends and accelerators can move a chemistry well outside these rules.</li>
             <li>Choose the epoxy resin first with the <a class="link" href="https://data.greenchemx.com/tools/epoxy-resin-selector.html">epoxy resin selector</a>.</li>
             <li>Pot life depends on mass and temperature. A large batch sets much sooner than a small one.</li>
-            <li>Check the mix ratio with the <a class="link" href="epoxy-amine-calculator.html">epoxy–amine calculator</a> for amine hardeners. Anhydrides, dicyandiamide and mercaptans need their own calculation.</li>
-            <li>Check heat build-up for thick sections with the <a class="link" href="epoxy-exotherm-calculator.html">exotherm calculator</a>.</li>
+            <li>Check the mix ratio with the <a class="link" href="https://data.greenchemx.com/tools/epoxy-amine-calculator.html">epoxy–amine calculator</a> for amine hardeners. Anhydrides, dicyandiamide and mercaptans need their own calculation.</li>
+            <li>Check heat build-up for thick sections with the <a class="link" href="https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html">exotherm calculator</a>.</li>
             <li>Epoxy resins and many curing agents cause skin allergy or burns, and some carry serious health classifications. Read the safety data sheet before any trial.</li>
             <li>Approvals for food contact, drinking water, fire or aerospace use belong to a specific product and are outside this tool.</li>
           </ul>
@@ -445,7 +414,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/curing-agent-selector.html' + location.hash);
+</script>
 </body>
 </html>

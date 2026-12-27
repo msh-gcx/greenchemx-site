@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,101 +274,50 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>The selector needs JavaScript. The method below explains how to compare solvents by hand.</p></noscript>
       <div class="split split--form calc calc--wide">
 
-        <div>
-          <h2 class="sr-only">Solvent to Replace and Limits</h2>
-          <form class="form" data-solvent-selector autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/solvent-selector.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/solvent-selector.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Solvent or Blend to Replace</legend>
-              <div class="calc__row calc__row--solvent">
-                <div class="field">
-                  <label class="field__label" for="solvent-1">Solvent 1</label>
-                  <select id="solvent-1" name="solvent-1"><option value="">Choose a solvent</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="parts-1">Parts by volume<span class="sr-only"> of solvent 1</span></label>
-                  <input type="number" inputmode="decimal" min="0" step="any" id="parts-1" name="parts-1" value="1">
-                </div>
-              </div>
-              <div class="calc__row calc__row--solvent">
-                <div class="field">
-                  <label class="field__label" for="solvent-2">Solvent 2 (optional)</label>
-                  <select id="solvent-2" name="solvent-2"><option value="">Choose a solvent</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="parts-2">Parts by volume<span class="sr-only"> of solvent 2</span></label>
-                  <input type="number" inputmode="decimal" min="0" step="any" id="parts-2" name="parts-2" value="1">
-                </div>
-              </div>
-              <div class="calc__row calc__row--solvent">
-                <div class="field">
-                  <label class="field__label" for="solvent-3">Solvent 3 (optional)</label>
-                  <select id="solvent-3" name="solvent-3"><option value="">Choose a solvent</option></select>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="parts-3">Parts by volume<span class="sr-only"> of solvent 3</span></label>
-                  <input type="number" inputmode="decimal" min="0" step="any" id="parts-3" name="parts-3" value="1">
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Limits (Optional)</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="low">Lowest boiling point, °C</label>
-                  <input type="number" inputmode="numeric" step="any" id="low" name="low">
-                </div>
-                <div class="field">
-                  <label class="field__label" for="high">Highest boiling point, °C</label>
-                  <input type="number" inputmode="numeric" step="any" id="high" name="high">
-                </div>
-                <div class="field">
-                  <label class="field__label" for="flash">Lowest flash point, °C</label>
-                  <input type="number" inputmode="numeric" step="any" id="flash" name="flash">
-                </div>
-              </div>
-              <label class="check"><input type="checkbox" name="suspected"> Include solvents with a suspected health hazard</label>
-              <p class="field__hint">Suspected means EU category 2 for cancer, genetic damage or harm to reproduction, or listed as probably or possibly carcinogenic (group 2A or 2B) by the International Agency for Research on Cancer. The selector leaves these solvents out unless you check the box.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Solvent or Blend to Replace</h3>
+            <dl><div><dt>Solvent 1</dt><dd>Toluene</dd></div><div><dt>Parts by volume of solvent 1</dt><dd>1</dd></div></dl>
+            <h3>Limits</h3>
+            <dl><div><dt>Lowest boiling point, °C</dt><dd>90</dd></div><div><dt>Highest boiling point, °C</dt><dd>160</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Closest Alternatives</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <p class="field__hint">Hansen parameters to match: <span data-target></span> MPa<sup>½</sup>. A smaller distance is a closer match. It does not show equal performance or safety.</p>
+          <div>
+            <p class="field__hint">Hansen parameters to match: <span>δD 18.0, δP 1.4, δH 2.0</span> MPa<sup>½</sup>. A smaller distance is a closer match. It does not show equal performance or safety.</p>
             <p class="field__hint">Boiling and flash points are those of the separate solvents. A blend can flash below the limit set here and needs its own measurement. “Not on file” does not mean non-flammable; a solvent with a missing value is left out when that limit is set.</p>
-            <div data-list="singles">
+            <div>
               <table>
                 <caption>Single Solvents</caption>
                 <thead><tr><th scope="col">Solvent</th><th scope="col">Distance</th><th scope="col">Boils, °C</th><th scope="col">Flash, °C</th></tr></thead>
-                <tbody></tbody>
+                <tbody><tr><th scope="row">Xylene (values for m-xylene)</th><td>1.3</td><td>139</td><td>25</td></tr><tr><th scope="row">Methylcyclohexane</th><td>4.7</td><td>101</td><td>-4</td></tr><tr><th scope="row">n-Nonane</th><td>5.2</td><td>151</td><td>31</td></tr><tr><th scope="row">n-Octane</th><td>5.6</td><td>126</td><td>13</td></tr><tr><th scope="row">n-Heptane</th><td>5.9</td><td>98</td><td>-7</td></tr></tbody>
               </table>
             </div>
-            <div data-list="blends">
+            <div>
               <table>
                 <caption>Two-Solvent Blends, by Volume</caption>
                 <thead><tr><th scope="col">Blend</th><th scope="col">Distance</th><th scope="col">Boils, °C</th><th scope="col">Lowest flash, °C</th></tr></thead>
-                <tbody></tbody>
+                <tbody><tr><th scope="row">65% Methylcyclohexane + 35% Cyclohexanone (peroxide former)</th><td>3.2</td><td>101–156</td><td>-4</td></tr><tr><th scope="row">65% n-Nonane + 35% Cyclohexanone (peroxide former)</th><td>3.5</td><td>151–156</td><td>31</td></tr><tr><th scope="row">65% Methylcyclohexane + 35% 2-Heptanone (peroxide former)</th><td>3.9</td><td>101–151</td><td>-4</td></tr><tr><th scope="row">60% n-Nonane + 40% 2-Heptanone (peroxide former)</th><td>4.3</td><td>151</td><td>31</td></tr><tr><th scope="row">60% n-Octane + 40% n-Butyl acetate</th><td>4.8</td><td>126</td><td>13</td></tr></tbody>
               </table>
             </div>
-            <div class="suppliers" data-suppliers>
+            <div class="suppliers">
               <h3>Find Suppliers on Knowde</h3>
-              <ul></ul>
+              <ul><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_xylene/products">Xylene<span class="sr-only"> (opens in a new tab)</span></a></li><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_methylcyclohexane/products">Methylcyclohexane<span class="sr-only"> (opens in a new tab)</span></a></li><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_n-heptane/products">n-Heptane<span class="sr-only"> (opens in a new tab)</span></a></li><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_cyclohexanone/products">Cyclohexanone<span class="sr-only"> (opens in a new tab)</span></a></li><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_2-heptanone/products">2-Heptanone<span class="sr-only"> (opens in a new tab)</span></a></li><li><a class="link" target="_blank" rel="noopener" href="https://www.knowde.com/f/k_n-butyl%20acetate/products">n-Butyl acetate<span class="sr-only"> (opens in a new tab)</span></a></li></ul>
               <p class="field__hint">Knowde is an independent marketplace. Its listings are search results, not recommendations, and may include unrelated products. Check the supplier’s technical and safety data sheets.</p>
             </div>
-            <div class="calc__actions">
-              <a class="btn btn--secondary" href="https://www.knowde.com/b/technologies-chemicals-monomers-intermediates/solvents" rel="noopener" target="_blank">Browse Solvents on Knowde<span class="sr-only"> (Opens in a New Tab)</span></a>
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Search</button>
-            </div>
-            <p class="field__hint" role="status" data-copied></p>
           </div>
         </div>
 
@@ -484,8 +433,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/solvents.js?v=20261227g" defer></script>
-<script src="assets/js/solvent-selector.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/solvent-selector.html' + location.hash);
+</script>
 </body>
 </html>

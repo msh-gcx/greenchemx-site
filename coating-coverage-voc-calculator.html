@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,86 +274,32 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="coating" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/coating-coverage-voc-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/coating-coverage-voc-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Film</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="dry">Dry film thickness (µm)</label>
-                  <input type="number" inputmode="decimal" step="any" id="dry" name="dry" data-name="the dry film thickness" data-rule="Enter a number above 0." data-example="100" aria-describedby="dry-error" data-above="0">
-                  <p class="field__error" id="dry-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="solids">Solids (% by volume)</label>
-                  <input type="number" inputmode="decimal" step="any" id="solids" name="solids" data-name="the solids by volume" data-rule="Enter a number above 0 and up to 100." data-example="65" aria-describedby="solids-error" data-above="0" max="100">
-                  <p class="field__error" id="solids-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="thinner">Thinner added (% by volume of paint)</label>
-                  <input type="number" inputmode="decimal" step="any" id="thinner" name="thinner" data-name="the thinner added" data-rule="Enter a number from 0 up to 200." data-example="0" aria-describedby="thinner-error" min="0" max="200" value="0">
-                  <p class="field__error" id="thinner-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Job</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="area">Area (m²)</label>
-                  <input type="number" inputmode="decimal" step="any" id="area" name="area" data-name="the area" data-rule="Enter a number above 0." data-example="100" aria-describedby="area-error" data-above="0">
-                  <p class="field__error" id="area-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="loss">Expected loss (%)</label>
-                  <input type="number" inputmode="decimal" step="any" id="loss" name="loss" data-name="the expected loss" data-rule="Enter a number from 0 up to 95." data-example="30" aria-describedby="loss-error" min="0" max="95" value="0">
-                  <p class="field__error" id="loss-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Losses come from overspray, surface profile and paint left in containers.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Solvent Content</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="density">Paint density (kg/L) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="density" name="density" data-name="the paint density" data-rule="Enter a number above 0." data-example="1.4" aria-describedby="density-error" data-above="0" data-optional>
-                  <p class="field__error" id="density-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="weight">Solids (% by weight) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="weight" name="weight" data-name="the solids by weight" data-rule="Enter a number above 0 and up to 100." data-example="78" aria-describedby="weight-error" data-above="0" max="100" data-optional>
-                  <p class="field__error" id="weight-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="water">Water (% by weight) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="water" name="water" data-name="the water content" data-rule="Enter a number from 0 up to 99." data-example="0" aria-describedby="water-error" min="0" max="99" data-optional>
-                  <p class="field__error" id="water-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Density and solids by weight are both needed. VOC means volatile organic compounds.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Film</h3>
+            <dl><div><dt>Dry film thickness (µm)</dt><dd>100</dd></div><div><dt>Solids (% by volume)</dt><dd>65</dd></div><div><dt>Thinner added (% by volume of paint)</dt><dd>0</dd></div></dl>
+            <h3>Job</h3>
+            <dl><div><dt>Area (m²)</dt><dd>100</dd></div><div><dt>Expected loss (%)</dt><dd>30</dd></div></dl>
+            <h3>Solvent Content</h3>
+            <dl><div><dt>Paint density (kg/L)</dt><dd>1.4</dd></div><div><dt>Solids (% by weight)</dt><dd>78</dd></div><div><dt>Water (% by weight)</dt><dd>0</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Wet film thickness (µm)</dt><dd>153.8</dd></div><div><dt>Theoretical coverage (m² per liter of paint)</dt><dd>6.50</dd></div><div><dt>Paint needed, with losses (liters)</dt><dd>22.0</dd></div><div><dt>VOC of the paint as supplied (g/L)</dt><dd>308.0</dd></div></dl><p class="field__hint">The VOC figures leave out added thinner and assume no exempt solvents.</p></div>
           </div>
         </div>
 
@@ -461,7 +407,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/coating-coverage-voc-calculator.html' + location.hash);
+</script>
 </body>
 </html>

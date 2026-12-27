@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,60 +274,30 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc calc--wide">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="xps" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/xps-peak-finder.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/xps-peak-finder.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Peak</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="energy">Measured binding energy (eV)</label>
-                  <input type="number" inputmode="decimal" step="any" id="energy" name="energy" data-name="the binding energy" data-rule="Enter a number above 0." data-example="286.5" aria-describedby="energy-error" data-above="0">
-                  <p class="field__error" id="energy-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="window">Search window, ± (eV)</label>
-                  <input type="number" inputmode="decimal" step="any" id="window" name="window" data-name="the search window" data-rule="Enter a number above 0 and up to 3." data-example="0.5" aria-describedby="window-error" data-above="0" max="3" value="0.5">
-                  <p class="field__error" id="window-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Charge Correction</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="carbon">Measured C–C peak in C 1s (eV) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="carbon" name="carbon" data-name="the measured carbon peak" data-rule="Enter a number above 0." data-example="285.3" aria-describedby="carbon-error" data-above="0" data-optional>
-                  <p class="field__error" id="carbon-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="reference">Reference value for that peak (eV)</label>
-                  <input type="number" inputmode="decimal" step="any" id="reference" name="reference" data-name="the reference value" data-rule="Enter a number above 0." data-example="284.8" aria-describedby="reference-error" data-above="0" value="284.8">
-                  <p class="field__error" id="reference-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Leave the measured carbon peak empty if the spectrum is already corrected. Sources use 284.8 or 285.0 eV, which shifts their values by 0.2 eV.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Peak</h3>
+            <dl><div><dt>Measured binding energy (eV)</dt><dd>286.5</dd></div><div><dt>Search window, ± (eV)</dt><dd>0.5</dd></div></dl>
+            <h3>Charge Correction</h3>
+            <dl><div><dt>Measured C–C peak in C 1s (eV)</dt><dd>285.3</dd></div><div><dt>Reference value for that peak (eV)</dt><dd>284.8</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Binding energy used (eV)</dt><dd>286.0</dd></div><div><dt>Correction applied (eV)</dt><dd>−0.50</dd></div></dl><table><caption>Possible assignments</caption><thead><tr><th scope="col">Line</th><th class="is-text" scope="col">State</th><th scope="col">Reported, eV</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">C 1s</th><td class="is-text">C–O</td><td>286.0</td><td>[1]</td></tr><tr><th scope="row">C 1s</th><td class="is-text">C–N or C–S</td><td>286.1–287.0</td><td>[2]</td></tr></tbody></table><p class="field__hint">An assignment needs support from the other peaks of the same compound and their areas.</p></div>
           </div>
         </div>
 
@@ -432,7 +402,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/xps-peak-finder.html' + location.hash);
+</script>
 </body>
 </html>

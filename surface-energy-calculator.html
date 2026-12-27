@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,107 +274,32 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="surface-energy" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/surface-energy-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/surface-energy-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>Liquid 1</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="ad">Dispersive part (mN/m)</label>
-                  <input type="number" inputmode="decimal" step="any" id="ad" name="ad" data-name="the dispersive part of liquid 1" data-rule="Enter a number above 0." data-example="21.8" aria-describedby="ad-error" data-above="0" value="21.8">
-                  <p class="field__error" id="ad-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="ap">Polar part (mN/m)</label>
-                  <input type="number" inputmode="decimal" step="any" id="ap" name="ap" data-name="the polar part of liquid 1" data-rule="Enter a number from 0." data-example="51" aria-describedby="ap-error" min="0" value="51">
-                  <p class="field__error" id="ap-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="aangle">Contact angle (°)</label>
-                  <input type="number" inputmode="decimal" step="any" id="aangle" name="aangle" data-name="the contact angle of liquid 1" data-rule="Enter a number from 0 up to 179." data-example="80" aria-describedby="aangle-error" min="0" max="179">
-                  <p class="field__error" id="aangle-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Filled in for water.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Liquid 2</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="bd">Dispersive part (mN/m)</label>
-                  <input type="number" inputmode="decimal" step="any" id="bd" name="bd" data-name="the dispersive part of liquid 2" data-rule="Enter a number above 0." data-example="50.8" aria-describedby="bd-error" data-above="0" value="50.8">
-                  <p class="field__error" id="bd-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="bp">Polar part (mN/m)</label>
-                  <input type="number" inputmode="decimal" step="any" id="bp" name="bp" data-name="the polar part of liquid 2" data-rule="Enter a number from 0." data-example="0" aria-describedby="bp-error" min="0" value="0">
-                  <p class="field__error" id="bp-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="bangle">Contact angle (°)</label>
-                  <input type="number" inputmode="decimal" step="any" id="bangle" name="bangle" data-name="the contact angle of liquid 2" data-rule="Enter a number from 0 up to 179." data-example="40" aria-describedby="bangle-error" min="0" max="179">
-                  <p class="field__error" id="bangle-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Filled in for diiodomethane.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Liquid 3</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="cd">Dispersive part (mN/m) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="cd" name="cd" data-name="the dispersive part of liquid 3" data-rule="Enter a number above 0." data-example="" aria-describedby="cd-error" data-above="0" data-optional>
-                  <p class="field__error" id="cd-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="cp">Polar part (mN/m) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="cp" name="cp" data-name="the polar part of liquid 3" data-rule="Enter a number from 0." data-example="" aria-describedby="cp-error" min="0" data-optional>
-                  <p class="field__error" id="cp-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="cangle">Contact angle (°) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="cangle" name="cangle" data-name="the contact angle of liquid 3" data-rule="Enter a number from 0 up to 179." data-example="" aria-describedby="cangle-error" min="0" max="179" data-optional>
-                  <p class="field__error" id="cangle-error"></p>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend>Adhesive or Coating</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="gd">Dispersive part (mN/m) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="gd" name="gd" data-name="the dispersive part of the adhesive" data-rule="Enter a number above 0." data-example="35" aria-describedby="gd-error" data-above="0" data-optional>
-                  <p class="field__error" id="gd-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="gp">Polar part (mN/m) (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="gp" name="gp" data-name="the polar part of the adhesive" data-rule="Enter a number from 0." data-example="8" aria-describedby="gp-error" min="0" data-optional>
-                  <p class="field__error" id="gp-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Use values for the liquid, uncured material. Both are needed for the wetting estimate.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Liquid 1</h3>
+            <dl><div><dt>Dispersive part (mN/m)</dt><dd>21.8</dd></div><div><dt>Polar part (mN/m)</dt><dd>51</dd></div><div><dt>Contact angle (°)</dt><dd>80</dd></div></dl>
+            <h3>Liquid 2</h3>
+            <dl><div><dt>Dispersive part (mN/m)</dt><dd>50.8</dd></div><div><dt>Polar part (mN/m)</dt><dd>0</dd></div><div><dt>Contact angle (°)</dt><dd>40</dd></div></dl>
+            <h3>Adhesive or Coating</h3>
+            <dl><div><dt>Dispersive part (mN/m)</dt><dd>35</dd></div><div><dt>Polar part (mN/m)</dt><dd>8</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Surface energy (mN/m)</dt><dd>43.1</dd></div><div><dt>Dispersive part</dt><dd>39.6</dd></div><div><dt>Polar part</dt><dd>3.49</dd></div><div><dt>Work of adhesion (mJ/m²)</dt><dd>85.0</dd></div><div><dt>Interfacial tension (mN/m)</dt><dd>1.07</dd></div><div><dt>Spreading coefficient (mN/m)</dt><dd>−0.97</dd></div><div><dt>Estimated contact angle</dt><dd>12.2°</dd></div></dl><p class="field__hint">The model predicts a finite contact angle. Check coverage with the intended application method.</p></div>
           </div>
         </div>
 
@@ -481,7 +406,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/surface-energy-calculator.html' + location.hash);
+</script>
 </body>
 </html>

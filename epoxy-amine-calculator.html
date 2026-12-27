@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,187 +274,44 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>The calculator needs JavaScript. The method below gives the same result by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Resin, Hardener and Batch</h2>
-          <form class="form" data-epoxy-calculator autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/epoxy-amine-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/epoxy-amine-calculator.html">Sign In</a>
             </div>
-            <div class="calc__group" data-group="resin">
-            <fieldset data-row>
-              <legend>Resin A</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="resin-a-eq">EEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-a-eq" name="resin-a-eq" data-name="the EEW of resin A" aria-describedby="resin-a-eq-error" placeholder="190">
-                <p class="field__error" id="resin-a-eq-error"></p>
-              </div>
-              <div class="field" data-parts hidden>
-                <label class="field__label" for="resin-a-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-a-parts" name="resin-a-parts" data-name="the parts by weight of resin A" aria-describedby="resin-a-parts-error">
-                <p class="field__error" id="resin-a-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="resin-a-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-a-density" name="resin-a-density" data-name="the density of resin A" aria-describedby="resin-a-density-error" placeholder="1.16" data-optional>
-                <p class="field__error" id="resin-a-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-            <fieldset data-row hidden>
-              <legend>Resin B</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="resin-b-eq">EEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-b-eq" name="resin-b-eq" data-name="the EEW of resin B" aria-describedby="resin-b-eq-error">
-                <p class="field__error" id="resin-b-eq-error"></p>
-              </div>
-              <div class="field" data-parts>
-                <label class="field__label" for="resin-b-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-b-parts" name="resin-b-parts" data-name="the parts by weight of resin B" aria-describedby="resin-b-parts-error">
-                <p class="field__error" id="resin-b-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="resin-b-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-b-density" name="resin-b-density" data-name="the density of resin B" aria-describedby="resin-b-density-error" data-optional>
-                <p class="field__error" id="resin-b-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-            <fieldset data-row hidden>
-              <legend>Resin C</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="resin-c-eq">EEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-c-eq" name="resin-c-eq" data-name="the EEW of resin C" aria-describedby="resin-c-eq-error">
-                <p class="field__error" id="resin-c-eq-error"></p>
-              </div>
-              <div class="field" data-parts>
-                <label class="field__label" for="resin-c-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-c-parts" name="resin-c-parts" data-name="the parts by weight of resin C" aria-describedby="resin-c-parts-error">
-                <p class="field__error" id="resin-c-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="resin-c-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="resin-c-density" name="resin-c-density" data-name="the density of resin C" aria-describedby="resin-c-density-error" data-optional>
-                <p class="field__error" id="resin-c-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-              <div class="calc__actions">
-                <button class="btn btn--secondary" type="button" data-add>Add a Resin</button>
-                <button class="btn btn--secondary" type="button" data-remove hidden>Remove the Last Resin</button>
-              </div>
-            </div>
-            <div class="calc__group" data-group="hardener">
-            <fieldset data-row>
-              <legend>Hardener A</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="hardener-a-eq">AHEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-a-eq" name="hardener-a-eq" data-name="the AHEW of hardener A" aria-describedby="hardener-a-eq-error" placeholder="24.4">
-                <p class="field__error" id="hardener-a-eq-error"></p>
-              </div>
-              <div class="field" data-parts hidden>
-                <label class="field__label" for="hardener-a-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-a-parts" name="hardener-a-parts" data-name="the parts by weight of hardener A" aria-describedby="hardener-a-parts-error">
-                <p class="field__error" id="hardener-a-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="hardener-a-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-a-density" name="hardener-a-density" data-name="the density of hardener A" aria-describedby="hardener-a-density-error" placeholder="0.98" data-optional>
-                <p class="field__error" id="hardener-a-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-            <fieldset data-row hidden>
-              <legend>Hardener B</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="hardener-b-eq">AHEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-b-eq" name="hardener-b-eq" data-name="the AHEW of hardener B" aria-describedby="hardener-b-eq-error">
-                <p class="field__error" id="hardener-b-eq-error"></p>
-              </div>
-              <div class="field" data-parts>
-                <label class="field__label" for="hardener-b-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-b-parts" name="hardener-b-parts" data-name="the parts by weight of hardener B" aria-describedby="hardener-b-parts-error">
-                <p class="field__error" id="hardener-b-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="hardener-b-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-b-density" name="hardener-b-density" data-name="the density of hardener B" aria-describedby="hardener-b-density-error" data-optional>
-                <p class="field__error" id="hardener-b-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-            <fieldset data-row hidden>
-              <legend>Hardener C</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="hardener-c-eq">AHEW (g/eq)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-c-eq" name="hardener-c-eq" data-name="the AHEW of hardener C" aria-describedby="hardener-c-eq-error">
-                <p class="field__error" id="hardener-c-eq-error"></p>
-              </div>
-              <div class="field" data-parts>
-                <label class="field__label" for="hardener-c-parts">Parts by weight</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-c-parts" name="hardener-c-parts" data-name="the parts by weight of hardener C" aria-describedby="hardener-c-parts-error">
-                <p class="field__error" id="hardener-c-parts-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="hardener-c-density">Density (g/mL), optional</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="hardener-c-density" name="hardener-c-density" data-name="the density of hardener C" aria-describedby="hardener-c-density-error" data-optional>
-                <p class="field__error" id="hardener-c-density-error"></p>
-              </div>
-              </div>
-            </fieldset>
-              <div class="calc__actions">
-                <button class="btn btn--secondary" type="button" data-add>Add a Hardener</button>
-                <button class="btn btn--secondary" type="button" data-remove hidden>Remove the Last Hardener</button>
-              </div>
-            </div>
-            <fieldset>
-              <legend>Mix</legend>
-              <div class="calc__row">
-              <div class="field">
-                <label class="field__label" for="index">Stoichiometric index</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="index" name="index" data-name="the stoichiometric index" aria-describedby="index-error" value="1">
-                <p class="field__error" id="index-error"></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="batch">Batch size (g)</label>
-                <input type="number" inputmode="decimal" min="0" step="any" id="batch" name="batch" data-name="the batch size" aria-describedby="batch-error" value="100">
-                <p class="field__error" id="batch-error"></p>
-              </div>
-              </div>
-              <p class="field__hint">The index is amine hydrogens divided by epoxy groups; some suppliers define it the other way round. Index 1 gives one amine hydrogen per epoxy group. Below 1 leaves epoxy in excess; above 1 leaves amine in excess.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>Resin A</h3>
+            <dl><div><dt>EEW (g/eq)</dt><dd>190</dd></div><div><dt>Density (g/mL)</dt><dd>1.16</dd></div></dl>
+            <h3>Hardener A</h3>
+            <dl><div><dt>AHEW (g/eq)</dt><dd>24.4</dd></div><div><dt>Density (g/mL)</dt><dd>0.98</dd></div></dl>
+            <h3>Mix</h3>
+            <dl><div><dt>Stoichiometric index</dt><dd>1</dd></div><div><dt>Batch size (g)</dt><dd>100</dd></div></dl>
+          </div>
         </div>
 
-        <aside class="calc__results" aria-labelledby="results-title">
+        <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Mix Ratio</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
+          <div>
             <dl>
-              <div class="calc__main"><dt>Hardener per 100 Parts Resin (phr)</dt><dd data-out="phr"></dd></div>
-              <div><dt>By Weight, Resin : Hardener</dt><dd data-out="weight"></dd></div>
-              <div><dt>By Volume, Resin : Hardener</dt><dd data-out="volume"></dd></div>
-              <div><dt>EEW of the Resin Side</dt><dd data-out="eew"></dd></div>
-              <div><dt>AHEW of the Hardener Side</dt><dd data-out="ahew"></dd></div>
+              <div class="calc__main"><dt>Hardener per 100 Parts Resin (phr)</dt><dd>12.8</dd></div>
+              <div><dt>By Weight, Resin : Hardener</dt><dd>7.79 : 1</dd></div>
+              <div><dt>By Volume, Resin : Hardener</dt><dd>100 : 15.2</dd></div>
+              <div><dt>EEW of the Resin Side</dt><dd>190.0</dd></div>
+              <div><dt>AHEW of the Hardener Side</dt><dd>24.4</dd></div>
             </dl>
             <table>
-              <caption>Weights for <span data-out="batch"></span> G</caption>
-              <tbody></tbody>
+              <caption>Weights for <span>100</span> G</caption>
+              <tbody><tr><th scope="row">Resin A</th><td>88.6 g</td></tr><tr><th scope="row">Hardener A</th><td>11.4 g</td></tr></tbody>
             </table>
-            <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Mix</button>
-            <p class="field__hint">Anyone with the link can see these figures.</p>
-            <p class="field__hint" role="status" data-copied></p>
           </div>
-        </aside>
+        </div>
 
       </div>
     </div>
@@ -562,7 +419,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/epoxy-calculator.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/epoxy-amine-calculator.html' + location.hash);
+</script>
 </body>
 </html>

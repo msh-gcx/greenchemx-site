@@ -2263,3 +2263,15 @@ article.prose .sources {
 .tool-group h2 { font-size: var(--step-3); }
 .tool-group .article-list { margin-top: var(--sp-4); }
 .tool-group .article { padding-block: var(--sp-4); }
+
+/* Tool pages before joining: worked example. */
+.example { display: grid; gap: var(--sp-6); align-content: start; }
+.example h2 { font-size: var(--step-2); margin-bottom: var(--sp-3); }
+.example__join { display: grid; gap: var(--sp-3); }
+.example__join h2 { margin: 0; }
+.example dl { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.example dl > div { display: flex; justify-content: space-between; gap: var(--sp-4); padding: var(--sp-2) var(--sp-4); border-top: 1px solid var(--border); font-size: 0.9375rem; }
+.example dl > div:first-child { border-top: 0; }
+.example dt { color: var(--fg-muted); }
+.example dd { margin: 0; font-weight: 600; text-align: right; }
+.example h3 { margin: var(--sp-4) 0 var(--sp-2); font-size: var(--step-0); }

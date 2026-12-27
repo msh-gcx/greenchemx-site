@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227h">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -274,71 +274,30 @@
 
   <section class="section">
     <div class="container">
-      <noscript><p>This tool needs JavaScript. You can follow the method below by hand.</p></noscript>
       <div class="split split--form calc">
 
-        <div>
-          <h2 class="sr-only">Inputs</h2>
-          <form class="form" data-tool="cure" autocomplete="off" novalidate>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-example>Fill in an Example</button>
-              <button class="btn btn--secondary" type="button" data-clear>Clear</button>
+        <div class="example">
+          <div class="example__join">
+            <h2>Use Your Own Values</h2>
+            <p>One free account opens all 28 tools and the full chemical database.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" data-join href="https://data.greenchemx.com/account/join?next=/tools/cure-glass-transition-calculator.html">Join for Free</a>
+              <a class="btn btn--secondary" data-join href="https://data.greenchemx.com/account/sign-in?next=/tools/cure-glass-transition-calculator.html">Sign In</a>
             </div>
-            <fieldset>
-              <legend>DSC Heats</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="total">Total heat, uncured (J/g)</label>
-                  <input type="number" inputmode="decimal" step="any" id="total" name="total" data-name="the total heat" data-rule="Enter a number above 0." data-example="450" aria-describedby="total-error" data-above="0">
-                  <p class="field__error" id="total-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="residual">Residual heat, cured sample (J/g)</label>
-                  <input type="number" inputmode="decimal" step="any" id="residual" name="residual" data-name="the residual heat" data-rule="Enter a number from 0." data-example="45" aria-describedby="residual-error" min="0">
-                  <p class="field__error" id="residual-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">Both per gram of the same material. For filled systems, use the same filler content in both, or correct both to grams of resin.</p>
-            </fieldset>
-            <fieldset>
-              <legend>Glass Transition</legend>
-              <div class="calc__row">
-                <div class="field">
-                  <label class="field__label" for="tg0">Uncured (°C) (optional)</label>
-                  <input type="number" inputmode="text" step="any" id="tg0" name="tg0" data-name="the uncured glass transition" data-rule="Enter a number." data-example="-35.8" aria-describedby="tg0-error" min="-273" data-optional>
-                  <p class="field__error" id="tg0-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="tg1">Fully cured (°C) (optional)</label>
-                  <input type="number" inputmode="text" step="any" id="tg1" name="tg1" data-name="the fully cured glass transition" data-rule="Enter a number." data-example="125.7" aria-describedby="tg1-error" min="-273" data-optional>
-                  <p class="field__error" id="tg1-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="lambda">Constant λ (optional)</label>
-                  <input type="number" inputmode="decimal" step="any" id="lambda" name="lambda" data-name="the constant λ" data-rule="Enter a number above 0 and up to 1." data-example="0.4" aria-describedby="lambda-error" data-above="0" max="1" data-optional>
-                  <p class="field__error" id="lambda-error"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="tg">Measured on the sample (°C) (optional)</label>
-                  <input type="number" inputmode="text" step="any" id="tg" name="tg" data-name="the measured glass transition" data-rule="Enter a number." data-example="90" aria-describedby="tg-error" min="-273" data-optional>
-                  <p class="field__error" id="tg-error"></p>
-                </div>
-              </div>
-              <p class="field__hint">The first three are needed for the estimate. The measured value gives a second estimate of cure from the same relation.</p>
-            </fieldset>
-          </form>
+          </div>
+          <div>
+            <h2>Worked Example</h2>
+            <h3>DSC Heats</h3>
+            <dl><div><dt>Total heat, uncured (J/g)</dt><dd>450</dd></div><div><dt>Residual heat, cured sample (J/g)</dt><dd>45</dd></div></dl>
+            <h3>Glass Transition</h3>
+            <dl><div><dt>Uncured (°C)</dt><dd>−35.8</dd></div><div><dt>Fully cured (°C)</dt><dd>125.7</dd></div><div><dt>Constant λ</dt><dd>0.4</dd></div><div><dt>Measured on the sample (°C)</dt><dd>90</dd></div></dl>
+          </div>
         </div>
 
         <div class="calc__results" role="region" aria-labelledby="results-title">
           <h2 id="results-title">Result</h2>
-          <p class="calc__message" role="status" data-message></p>
-          <div data-results hidden>
-            <div class="calc__body" data-body></div>
-            <div class="calc__actions">
-              <button class="btn btn--secondary" type="button" data-copy>Copy a Link to This Result</button>
-            </div>
-            <p class="field__hint">Anyone with the link can see these entries.</p>
-            <p class="field__hint" role="status" data-copied></p>
+          <div>
+            <div class="calc__body"><dl><div class="calc__main"><dt>Degree of cure from DSC</dt><dd>90.0%</dd></div><div><dt>Estimated glass transition at this cure</dt><dd>90.6&nbsp;°C</dd></div><div><dt>Still to gain at full cure</dt><dd>35.1&nbsp;°C</dd></div><div><dt>Degree of cure from the measured glass transition</dt><dd>89.8%</dd></div></dl></div>
           </div>
         </div>
 
@@ -444,7 +403,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261227g" defer></script>
-<script src="assets/js/calculators.js?v=20261227g" defer></script>
+<script src="assets/js/main.js?v=20261227h" defer></script>
+<script>
+  // Shared links made while the calculator was on this page.
+  if (/^#[^=&]+=/.test(location.hash)) location.replace('https://data.greenchemx.com/tools/cure-glass-transition-calculator.html' + location.hash);
+</script>
 </body>
 </html>
