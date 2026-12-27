@@ -151,6 +151,27 @@
   // Blend rows are long, so "Methyl ethyl ketone (MEK)" is shown as "Methyl ethyl ketone".
   function short(s) { return label([s[0].replace(/ \(.*\)$/, '')].concat(s.slice(1))); }
 
+  // Knowde search words, checked on 2026-12-27: the name, or the CAS number where the name finds unrelated products.
+  // null: neither finds the solvent, so it gets no link.
+  var FIND = {
+    '96-22-0': 1, '98-56-6': 1, '142-92-7': 1, '108-21-4': 1, '122-99-6': 1, '108-65-6': 1, '628-63-7': 1,
+    '78-92-2': null, '53716-82-8': null, '108-83-8': null, '110-12-3': null, '111-84-2': null, '111-65-9': null, '78-59-1': null, '100-41-4': null, '7732-18-5': null
+  };
+  function suppliers(solvents) {
+    var box = out.querySelector('[data-suppliers]'), list = box.querySelector('ul');
+    list.textContent = '';
+    solvents.forEach(function (s, i) {
+      if (solvents.indexOf(s) < i || FIND[s[CAS]] === null) return;
+      var name = s[0].replace(/ \(.*\)$/, ''), a = document.createElement('a'), hint = document.createElement('span');
+      a.className = 'link'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = name;
+      a.href = 'https://www.knowde.com/f/k_' + encodeURIComponent(FIND[s[CAS]] ? s[CAS] : name.toLowerCase()) + '/products';
+      hint.className = 'sr-only'; hint.textContent = ' (opens in a new tab)';
+      a.appendChild(hint);
+      list.appendChild(document.createElement('li')).appendChild(a);
+    });
+    box.hidden = !list.firstChild;
+  }
+
   function fill(name, lines) {
     var section = out.querySelector('[data-list="' + name + '"]');
     var body = section.querySelector('tbody');
@@ -194,6 +215,7 @@
       var f = x.a[FLASH] === null || x.b[FLASH] === null ? null : Math.min(x.a[FLASH], x.b[FLASH]);
       return [x.share + '% ' + short(x.a) + ' + ' + (100 - x.share) + '% ' + short(x.b), shown(x.ra), range(x.a[BP], x.b[BP]), degrees(f)];
     }));
+    suppliers(r.singles.map(function (x) { return x.solvent; }).concat(...r.blends.map(function (x) { return [x.a, x.b]; })));
   }
 
   form.addEventListener('input', update);

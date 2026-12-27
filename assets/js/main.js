@@ -350,6 +350,9 @@
     var topic = {
       '#from=epoxy-amine-calculator': 'Epoxy–amine mix ratio: ',
       '#from=solvent-selector': 'Solvent change: ',
+      '#from=resin-selector': 'Resin choice: ',
+      '#from=epoxy-resin-selector': 'Epoxy resin choice: ',
+      '#from=polyol-isocyanate-selector': 'Polyol and isocyanate choice: ',
       '#from=curing-agent-selector': 'Curing agent choice: ',
       '#from=cure-glass-transition-calculator': 'Cure and glass transition: ',
       '#from=epoxy-exotherm-calculator': 'Heat build-up during cure: ',
@@ -358,7 +361,21 @@
       '#from=surface-energy-calculator': 'Surface energy and wetting: ',
       '#from=xps-peak-finder': 'XPS analysis: ',
       '#from=composite-laminate-calculator': 'Composite laminate: ',
-      '#from=battery-electrode-calculator': 'Battery electrode: '
+      '#from=battery-electrode-calculator': 'Battery electrode: ',
+      '#from=impurity-mass-difference-finder': 'Unknown impurity: ',
+      '#from=molecular-weight-calculator': 'Composition: ',
+      '#from=accelerated-aging-calculator': 'Accelerated aging: ',
+      '#from=service-life-estimator': 'Service life: ',
+      '#from=moisture-diffusion-calculator': 'Moisture uptake and drying: ',
+      '#from=dew-point-coating-calculator': 'Coating conditions: ',
+      '#from=polyurethane-mix-ratio-calculator': 'Polyurethane mix ratio: ',
+      '#from=pigment-volume-concentration-calculator': 'Pigment volume concentration: ',
+      '#from=crystallization-yield-calculator': 'Crystallization: ',
+      '#from=xps-composition-thickness-calculator': 'XPS composition and film thickness: ',
+      '#from=thermal-mismatch-stress-calculator': 'Thermal mismatch: ',
+      '#from=lap-joint-stress-calculator': 'Lap joint stress: ',
+      '#from=bond-strength-estimator': 'Bond strength: ',
+      '#from=materials-unit-converter': 'Test results: '
     }[location.hash];
     if (question && !question.value && topic) {
       question.value = topic;

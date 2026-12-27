@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -266,128 +266,304 @@
         <li>Tools</li>
       </ol>
       <h1>Tools for Formulators and Materials Engineers</h1>
-      <p class="lede">Free tools for early decisions on formulations, surfaces, composites and electrodes. Each shows its method, sources and limits. Your browser runs the calculations. Copied links include your entries.</p>
+      <p class="lede">Free tools for material selection, formulation, processing, analysis, aging and performance. Each shows its method, sources and limits. Your browser runs the calculations. Copied links include your entries.</p>
     </div>
   </div>
 
   <section class="section">
     <div class="container">
 
-      <h2 class="sr-only">Tools</h2>
+      <nav class="tool-nav" aria-label="Tool categories">
+        <ul>
+          <li><a href="#selection">Material Selection <span>6</span></a></li>
+          <li><a href="#formulation">Formulation and Mixing <span>3</span></a></li>
+          <li><a href="#processing">Processing and Cure <span>5</span></a></li>
+          <li><a href="#surfaces">Surfaces and Chemical Analysis <span>4</span></a></li>
+          <li><a href="#aging">Aging and Durability <span>3</span></a></li>
+          <li><a href="#performance">Performance Prediction <span>5</span></a></li>
+          <li><a href="#reference">Reference <span>2</span></a></li>
+        </ul>
+      </nav>
 
-      <div class="article-list" data-reveal>
+      <section class="tool-group" id="selection" aria-labelledby="selection-title">
+        <h2 id="selection-title">Material Selection</h2>
+        <p class="muted">Shortlist resins, curing agents, polyols and solvents.</p>
+        <div class="article-list">
 
-        <article class="article">
-          <span class="article__meta">Epoxy and Curing</span>
-          <div>
-            <h3><a href="curing-agent-selector.html">Epoxy Curing Agent Selector</a></h3>
-            <p>
-              Shortlists curing agent chemistries from the application, cure temperature, working time and priorities, with trade-offs and first tests.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Coatings and composites</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/resin-selector.html">Resin Selector for Coatings and Composites</a></h3>
+              <p>Shortlists resin families from the use, cure, service temperature and priorities, with trade-offs and first tests.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Epoxy and Curing</span>
-          <div>
-            <h3><a href="epoxy-amine-calculator.html">Epoxy–Amine Mix Ratio Calculator</a></h3>
-            <p>
-              Uses epoxy equivalent weights and amine hydrogen equivalent weights to calculate parts per hundred resin (phr), the mix ratio by weight and individual batch weights. Enter component densities for the volume ratio.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Epoxy</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/epoxy-resin-selector.html">Epoxy Resin Selector</a></h3>
+              <p>Compares bisphenol A, bisphenol F, novolac, cycloaliphatic and other epoxy resins by use, cure and priorities.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Epoxy and Curing</span>
-          <div>
-            <h3><a href="cure-glass-transition-calculator.html">Cure and Glass Transition Calculator</a></h3>
-            <p>
-              Gives the degree of cure from calorimetry (DSC) and estimates the glass transition temperature at that cure.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Epoxy</span>
+            <div>
+              <h3><a href="curing-agent-selector.html">Epoxy Curing Agent Selector</a></h3>
+              <p>Shortlists curing agent chemistries from the application, cure temperature, working time and priorities, with trade-offs and first tests.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Epoxy and Curing</span>
-          <div>
-            <h3><a href="epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a></h3>
-            <p>
-              Shows how hot a thick casting or full mixing pot could get if no heat escaped.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Polyurethane</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/polyol-isocyanate-selector.html">Polyol and Isocyanate Selector</a></h3>
+              <p>Suggests polyols and a matching isocyanate for coatings, elastomers, foams, adhesives and potting.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Solvents and Coatings</span>
-          <div>
-            <h3><a href="solvent-selector.html">Solvent Selector</a></h3>
-            <p>
-              Ranks single solvents and two-solvent blends by Hansen distance from the target solvent or blend. Covers 107 solvents. Set limits for flash point and boiling range.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Solvents</span>
+            <div>
+              <h3><a href="solvent-selector.html">Solvent Selector</a></h3>
+              <p>Ranks single solvents and two-solvent blends by Hansen distance from the target solvent or blend. Covers 107 solvents. Set limits for flash point and boiling range.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Solvents and Coatings</span>
-          <div>
-            <h3><a href="resin-solvent-match.html">Resin and Solvent Match</a></h3>
-            <p>
-              Ranks solvents for a resin from its Hansen parameters and radius.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Resins and solvents</span>
+            <div>
+              <h3><a href="resin-solvent-match.html">Resin and Solvent Match</a></h3>
+              <p>Ranks solvents for a resin from its Hansen parameters and radius.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Solvents and Coatings</span>
-          <div>
-            <h3><a href="coating-coverage-voc-calculator.html">Coating Coverage and VOC Calculator</a></h3>
-            <p>
-              Gives wet film thickness, coverage, liters of paint and volatile organic compound (VOC) content.
-            </p>
-          </div>
-        </article>
+        </div>
+      </section>
 
-        <article class="article">
-          <span class="article__meta">Surfaces</span>
-          <div>
-            <h3><a href="surface-energy-calculator.html">Surface Energy Calculator</a></h3>
-            <p>
-              Turns contact angles into surface energy and estimates how an adhesive or coating wets the surface.
-            </p>
-          </div>
-        </article>
+      <section class="tool-group" id="formulation" aria-labelledby="formulation-title">
+        <h2 id="formulation-title">Formulation and Mixing</h2>
+        <p class="muted">Work out how much of each component to use.</p>
+        <div class="article-list">
 
-        <article class="article">
-          <span class="article__meta">Surfaces</span>
-          <div>
-            <h3><a href="xps-peak-finder.html">XPS Peak Finder</a></h3>
-            <p>
-              Lists common chemical states close to a measured binding energy, after charge correction.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Epoxy</span>
+            <div>
+              <h3><a href="epoxy-amine-calculator.html">Epoxy–Amine Mix Ratio Calculator</a></h3>
+              <p>Uses epoxy equivalent weights and amine hydrogen equivalent weights to calculate parts per hundred resin (phr), the mix ratio by weight and individual batch weights. Enter component densities for the volume ratio.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Composites and Batteries</span>
-          <div>
-            <h3><a href="composite-laminate-calculator.html">Composite Laminate Calculator</a></h3>
-            <p>
-              Gives fiber volume fraction, ply thickness and void content from areal weight, thickness and density.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Polyurethane</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/polyurethane-mix-ratio-calculator.html">Polyurethane Mix Ratio Calculator</a></h3>
+              <p>Calculates isocyanate demand from NCO content, hydroxyl numbers, water and index.</p>
+            </div>
+          </article>
 
-        <article class="article">
-          <span class="article__meta">Composites and Batteries</span>
-          <div>
-            <h3><a href="battery-electrode-calculator.html">Battery Electrode Calculator</a></h3>
-            <p>
-              Gives porosity, coating density, areal capacity and the N/P ratio from loading, thickness and composition.
-            </p>
-          </div>
-        </article>
+          <article class="article">
+            <span class="article__meta">Coatings</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/pigment-volume-concentration-calculator.html">Pigment Volume Concentration Calculator</a></h3>
+              <p>Gives the pigment volume concentration and compares it with the critical value from oil absorption.</p>
+            </div>
+          </article>
 
-      </div>
+        </div>
+      </section>
+
+      <section class="tool-group" id="processing" aria-labelledby="processing-title">
+        <h2 id="processing-title">Processing and Cure</h2>
+        <p class="muted">Check cure, heat, application conditions and yield.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Epoxy and thermosets</span>
+            <div>
+              <h3><a href="cure-glass-transition-calculator.html">Cure and Glass Transition Calculator</a></h3>
+              <p>Gives the degree of cure from calorimetry (DSC) and estimates the glass transition temperature at that cure.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Epoxy</span>
+            <div>
+              <h3><a href="epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a></h3>
+              <p>Shows how hot a thick casting or full mixing pot could get if no heat escaped.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Coatings and adhesives</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a></h3>
+              <p>Checks that a surface is far enough above the dew point before coating or bonding.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Coatings</span>
+            <div>
+              <h3><a href="coating-coverage-voc-calculator.html">Coating Coverage and VOC Calculator</a></h3>
+              <p>Gives wet film thickness, coverage, liters of paint and volatile organic compound (VOC) content.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Specialty chemicals</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/crystallization-yield-calculator.html">Crystallization Yield Calculator</a></h3>
+              <p>Gives the highest possible yield, supersaturation and least solvent from two solubility values.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="surfaces" aria-labelledby="surfaces-title">
+        <h2 id="surfaces-title">Surfaces and Chemical Analysis</h2>
+        <p class="muted">Interpret surface measurements and unknown signals.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Coatings and adhesives</span>
+            <div>
+              <h3><a href="surface-energy-calculator.html">Surface Energy Calculator</a></h3>
+              <p>Turns contact angles into surface energy and estimates how an adhesive or coating wets the surface.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">All materials</span>
+            <div>
+              <h3><a href="xps-peak-finder.html">XPS Peak Finder</a></h3>
+              <p>Lists common chemical states close to a measured binding energy, after charge correction.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">All materials</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/xps-composition-thickness-calculator.html">XPS Composition and Film Thickness Calculator</a></h3>
+              <p>Turns XPS peak areas into atomic percent and estimates the thickness of a thin surface film.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Specialty chemicals</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/impurity-mass-difference-finder.html">Impurity Mass Difference Finder</a></h3>
+              <p>Lists oxidation, hydrolysis, adducts and other changes that match the mass difference between a product and an impurity.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="aging" aria-labelledby="aging-title">
+        <h2 id="aging-title">Aging and Durability</h2>
+        <p class="muted">Plan aging tests and estimate change over time.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">All materials</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/accelerated-aging-calculator.html">Accelerated Aging Calculator</a></h3>
+              <p>Converts a storage or use period into oven time, with the Arrhenius equation or a Q10 factor.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Polymers</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/service-life-estimator.html">Service Life Estimator</a></h3>
+              <p>Estimates the time to a chosen heat aging end point at the use temperature. Three or more results add a confidence interval for the fitted mean.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Composites and polymers</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/moisture-diffusion-calculator.html">Moisture Uptake and Drying Calculator</a></h3>
+              <p>Estimates how long a laminate, plastic or adhesive takes to absorb moisture or to dry.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="performance" aria-labelledby="performance-title">
+        <h2 id="performance-title">Performance Prediction</h2>
+        <p class="muted">Estimate how a joint, laminate or electrode will perform.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Adhesives</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/lap-joint-stress-calculator.html">Lap Joint Stress Calculator</a></h3>
+              <p>Compares the peak shear stress at the ends of a bonded overlap with the average.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Adhesives</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/bond-strength-estimator.html">Bond Strength Estimator</a></h3>
+              <p>Compares calculated adhesive shear loads with the load for first substrate yield in a single lap joint.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Bonded materials</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/thermal-mismatch-stress-calculator.html">Thermal Mismatch Stress Calculator</a></h3>
+              <p>Estimates stress and curvature when two bonded materials change temperature together.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Composites</span>
+            <div>
+              <h3><a href="composite-laminate-calculator.html">Composite Laminate Calculator</a></h3>
+              <p>Gives fiber volume fraction, ply thickness and void content from areal weight, thickness and density.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Batteries</span>
+            <div>
+              <h3><a href="battery-electrode-calculator.html">Battery Electrode Calculator</a></h3>
+              <p>Gives porosity, coating density, areal capacity and the N/P ratio from loading, thickness and composition.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="reference" aria-labelledby="reference-title">
+        <h2 id="reference-title">Reference</h2>
+        <p class="muted">Everyday conversions and formula weights.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Chemistry</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">Molecular Weight Calculator</a></h3>
+              <p>Gives molecular weight, composition by weight, moles and concentration from a chemical formula.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">All materials</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/materials-unit-converter.html">Materials Unit Converter</a></h3>
+              <p>Shows one value in every common unit for strength, viscosity, film thickness, peel, surface energy and more.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
 
       <p class="muted" style="margin-top: var(--sp-6)">For measured and computed properties of individual compounds, see the <a class="link" href="https://data.greenchemx.com/">chemical database</a>.</p>
 
