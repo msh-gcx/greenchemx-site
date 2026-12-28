@@ -13,6 +13,7 @@ test('each older tool keeps its page with a worked example and a way in', () => 
   for (const name of pages) {
     const page = fs.readFileSync(path.join(root, name), 'utf8');
     assert.match(page, /Worked Example/, name);
+    assert.match(page, /accepts no liability/, name);
     assert.ok(page.includes(`href="https://data.greenchemx.com/account/join?next=/tools/${name}"`), name);
     assert.ok(page.includes(`location.replace('https://data.greenchemx.com/tools/${name}'`), name);
     assert.ok(page.includes(`<link rel="canonical" href="https://greenchemx.com/${name}">`), name);

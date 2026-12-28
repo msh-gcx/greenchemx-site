@@ -2409,3 +2409,8 @@ article.prose .sources {
 .calc .field textarea { font-variant-numeric: tabular-nums; }
 .example dl > .is-list { display: block; }
 .example .is-list dd { white-space: pre-line; text-align: left; }
+
+/* The disclaimer under every calculator and selector. */
+.tool-notice { display: grid; gap: var(--sp-2); margin-top: var(--sp-6); padding: var(--sp-5); border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--surface); }
+.tool-notice h2 { font-family: inherit; font-size: 1rem; font-weight: 700; letter-spacing: 0; }
+.tool-notice p { max-width: 90ch; margin: 0; font-size: 0.9375rem; }
