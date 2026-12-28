@@ -754,6 +754,26 @@ p {
   letter-spacing: -0.01em;
 }
 
+.megamenu__promo--data {
+  background: var(--accent-quiet);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.megamenu__promo--data h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.megamenu__promo--data svg {
+  flex: none;
+  color: var(--accent);
+}
+
+.mm-item[aria-current='page'] {
+  background: var(--bg-subtle);
+}
+
 .megamenu__promo p {
   font-size: 0.8125rem;
   color: var(--fg-muted);
@@ -2350,3 +2370,12 @@ article.prose .sources {
 .example dt { color: var(--fg-muted); }
 .example dd { margin: 0; font-weight: 600; text-align: right; }
 .example h3 { margin: var(--sp-4) 0 var(--sp-2); font-size: var(--step-0); }
+
+/* Overview of the tool fields */
+.tool-field h2 a:hover {
+  color: var(--accent);
+}
+
+.tool-field .tool-nav {
+  margin-block: var(--sp-4);
+}

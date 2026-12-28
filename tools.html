@@ -13,7 +13,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=20261227j">
+<link rel="stylesheet" href="assets/css/main.css?v=20261227k">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
 
 <script>
@@ -54,8 +54,10 @@
         </li>
         <li><a class="nav__link" href="case-studies.html">Case Studies</a></li>
         <li><a class="nav__link" href="insights.html">Market Insight</a></li>
-        <li><a class="nav__link" href="tools.html" aria-current="page">Tools</a></li>
-        <li><a class="nav__link" href="https://data.greenchemx.com/">Chemical Database</a></li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger is-current" type="button" data-menu-trigger="tools"
+                  aria-expanded="false" aria-controls="menu-tools">Tools <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
         <li><a class="nav__link" href="about.html">About</a></li>
       </ul>
 
@@ -208,6 +210,71 @@
         </div>
     </div>
   </div>
+
+  <div class="megamenu" id="menu-tools" data-menu-panel="tools" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-tools">Free With Sign-Up</p>
+          <ul class="megamenu__list" aria-labelledby="mm-tools">
+            <li>
+              <a class="mm-item" href="tools-materials-formulation.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Materials and Formulation</span>
+                  <span class="mm-item__desc">16 tools: selection, mixing, cure</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools-analysis-durability.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="M6.5 16.5c2.2 0 2.6-9 4.6-9s2.2 6 4 6 2-2.5 4.4-2.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Analysis and Durability</span>
+                  <span class="mm-item__desc">12 tools: surfaces, aging, performance</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools.html" aria-current="page">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></span>
+                <span>
+                  <span class="mm-item__title">All Tools</span>
+                  <span class="mm-item__desc">Overview of every group</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ref">Quick Reference</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ref">
+            <li>
+              <a class="mm-item" href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v17M7.5 20.5h9M4.5 6.5h15"/><path d="M4.5 6.5 2.2 13a2.6 2.6 0 0 0 4.6 0z"/><path d="M19.5 6.5 17.2 13a2.6 2.6 0 0 0 4.6 0z"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Molecular Weight Calculator</span>
+                  <span class="mm-item__desc">From a chemical formula</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="https://data.greenchemx.com/tools/materials-unit-converter.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 15.6 15.6 2.8l5.6 5.6L8.4 21.2z"/><path d="m6.6 11.8 2.2 2.2M9.8 8.6l1.6 1.6M13 5.4l2.2 2.2"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Materials Unit Converter</span>
+                  <span class="mm-item__desc">Strength, viscosity, thickness, peel</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__promo megamenu__promo--data">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8" stroke-opacity=".6"/></svg>Chemical Database</h3>
+          <p>Published property values, spectra and crystal structures for individual compounds.</p>
+          <p><a class="link" href="https://data.greenchemx.com/">Open the Database</a></p>
+        </div>
+    </div>
+  </div>
 </header>
 
 <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
@@ -249,8 +316,15 @@
     <a class="mobile-nav__link" href="about.html">About</a>
     <a class="mobile-nav__link" href="case-studies.html">Case Studies</a>
     <a class="mobile-nav__link" href="insights.html">Market Insight</a>
-    <a class="mobile-nav__link" href="tools.html" aria-current="page">Tools</a>
-    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Chemical Database</a>
+    <details class="mobile-nav__group" open>
+      <summary class="mobile-nav__link">Tools <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="tools-materials-formulation.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg>Materials and Formulation</a></li>
+        <li><a href="tools-analysis-durability.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="M6.5 16.5c2.2 0 2.6-9 4.6-9s2.2 6 4 6 2-2.5 4.4-2.5"/></svg>Analysis and Durability</a></li>
+        <li><a href="tools.html" aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>All Tools</a></li>
+        <li><a href="https://data.greenchemx.com/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8" stroke-opacity=".6"/></svg>Chemical Database</a></li>
+      </ul>
+    </details>
   </nav>
 
   <a class="btn btn--primary btn--lg" href="contact.html">Start an Inquiry</a>
@@ -273,299 +347,38 @@
   <section class="section">
     <div class="container">
 
-      <nav class="tool-nav" aria-label="Tool categories">
-        <ul>
-          <li><a href="#selection">Material Selection <span>6</span></a></li>
-          <li><a href="#formulation">Formulation and Mixing <span>3</span></a></li>
-          <li><a href="#processing">Processing and Cure <span>5</span></a></li>
-          <li><a href="#surfaces">Surfaces and Chemical Analysis <span>4</span></a></li>
-          <li><a href="#aging">Aging and Durability <span>3</span></a></li>
-          <li><a href="#performance">Performance Prediction <span>5</span></a></li>
-          <li><a href="#reference">Reference <span>2</span></a></li>
-        </ul>
-      </nav>
-
-      <section class="tool-group" id="selection" aria-labelledby="selection-title">
-        <h2 id="selection-title">Material Selection</h2>
-        <p class="muted">Shortlist resins, curing agents, polyols and solvents.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Coatings and composites</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/resin-selector.html">Resin Selector for Coatings and Composites</a></h3>
-              <p>Shortlists resin families from the use, cure, service temperature and priorities, with trade-offs and first tests.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Epoxy</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/epoxy-resin-selector.html">Epoxy Resin Selector</a></h3>
-              <p>Compares bisphenol A, bisphenol F, novolac, cycloaliphatic and other epoxy resins by use, cure and priorities.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Epoxy</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/curing-agent-selector.html">Epoxy Curing Agent Selector</a></h3>
-              <p>Shortlists curing agent chemistries from the application, cure temperature, working time and priorities, with trade-offs and first tests.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Polyurethane</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/polyol-isocyanate-selector.html">Polyol and Isocyanate Selector</a></h3>
-              <p>Suggests polyols and a matching isocyanate for coatings, elastomers, foams, adhesives and potting.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Solvents</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/solvent-selector.html">Solvent Selector</a></h3>
-              <p>Ranks single solvents and two-solvent blends by Hansen distance from the target solvent or blend. Covers 107 solvents. Set limits for flash point and boiling range.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Resins and solvents</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/resin-solvent-match.html">Resin and Solvent Match</a></h3>
-              <p>Ranks solvents for a resin from its Hansen parameters and radius.</p>
-            </div>
-          </article>
-
-        </div>
+      <section class="tool-group tool-field" aria-labelledby="materials-formulation-title">
+        <h2 id="materials-formulation-title"><a href="tools-materials-formulation.html">Materials and Formulation</a></h2>
+        <p class="muted">Choose resins and solvents, work out mix ratios, and check cure and application conditions.</p>
+        <nav class="tool-nav" aria-label="Materials and Formulation categories">
+          <ul>
+            <li id="selection"><a href="tools-materials-formulation.html#selection">Material Selection <span>6</span></a></li>
+            <li id="formulation"><a href="tools-materials-formulation.html#formulation">Formulation and Mixing <span>3</span></a></li>
+            <li id="processing"><a href="tools-materials-formulation.html#processing">Processing and Cure <span>5</span></a></li>
+            <li id="reference"><a href="tools-materials-formulation.html#reference">Reference <span>2</span></a></li>
+          </ul>
+        </nav>
+        <p><a class="link" href="tools-materials-formulation.html">See All 16 Tools</a></p>
       </section>
 
-      <section class="tool-group" id="formulation" aria-labelledby="formulation-title">
-        <h2 id="formulation-title">Formulation and Mixing</h2>
-        <p class="muted">Work out how much of each component to use.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Epoxy</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/epoxy-amine-calculator.html">Epoxy–Amine Mix Ratio Calculator</a></h3>
-              <p>Uses epoxy equivalent weights and amine hydrogen equivalent weights to calculate parts per hundred resin (phr), the mix ratio by weight and individual batch weights. Enter component densities for the volume ratio.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Polyurethane</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/polyurethane-mix-ratio-calculator.html">Polyurethane Mix Ratio Calculator</a></h3>
-              <p>Calculates isocyanate demand from NCO content, hydroxyl numbers, water and index.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Coatings</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/pigment-volume-concentration-calculator.html">Pigment Volume Concentration Calculator</a></h3>
-              <p>Gives the pigment volume concentration and compares it with the critical value from oil absorption.</p>
-            </div>
-          </article>
-
-        </div>
+      <section class="tool-group tool-field" aria-labelledby="analysis-durability-title">
+        <h2 id="analysis-durability-title"><a href="tools-analysis-durability.html">Analysis and Durability</a></h2>
+        <p class="muted">Interpret surface measurements, plan aging tests, and estimate how a part will perform.</p>
+        <nav class="tool-nav" aria-label="Analysis and Durability categories">
+          <ul>
+            <li id="surfaces"><a href="tools-analysis-durability.html#surfaces">Surfaces and Chemical Analysis <span>4</span></a></li>
+            <li id="aging"><a href="tools-analysis-durability.html#aging">Aging and Durability <span>3</span></a></li>
+            <li id="performance"><a href="tools-analysis-durability.html#performance">Performance Prediction <span>5</span></a></li>
+          </ul>
+        </nav>
+        <p><a class="link" href="tools-analysis-durability.html">See All 12 Tools</a></p>
       </section>
 
-      <section class="tool-group" id="processing" aria-labelledby="processing-title">
-        <h2 id="processing-title">Processing and Cure</h2>
-        <p class="muted">Check cure, heat, application conditions and yield.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Epoxy and thermosets</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/cure-glass-transition-calculator.html">Cure and Glass Transition Calculator</a></h3>
-              <p>Gives the degree of cure from calorimetry (DSC) and estimates the glass transition temperature at that cure.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Epoxy</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a></h3>
-              <p>Shows how hot a thick casting or full mixing pot could get if no heat escaped.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Coatings and adhesives</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a></h3>
-              <p>Checks that a surface is far enough above the dew point before coating or bonding.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Coatings</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/coating-coverage-voc-calculator.html">Coating Coverage and VOC Calculator</a></h3>
-              <p>Gives wet film thickness, coverage, liters of paint and volatile organic compound (VOC) content.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Specialty chemicals</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/crystallization-yield-calculator.html">Crystallization Yield Calculator</a></h3>
-              <p>Gives the highest possible yield, supersaturation and least solvent from two solubility values.</p>
-            </div>
-          </article>
-
-        </div>
+      <section class="tool-group tool-field" aria-labelledby="database-title">
+        <h2 id="database-title"><a href="https://data.greenchemx.com/">Chemical Database</a></h2>
+        <p class="muted">Published property values, spectra and crystal structures for individual compounds.</p>
+        <p><a class="link" href="https://data.greenchemx.com/">Open the Database</a></p>
       </section>
-
-      <section class="tool-group" id="surfaces" aria-labelledby="surfaces-title">
-        <h2 id="surfaces-title">Surfaces and Chemical Analysis</h2>
-        <p class="muted">Interpret surface measurements and unknown signals.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Coatings and adhesives</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/surface-energy-calculator.html">Surface Energy Calculator</a></h3>
-              <p>Turns contact angles into surface energy and estimates how an adhesive or coating wets the surface.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">All materials</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/xps-peak-finder.html">XPS Peak Finder</a></h3>
-              <p>Lists common chemical states close to a measured binding energy, after charge correction.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">All materials</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/xps-composition-thickness-calculator.html">XPS Composition and Film Thickness Calculator</a></h3>
-              <p>Turns XPS peak areas into atomic percent and estimates the thickness of a thin surface film.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Specialty chemicals</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/impurity-mass-difference-finder.html">Impurity Mass Difference Finder</a></h3>
-              <p>Lists oxidation, hydrolysis, adducts and other changes that match the mass difference between a product and an impurity.</p>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <section class="tool-group" id="aging" aria-labelledby="aging-title">
-        <h2 id="aging-title">Aging and Durability</h2>
-        <p class="muted">Plan aging tests and estimate change over time.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">All materials</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/accelerated-aging-calculator.html">Accelerated Aging Calculator</a></h3>
-              <p>Converts a storage or use period into oven time, with the Arrhenius equation or a Q10 factor.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Polymers</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/service-life-estimator.html">Service Life Estimator</a></h3>
-              <p>Estimates the time to a chosen heat aging end point at the use temperature. Three or more results add a confidence interval for the fitted mean.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Composites and polymers</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/moisture-diffusion-calculator.html">Moisture Uptake and Drying Calculator</a></h3>
-              <p>Estimates how long a laminate, plastic or adhesive takes to absorb moisture or to dry.</p>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <section class="tool-group" id="performance" aria-labelledby="performance-title">
-        <h2 id="performance-title">Performance Prediction</h2>
-        <p class="muted">Estimate how a joint, laminate or electrode will perform.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Adhesives</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/lap-joint-stress-calculator.html">Lap Joint Stress Calculator</a></h3>
-              <p>Compares the peak shear stress at the ends of a bonded overlap with the average.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Adhesives</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/bond-strength-estimator.html">Bond Strength Estimator</a></h3>
-              <p>Compares calculated adhesive shear loads with the load for first substrate yield in a single lap joint.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Bonded materials</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/thermal-mismatch-stress-calculator.html">Thermal Mismatch Stress Calculator</a></h3>
-              <p>Estimates stress and curvature when two bonded materials change temperature together.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Composites</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/composite-laminate-calculator.html">Composite Laminate Calculator</a></h3>
-              <p>Gives fiber volume fraction, ply thickness and void content from areal weight, thickness and density.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">Batteries</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/battery-electrode-calculator.html">Battery Electrode Calculator</a></h3>
-              <p>Gives porosity, coating density, areal capacity and the N/P ratio from loading, thickness and composition.</p>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <section class="tool-group" id="reference" aria-labelledby="reference-title">
-        <h2 id="reference-title">Reference</h2>
-        <p class="muted">Everyday conversions and formula weights.</p>
-        <div class="article-list">
-
-          <article class="article">
-            <span class="article__meta">Chemistry</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">Molecular Weight Calculator</a></h3>
-              <p>Gives molecular weight, composition by weight, moles and concentration from a chemical formula.</p>
-            </div>
-          </article>
-
-          <article class="article">
-            <span class="article__meta">All materials</span>
-            <div>
-              <h3><a href="https://data.greenchemx.com/tools/materials-unit-converter.html">Materials Unit Converter</a></h3>
-              <p>Shows one value in every common unit for strength, viscosity, film thickness, peel, surface energy and more.</p>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <p class="muted" style="margin-top: var(--sp-6)">For measured and computed properties of individual compounds, see the <a class="link" href="https://data.greenchemx.com/">chemical database</a>.</p>
 
     </div>
   </section>
