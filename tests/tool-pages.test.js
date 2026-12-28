@@ -53,3 +53,19 @@ test('the subpages list all 246 tools once', () => {
   assert.equal(listed.length, 246);
   assert.equal(new Set(listed).size, 246);
 });
+
+test('the header follows the shared sign-in cookie', () => {
+  const code = fs.readFileSync(path.join(root, 'assets/js/main.js'), 'utf8').replace(/\r/g, '').match(/function initAccount\(\) \{[\s\S]*?\n  \}\n/)[0];
+  const run = (cookie, href, isTool) => {
+    const link = { href, lastChild: { textContent: 'Sign In' }, hasAttribute: () => isTool };
+    let went = null;
+    const location = { origin: 'https://greenchemx.com', pathname: '/about.html', hash: '', replace: (to) => { went = to; } };
+    new Function('document', 'location', code + 'initAccount();')({ cookie, querySelector: () => link }, location);
+    return [link.lastChild.textContent, link.href, went];
+  };
+  const signIn = 'https://data.greenchemx.com/account/sign-in?next=/';
+  assert.deepEqual(run('', signIn, false), ['Sign In', signIn.slice(0, -1) + 'https%3A%2F%2Fgreenchemx.com%2Fabout.html', null]);
+  assert.deepEqual(run('a=b; gcx_member=1', signIn, false), ['Account', 'https://data.greenchemx.com/account', null]);
+  assert.equal(run('gcx_member=1', signIn + 'tools/x.html', true)[2], 'https://data.greenchemx.com/tools/x.html');
+  assert.deepEqual(run('', signIn + 'tools/x.html', true), ['Sign In', signIn + 'tools/x.html', null]);
+});

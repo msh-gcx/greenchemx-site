@@ -485,6 +485,26 @@
   }
 
   /* ---------------------------------------------------------------------------
+     Account
+     One account serves both sites. The database sets the cookie gcx_member=1
+     while someone is signed in; it holds nothing else.
+     ------------------------------------------------------------------------- */
+  function initAccount() {
+    var link = document.querySelector('.nav__account');
+    if (!link) return;
+    var url = new URL(link.href), isTool = link.hasAttribute('data-join');
+    if (/(?:^|; )gcx_member=1(?:;|$)/.test(document.cookie)) {
+      // A member needs the tool itself, not the page that invites visitors to join.
+      if (isTool) return location.replace(url.origin + url.searchParams.get('next') + location.hash);
+      link.href = url.origin + '/account';
+      link.lastChild.textContent = 'Account';
+    } else if (!isTool) {
+      url.searchParams.set('next', location.origin + location.pathname);
+      link.href = url.href;
+    }
+  }
+
+  /* ---------------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------------- */
   function boot() {
@@ -495,6 +515,7 @@
     initReveal();
     initProcess();
     initForm();
+    initAccount();
 
     var yearEl = document.querySelectorAll('[data-year]');
     yearEl.forEach(function (el) {
