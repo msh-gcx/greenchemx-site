@@ -2387,6 +2387,7 @@ article.prose .sources {
 .chart figcaption { font-weight: 600; margin-bottom: var(--sp-2); }
 .chart svg { display: block; width: 100%; height: auto; }
 .chart text { fill: var(--fg-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.chart .chart__name { fill: var(--fg); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
 .chart__grid { stroke: var(--border); stroke-width: 1; }
 .chart__line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .chart__line.is-a { stroke: var(--chart-a); }

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrosion Calculators and Selectors | GreenChemX</title>
+<meta name="description" content="14 tools for corrosion rate, Tafel fits, galvanic corrosion, Pourbaix diagrams, stainless steel, anodes, coatings and service life. Free with sign-up.">
+<meta name="theme-color" content="#071319">
+<link rel="canonical" href="https://greenchemx.com/tools-corrosion-durability.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corrosion Calculators and Selectors | GreenChemX">
+<meta property="og:description" content="14 tools for corrosion rate, Tafel fits, galvanic corrosion, Pourbaix diagrams, stainless steel, anodes, coatings and service life. Free with sign-up.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css?v=20261227p">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+
+<script>
+  (function () {
+    document.documentElement.classList.add('has-js');
+    try {
+      var stored = localStorage.getItem('gcx-theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to Main Content</a>
+
+<header class="site-header" data-nav-root>
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+      </a>
+
+      <ul class="nav__links">
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="capabilities"
+                  aria-expanded="false" aria-controls="menu-capabilities">Capabilities <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="industries"
+                  aria-expanded="false" aria-controls="menu-industries">Industries <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="case-studies.html">Case Studies</a></li>
+        <li><a class="nav__link" href="insights.html">Market Insight</a></li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger is-current" type="button" data-menu-trigger="tools"
+                  aria-expanded="false" aria-controls="menu-tools">Tools <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <a class="nav__account" href="https://data.greenchemx.com/account/sign-in?next=/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20a7.25 7.25 0 0 1 14.5 0"/></svg>Sign In</a>
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an Inquiry</a>
+        <button class="icon-btn nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="megamenu" id="menu-capabilities" data-menu-panel="capabilities" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-cap">Capabilities</p>
+          <ul class="megamenu__list" aria-labelledby="mm-cap">
+            <li>
+              <a class="mm-item" href="capabilities.html#root-cause-analysis">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Root-Cause Analysis</span>
+                  <span class="mm-item__desc">Bonding, contamination, batch variation</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#characterization">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Characterization &amp; Materials Testing</span>
+                  <span class="mm-item__desc">Composition, structure and service life</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#ip-support">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">IP Support &amp; Expert Witness</span>
+                  <span class="mm-item__desc">Claim charts, evidence of use</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-eng">Engagement</p>
+          <ul class="megamenu__list" aria-labelledby="mm-eng">
+            <li>
+              <a class="mm-item" href="capabilities.html#engagement-models">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Models</span>
+                  <span class="mm-item__desc">Opinion, investigation, embedded support</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#practicalities">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Practicalities</span>
+                  <span class="mm-item__desc">Laboratories, IP, confidentiality</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="about.html#terms">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Terms</span>
+                  <span class="mm-item__desc">NDA, scope, updates and handover</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-industries" data-menu-panel="industries" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-0">Storage &amp; Chemistry</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-0">
+            <li>
+              <a class="mm-item" href="industries.html#batteries" style="--sector: var(--sig-batt)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Batteries &amp; Energy Storage</span>
+                  <span class="mm-item__desc">Capacity fade, coating, safety</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#chemicals" style="--sector: var(--sig-chem)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Specialty Chemicals</span>
+                  <span class="mm-item__desc">Impurities, crystallization, batches</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-1">Interfaces &amp; Structures</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-1">
+            <li>
+              <a class="mm-item" href="industries.html#adhesives" style="--sector: var(--sig-adhesive)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Adhesives, Sealants &amp; Coatings</span>
+                  <span class="mm-item__desc">Surface prep, cure, durability</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#composites" style="--sector: var(--sig-composite)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Composites</span>
+                  <span class="mm-item__desc">Porosity, cure cycle, joints</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-tools" data-menu-panel="tools" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-tools">Free With Sign-Up</p>
+          <ul class="megamenu__list" aria-labelledby="mm-tools">
+            <li>
+              <a class="mm-item" href="tools-materials-formulation.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Materials and Formulation</span>
+                  <span class="mm-item__desc">13 tools: selection, mixing, cure</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools-analysis-durability.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="M6.5 16.5c2.2 0 2.6-9 4.6-9s2.2 6 4 6 2-2.5 4.4-2.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Analysis and Performance</span>
+                  <span class="mm-item__desc">10 tools: surfaces, strength, performance</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools-corrosion-durability.html" aria-current="page">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 2.8v5.4c0 4.6-3 8-7.5 9.8-4.5-1.8-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.5 12.5c1.2-1.6 2.3-1.6 3.5 0s2.3 1.6 3.5 0" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Corrosion and Durability</span>
+                  <span class="mm-item__desc">14 tools: rates, metals, protection, aging</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools-process-engineering.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6.5a3.5 3.5 0 0 1 7 0v11a3.5 3.5 0 0 1-7 0z"/><path d="M7 9.5h7M7 14.5h7" stroke-opacity=".6"/><path d="M3 12h4M14 6h4.5v3.5M14 18h4.5v-3.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Process Engineering</span>
+                  <span class="mm-item__desc">21 tools: reactors, separations, equipment</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools-properties-units.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.6V5a2 2 0 0 1 4 0v8.6a4 4 0 1 1-4 0z"/><path d="M12 9v7" stroke-opacity=".6"/><path d="M17 5h3M17 8h2M17 11h3"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Properties and Units</span>
+                  <span class="mm-item__desc">6 tools: formulas, units, gases, steam</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="tools.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></span>
+                <span>
+                  <span class="mm-item__title">All Tools</span>
+                  <span class="mm-item__desc">Overview of every group</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ref">Quick Reference</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ref">
+            <li>
+              <a class="mm-item" href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v17M7.5 20.5h9M4.5 6.5h15"/><path d="M4.5 6.5 2.2 13a2.6 2.6 0 0 0 4.6 0z"/><path d="M19.5 6.5 17.2 13a2.6 2.6 0 0 0 4.6 0z"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Molecular Weight Calculator</span>
+                  <span class="mm-item__desc">From a chemical formula</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="https://data.greenchemx.com/tools/materials-unit-converter.html">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 15.6 15.6 2.8l5.6 5.6L8.4 21.2z"/><path d="m6.6 11.8 2.2 2.2M9.8 8.6l1.6 1.6M13 5.4l2.2 2.2"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Materials Unit Converter</span>
+                  <span class="mm-item__desc">Strength, viscosity, thickness, peel</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__promo megamenu__promo--data">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8" stroke-opacity=".6"/></svg>Chemical Database</h3>
+          <p>Published property values, spectra and crystal structures for individual compounds.</p>
+          <p><a class="link" href="https://data.greenchemx.com/">Open the Database</a></p>
+        </div>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav__head">
+    <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+    </span>
+    <button class="icon-btn" type="button" data-nav-close aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <nav aria-label="Mobile">
+    <a class="mobile-nav__link" href="index.html">Home</a>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Capabilities <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="capabilities.html#root-cause-analysis"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg><span>Root-Cause Analysis</span></a></li>
+        <li><a href="capabilities.html#characterization"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg><span>Characterization &amp; Materials Testing</span></a></li>
+        <li><a href="capabilities.html#ip-support"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>IP Support &amp; Expert Witness</span></a></li>
+        <li><a href="capabilities.html#engagement-models"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg><span>Engagement Models</span></a></li>
+        <li><a href="capabilities.html#practicalities"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg><span>Practicalities</span></a></li>
+        <li><a href="about.html#terms"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>Engagement Terms</span></a></li>
+      </ul>
+    </details>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Industries <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="industries.html#batteries" style="--sector: var(--sig-batt)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg><span>Batteries &amp; Energy Storage</span></a></li>
+        <li><a href="industries.html#chemicals" style="--sector: var(--sig-chem)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg><span>Specialty Chemicals</span></a></li>
+        <li><a href="industries.html#adhesives" style="--sector: var(--sig-adhesive)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg><span>Adhesives, Sealants &amp; Coatings</span></a></li>
+        <li><a href="industries.html#composites" style="--sector: var(--sig-composite)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg><span>Composites</span></a></li>
+      </ul>
+    </details>
+    <a class="mobile-nav__link" href="about.html">About</a>
+    <a class="mobile-nav__link" href="case-studies.html">Case Studies</a>
+    <a class="mobile-nav__link" href="insights.html">Market Insight</a>
+    <details class="mobile-nav__group" open>
+      <summary class="mobile-nav__link">Tools <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="tools-materials-formulation.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg>Materials and Formulation</a></li>
+        <li><a href="tools-analysis-durability.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="M6.5 16.5c2.2 0 2.6-9 4.6-9s2.2 6 4 6 2-2.5 4.4-2.5"/></svg>Analysis and Performance</a></li>
+        <li><a href="tools-corrosion-durability.html" aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 2.8v5.4c0 4.6-3 8-7.5 9.8-4.5-1.8-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.5 12.5c1.2-1.6 2.3-1.6 3.5 0s2.3 1.6 3.5 0" stroke-opacity=".6"/></svg>Corrosion and Durability</a></li>
+        <li><a href="tools-process-engineering.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6.5a3.5 3.5 0 0 1 7 0v11a3.5 3.5 0 0 1-7 0z"/><path d="M7 9.5h7M7 14.5h7" stroke-opacity=".6"/><path d="M3 12h4M14 6h4.5v3.5M14 18h4.5v-3.5"/></svg>Process Engineering</a></li>
+        <li><a href="tools-properties-units.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.6V5a2 2 0 0 1 4 0v8.6a4 4 0 1 1-4 0z"/><path d="M12 9v7" stroke-opacity=".6"/><path d="M17 5h3M17 8h2M17 11h3"/></svg>Properties and Units</a></li>
+        <li><a href="tools.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>All Tools</a></li>
+        <li><a href="https://data.greenchemx.com/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8" stroke-opacity=".6"/></svg>Chemical Database</a></li>
+      </ul>
+    </details>
+  </nav>
+
+  <a class="btn btn--primary btn--lg" href="contact.html">Start an Inquiry</a>
+  <p class="mobile-nav__meta">We reply in writing within two working days.</p>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li>Corrosion and Durability</li>
+      </ol>
+      <h1>Corrosion and Durability Tools</h1>
+      <p class="lede">Measure corrosion, choose metals, plan protection and estimate service life. Free with sign-up. Each page shows the method, sources, limits and a worked example.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <nav class="tool-nav" aria-label="Tool categories">
+        <ul>
+          <li><a href="#rates">Corrosion Rate Measurements <span>4</span></a></li>
+          <li><a href="#metals">Metals and Material Selection <span>4</span></a></li>
+          <li><a href="#protection">Protection and Remaining Life <span>4</span></a></li>
+          <li><a href="#aging">Aging and Service Life <span>2</span></a></li>
+        </ul>
+      </nav>
+
+      <section class="tool-group" id="rates" aria-labelledby="rates-title">
+        <h2 id="rates-title">Corrosion Rate Measurements</h2>
+        <p class="muted">Turn coupon tests and electrochemical data into metal loss.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Coupon tests</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/corrosion-rate-calculator.html">Corrosion Rate Calculator from Weight Loss</a></h3>
+              <p>Turns coupon weight loss into a corrosion rate in mm/year and mpy.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Electrochemical tests</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/corrosion-current-calculator.html">Corrosion Rate Calculator from Corrosion Current</a></h3>
+              <p>Converts a corrosion current density to mm/year, mpy and mass loss.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Electrochemical tests</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/tafel-fit-calculator.html">Tafel Fit Calculator for Polarization Curves</a></h3>
+              <p>Fits a pasted polarization curve for corrosion current, Tafel slopes and corrosion rate.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Electrochemical tests</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/polarization-resistance-calculator.html">Polarization Resistance Calculator (Stern-Geary Equation)</a></h3>
+              <p>Turns polarization resistance into a corrosion rate with the Stern-Geary equation.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="metals" aria-labelledby="metals-title">
+        <h2 id="metals-title">Metals and Material Selection</h2>
+        <p class="muted">Compare metals, check mixed joints, and choose a stainless steel.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Mixed metals</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/galvanic-corrosion-checker.html">Galvanic Corrosion Checker: Metal Pair and Area Ratio</a></h3>
+              <p>Shows which metal of a pair is likely to corrode and how the area ratio changes the risk.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Thermodynamics</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/pourbaix-diagram-viewer.html">Pourbaix Diagram Viewer: Iron, Zinc, Copper and Aluminum</a></h3>
+              <p>Draws the potential-pH diagram of a metal and shows the stable form at the chosen point.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Stainless steels</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/pren-calculator.html">PREN Calculator: Pitting Resistance of Stainless Steels</a></h3>
+              <p>Calculates the pitting resistance number from the composition and compares ten alloys.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Material choice</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/stainless-steel-selector.html">Stainless Steel Selector for Water with Chloride</a></h3>
+              <p>Suggests a stainless steel grade to consider first for water with chloride.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="protection" aria-labelledby="protection-title">
+        <h2 id="protection-title">Protection and Remaining Life</h2>
+        <p class="muted">Size anodes, judge coatings, and estimate how long metal lasts.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">Seawater</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/sacrificial-anode-calculator.html">Sacrificial Anode Calculator: Mass and Lifetime</a></h3>
+              <p>Estimates anode mass, number and lifetime for steel in seawater.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Protective coatings</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/coating-impedance-calculator.html">Coating Impedance Calculator: Barrier Quality and Water Uptake</a></h3>
+              <p>Grades a coating from its low-frequency impedance and estimates its water uptake.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Outdoor steel and zinc</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/atmospheric-corrosion-calculator.html">Atmospheric Corrosion Calculator and Zinc Coating Life</a></h3>
+              <p>Estimates outdoor loss of steel and zinc by corrosivity category, and zinc coating life.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Vessels and equipment</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/remaining-wall-life-calculator.html">Remaining Wall Life and Inspection Interval Calculator</a></h3>
+              <p>Turns thickness readings into remaining life and a screening inspection interval.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="tool-group" id="aging" aria-labelledby="aging-title">
+        <h2 id="aging-title">Aging and Service Life</h2>
+        <p class="muted">Plan aging tests and estimate change over time.</p>
+        <div class="article-list">
+
+          <article class="article">
+            <span class="article__meta">All materials</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/accelerated-aging-calculator.html">Accelerated Aging Calculator</a></h3>
+              <p>Converts a storage or use period into oven time, with the Arrhenius equation or a Q10 factor.</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <span class="article__meta">Polymers</span>
+            <div>
+              <h3><a href="https://data.greenchemx.com/tools/service-life-estimator.html">Service Life Estimator</a></h3>
+              <p>Estimates the time to a chosen heat aging end point at the use temperature. Three or more results add a confidence interval for the fitted mean.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <p class="muted" style="margin-top: var(--sp-6)">For moisture in plastics and laminates, see <a class="link" href="tools-analysis-durability.html#performance">Performance Prediction</a>. For paint application, see the <a class="link" href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a>.</p>
+
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta-band__inner">
+        <div>
+          <h2>Discuss a Corrosion Problem</h2>
+          <p>The tools give a starting point. For questions about metal loss, coating failure or material choice, describe the metal, the environment and what has been observed.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href="contact.html">Start an Inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+          </svg>
+          <span class="brand__name">GreenChem<em>X</em></span>
+        </a>
+        <p>Independent technical consulting in materials science, chemistry and chemical engineering.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause-analysis">Root-Cause Analysis</a></li>
+          <li><a href="capabilities.html#characterization">Characterization &amp; Materials Testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP Support &amp; Expert Witness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; Energy Storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty Chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, Sealants &amp; Coatings</a></li>
+          <li><a href="industries.html#composites">Composites &amp; Advanced Structures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:info@greenchemx.com">info@greenchemx.com</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>We sign a mutual NDA before the first technical call.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
