@@ -583,22 +583,31 @@ p {
   color: var(--fg);
 }
 
+.nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: 0.25rem;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur) var(--ease-out);
+}
+
 .nav__link[aria-current='page'],
 .nav__link.is-current {
   color: var(--fg);
   font-weight: 600;
 }
 
+.nav__link:hover::after,
+.nav__link[aria-expanded='true']::after,
 .nav__link[aria-current='page']::after,
 .nav__link.is-current::after {
-  content: '';
-  position: absolute;
-  left: 0.5rem;
-  right: 0.5rem;
-  bottom: 0.1rem;
-  height: 2px;
-  background: var(--accent);
-  border-radius: 2px;
+  transform: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -803,20 +812,41 @@ p {
 }
 
 .nav__account {
-  padding: 0.625rem 0.25rem;
-  margin-right: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4375rem;
+  min-height: 2.75rem;
+  padding-inline: 0.625rem;
+  border-radius: var(--radius);
   color: var(--fg);
-  font-size: 0.875rem;
+  font-size: 0.9rem;
   font-weight: 600;
   white-space: nowrap;
+  transition: background-color var(--dur) var(--ease-out);
+}
+
+.nav__account svg {
+  flex: none;
+  color: var(--accent);
 }
 
 .nav__account:hover {
-  text-decoration: underline;
+  background: var(--bg-subtle);
 }
 
 .nav__cta {
   display: none;
+  min-height: 2.75rem;
+  margin-left: var(--sp-1);
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* Quiet beside the page's own main button; solid once the visitor scrolls. */
+.site-header:not(.is-stuck) .nav__cta:not(:hover) {
+  background: var(--accent-quiet);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
 }
 
 .nav__toggle {
@@ -826,6 +856,10 @@ p {
 @media (max-width: 39.999rem) {
   .nav__actions {
     gap: 0;
+  }
+
+  .nav__account svg {
+    display: none;
   }
 }
 
@@ -847,10 +881,25 @@ p {
 @media (min-width: 80rem) {
   .nav__links {
     display: flex;
+    gap: var(--sp-1);
   }
 
   .nav__toggle {
     display: none;
+  }
+
+  /* A hairline parts the pages from the actions. */
+  .nav__actions {
+    position: relative;
+    padding-left: var(--sp-2);
+  }
+
+  .nav__actions::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    height: 1.25rem;
+    border-left: 1px solid var(--border-strong);
   }
 }
 

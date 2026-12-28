@@ -31,6 +31,6 @@ test('no calculator script is in this public repository, and every script and pa
 test('every page has Sign In in its header', () => {
   for (const name of fs.readdirSync(root).filter((f) => f.endsWith('.html'))) {
     const page = fs.readFileSync(path.join(root, name), 'utf8');
-    assert.match(page, /<a class="nav__account" (?:data-join )?href="https:\/\/data\.greenchemx\.com\/account\/sign-in\?next=\/[^"]*">Sign In<\/a>/, name);
+    assert.match(page, /<a class="nav__account" (?:data-join )?href="https:\/\/data\.greenchemx\.com\/account\/sign-in\?next=\/[^"]*"><svg.*?<\/svg>Sign In<\/a>/, name);
   }
 });
