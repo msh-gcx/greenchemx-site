@@ -2380,3 +2380,32 @@ article.prose .sources {
 .tool-field .tool-nav {
   margin-block: var(--sp-4);
 }
+
+/* Line charts in results. The two data colors pass the color-blind check on each background. */
+.chart { --chart-a: #c2410c; --chart-b: #2563eb; margin: 0; padding: var(--sp-3); border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+[data-theme='dark'] .chart { --chart-a: #ea6a35; --chart-b: #4a8bf0; }
+.chart figcaption { font-weight: 600; margin-bottom: var(--sp-2); }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { fill: var(--fg-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.chart__grid { stroke: var(--border); stroke-width: 1; }
+.chart__line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart__line.is-a { stroke: var(--chart-a); }
+.chart__line.is-b { stroke: var(--chart-b); }
+.chart__line.is-ink { stroke: var(--fg); stroke-width: 1.5; }
+.chart__line.is-grid { stroke: var(--fg-subtle); stroke-width: 1; }
+.chart__dot { stroke: var(--surface); stroke-width: 2; }
+.chart__dot.is-a { fill: var(--chart-a); }
+.chart__dot.is-b { fill: var(--chart-b); }
+.chart__dot .chart__hit { fill: transparent; stroke: none; }
+.chart__dot:hover circle:last-child { stroke: var(--fg); }
+.chart__key { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); margin: var(--sp-2) 0 0; padding: 0; list-style: none; font-size: 0.875rem; }
+.chart__key li { display: flex; align-items: center; gap: var(--sp-2); }
+.chart__key li::before { content: ''; width: 1.25rem; height: 2px; background: var(--fg-subtle); }
+.chart__key .is-a::before { background: var(--chart-a); }
+.chart__key .is-b::before { background: var(--chart-b); }
+.chart__key .is-ink::before { background: var(--fg); }
+.chart__key .is-dot::before { width: 0.5rem; height: 0.5rem; border-radius: 50%; }
+.calc__row > .field--wide { grid-column: 1 / -1; }
+.calc .field textarea { font-variant-numeric: tabular-nums; }
+.example dl > .is-list { display: block; }
+.example .is-list dd { white-space: pre-line; text-align: left; }

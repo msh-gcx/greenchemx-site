@@ -38,16 +38,16 @@ test('every page has Sign In in its header', () => {
 test('every page has the Tools menu, and every link to a tool group finds it', () => {
   for (const name of fs.readdirSync(root).filter((f) => f.endsWith('.html'))) {
     const page = fs.readFileSync(path.join(root, name), 'utf8');
-    for (const part of ['data-menu-trigger="tools"', 'data-menu-panel="tools"', 'href="tools-materials-formulation.html"', 'href="tools-analysis-durability.html"']) assert.ok(page.includes(part), `${name}: ${part}`);
+    for (const part of ['data-menu-trigger="tools"', 'data-menu-panel="tools"', 'href="tools-materials-formulation.html"', 'href="tools-analysis-durability.html"', 'href="tools-process-engineering.html"']) assert.ok(page.includes(part), `${name}: ${part}`);
     for (const [, file, id] of page.matchAll(/href="(tools[a-z-]*\.html)#([a-z-]+)"/g)) assert.ok(fs.readFileSync(path.join(root, file), 'utf8').includes(`id="${id}"`), `${name}: ${file}#${id}`);
     const ids = [...page.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
     assert.equal(new Set(ids).size, ids.length, `${name}: an id is used twice`);
   }
 });
 
-test('the subpages list all 28 tools once', () => {
-  const listed = ['tools-materials-formulation.html', 'tools-analysis-durability.html'].flatMap((f) =>
+test('the subpages list all 52 tools once', () => {
+  const listed = ['tools-materials-formulation.html', 'tools-analysis-durability.html', 'tools-process-engineering.html'].flatMap((f) =>
     [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<h3><a href="https:\/\/data\.greenchemx\.com\/tools\/([^"]+)"/g)].map((m) => m[1]));
-  assert.equal(listed.length, 28);
-  assert.equal(new Set(listed).size, 28);
+  assert.equal(listed.length, 52);
+  assert.equal(new Set(listed).size, 52);
 });
