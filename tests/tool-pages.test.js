@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
+const boxes = ['tools-materials-formulation.html', 'tools-surface-analysis.html', 'tools-corrosion-durability.html', 'tools-properties-units.html', 'tools-process-engineering.html', 'tools-heat-transfer.html', 'tools-chemical-species-transport.html', 'tools-fluid-flow-and-cfd.html', 'tools-electrochemistry.html', 'tools-batteries.html', 'tools-semiconductors.html', 'tools-plasma.html', 'tools-optics.html', 'tools-molecular-dynamics.html', 'tools-design-engineering.html', 'tools-mathematics.html', 'tools-statistics.html'];
 const pages = fs.readdirSync(root).filter((f) => /-(calculator|selector|finder|match)\.html$/.test(f));
 
 test('each older tool keeps its page with a worked example and a way in', () => {
@@ -39,16 +40,16 @@ test('every page has Sign In in its header', () => {
 test('every page has the Tools menu, and every link to a tool group finds it', () => {
   for (const name of fs.readdirSync(root).filter((f) => f.endsWith('.html'))) {
     const page = fs.readFileSync(path.join(root, name), 'utf8');
-    for (const part of ['data-menu-trigger="tools"', 'data-menu-panel="tools"', 'href="tools-materials-formulation.html"', 'href="tools-analysis-durability.html"', 'href="tools-corrosion-durability.html"', 'href="tools-electrochemistry.html"', 'href="tools-batteries.html"', 'href="tools-process-engineering.html"', 'href="tools-properties-units.html"']) assert.ok(page.includes(part), `${name}: ${part}`);
+    for (const part of ['data-menu-trigger="tools"', 'data-menu-panel="tools"', ...boxes.map((f) => `href="${f}"`)]) assert.ok(page.includes(part), `${name}: ${part}`);
     for (const [, file, id] of page.matchAll(/href="(tools[a-z-]*\.html)#([a-z-]+)"/g)) assert.ok(fs.readFileSync(path.join(root, file), 'utf8').includes(`id="${id}"`), `${name}: ${file}#${id}`);
     const ids = [...page.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
     assert.equal(new Set(ids).size, ids.length, `${name}: an id is used twice`);
   }
 });
 
-test('the subpages list all 88 tools once', () => {
-  const listed = ['tools-materials-formulation.html', 'tools-analysis-durability.html', 'tools-corrosion-durability.html', 'tools-electrochemistry.html', 'tools-batteries.html', 'tools-process-engineering.html', 'tools-properties-units.html'].flatMap((f) =>
+test('the subpages list all 246 tools once', () => {
+  const listed = boxes.flatMap((f) =>
     [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<h3><a href="https:\/\/data\.greenchemx\.com\/tools\/([^"]+)"/g)].map((m) => m[1]));
-  assert.equal(listed.length, 88);
-  assert.equal(new Set(listed).size, 88);
+  assert.equal(listed.length, 246);
+  assert.equal(new Set(listed).size, 246);
 });
