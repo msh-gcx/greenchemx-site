@@ -519,6 +519,93 @@
     return { route: known ? parts[0] : null, answer: fits ? parts[1] : null };
   }
 
+  function advisorSearch(tools, query) {
+    var words = query.toLowerCase().split(/\s+/).filter(Boolean);
+    function has(text) {
+      return words.every(function (word) { return text.toLowerCase().indexOf(word) > -1; });
+    }
+    if (!words.length) return [];
+    var named = tools.filter(function (tool) { return has(tool.name); });
+    return named.concat(tools.filter(function (tool) {
+      return named.indexOf(tool) < 0 && has([tool.name, tool.label, tool.text, tool.category].join(' '));
+    }));
+  }
+
+  // The toolbox pages are the only list of tools. They are read when the box is first used.
+  function initAdvisorSearch(root) {
+    var box = root.querySelector('[data-advisor-search]');
+    var input = box.querySelector('input');
+    var status = box.querySelector('[role="status"]');
+    var list = box.querySelector('ol');
+    var tools = [];
+    var missing = false;
+    var loading;
+
+    function load() {
+      loading = loading || Promise.all(Array.prototype.map.call(document.querySelectorAll('#menu-tools a[href^="tools-"]'), function (link) {
+        return fetch(link.href).then(function (reply) {
+          if (!reply.ok) throw new Error(link.href);
+          return reply.text();
+        }).then(function (html) {
+          var page = new DOMParser().parseFromString(html, 'text/html');
+          return Array.prototype.map.call(page.querySelectorAll('.tool-group .article'), function (article) {
+            var name = article.querySelector('h3 a');
+            return {
+              name: name.textContent,
+              label: article.querySelector('.article__meta').textContent,
+              text: article.querySelector('p').textContent,
+              category: article.closest('.tool-group').querySelector('h2').textContent,
+              href: name.href
+            };
+          });
+        }).catch(function () { missing = true; return []; });
+      })).then(function (pages) { tools = [].concat.apply([], pages); });
+      return loading;
+    }
+
+    function add(to, text, href) {
+      var link = document.createElement('a');
+      link.className = 'link';
+      link.href = href;
+      link.textContent = text;
+      to.append(link);
+    }
+
+    function show() {
+      var hits = advisorSearch(tools, input.value);
+      list.textContent = '';
+      status.textContent = '';
+      if (!input.value.trim()) return;
+      hits.slice(0, 20).forEach(function (tool) {
+        var item = document.createElement('li');
+        var text = document.createElement('p');
+        add(item, tool.name, tool.href);
+        text.textContent = tool.text;
+        item.append(text);
+        list.append(item);
+      });
+      if (hits.length) {
+        status.append(hits.length === 1 ? '1 tool matches.' : hits.length + ' tools match.', hits.length > 20 ? ' Showing the first 20.' : '');
+      } else {
+        status.append('No tool matches. See ');
+        add(status, 'all tools', 'tools.html');
+        status.append(', or ');
+        add(status, 'describe the problem to us', 'contact.html#from=tool-advisor');
+        status.append('.');
+      }
+      if (missing) {
+        status.append(' Search is not complete because some pages did not load. See ');
+        add(status, 'all tools', 'tools.html');
+        status.append('.');
+      }
+    }
+
+    input.addEventListener('focus', load);
+    input.addEventListener('input', function () { load().then(show); });
+    box.hidden = false;
+    if (input.value) load().then(show); // the browser can restore the words after Back
+  }
+
   function initAdvisor() {
     var root = document.querySelector('[data-advisor]');
     if (!root) return;
@@ -554,7 +641,8 @@
       '<button class="btn btn--secondary" type="button" data-restart>Start Over</button></div>' +
       '<p class="field__hint" role="status" data-copied></p>';
     var copied = actions.querySelector('[data-copied]');
-    root.prepend(form, status);
+    root.querySelector('[data-advisor-search]').after(form, status);
+    initAdvisorSearch(root);
     root.append(actions);
 
     // Rebuilding a set would drop the keyboard focus, so each one is rebuilt only when its question changes.
@@ -611,7 +699,7 @@
       }
       actions.hidden = !done;
       copied.textContent = '';
-      status.textContent = done ? shown + (shown === 1 ? ' tool' : ' tools') + ' for: ' + route.querySelector('h3').textContent : '';
+      status.textContent = done ? 'Your tool set: ' + (shown === 1 ? '1 tool.' : shown + ' tools, in a useful order.') : '';
       root.classList.add('is-ready');
     }
 

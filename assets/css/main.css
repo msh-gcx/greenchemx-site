@@ -2452,6 +2452,11 @@ article.prose .sources {
 .advisor .checks { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 .advisor__status { margin-top: var(--sp-6); color: var(--fg-muted); scroll-margin-block: var(--sp-9); }
 .advisor__status:empty { margin: 0; }
+.advisor__search { max-width: 46rem; margin-bottom: var(--sp-6); }
+.advisor__search .field__hint { margin-top: var(--sp-2); }
+.advisor__search .advisor__steps { padding: 0; list-style: none; }
+.advisor__search .advisor__steps:empty { margin: 0; }
+.advisor__steps p { font-size: 0.9375rem; color: var(--fg-muted); }
 .advisor .tool-group { margin-top: var(--sp-5); }
 .advisor__route { max-width: 46rem; scroll-margin-top: var(--sp-9); }
 .advisor__route + .advisor__route { margin-top: var(--sp-7); }

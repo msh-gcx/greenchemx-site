@@ -75,3 +75,22 @@ test('the address opens the right question or tool set', () => {
 test('the contact form knows the advisor', () => {
   assert.ok(mainJs.includes("'#from=tool-advisor': 'Tool Advisor: '"));
 });
+
+test('search finds tools by name and by description, names first', () => {
+  const advisorSearch = pull('advisorSearch');
+  assert.ok(advisorSearch, 'advisorSearch is missing');
+  const plain = (s) => s.replace(/<[^>]+>/g, '');
+  const tools = boxes.flatMap((f) => read(f).split('<article class="article">').slice(1).map((a) => ({
+    name: plain(a.match(/<h3>(.*?)<\/h3>/)[1]), label: plain(a.match(/article__meta">(.*?)<\/span>/)[1]),
+    text: plain(a.match(/<p>(.*?)<\/p>/)[1]), category: '', href: a.match(/href="([^"]+)"/)[1],
+  })));
+  const hits = (q) => advisorSearch(tools, q).map((t) => t.href.split('/').pop());
+  assert.ok(hits('thiele').includes('thiele-modulus-calculator.html'));
+  assert.ok(hits('coupon weight').includes('corrosion-rate-calculator.html'));
+  assert.deepEqual(hits('THIELE'), hits('thiele'));
+  assert.deepEqual(hits('zzzz'), []);
+  assert.deepEqual(hits('   '), []);
+  assert.doesNotThrow(() => hits('c++ ('));
+  const small = [{ name: 'A', label: '', text: 'pump', category: '', href: 'a' }, { name: 'Pump', label: '', text: '', category: '', href: 'b' }];
+  assert.deepEqual(advisorSearch(small, 'pump').map((t) => t.href), ['b', 'a']);
+});

@@ -350,6 +350,15 @@
     <div class="container">
       <div class="advisor" data-advisor>
 
+        <div class="advisor__search" role="search" data-advisor-search hidden>
+          <div class="field">
+            <label class="field__label" for="advisor-search">Search all tools by name or task</label>
+            <input type="search" id="advisor-search" autocomplete="off">
+          </div>
+          <p class="field__hint" role="status"></p>
+          <ol class="advisor__steps"></ol>
+        </div>
+
         <section class="tool-group" data-goal>
           <h2>Fix a Failure</h2>
 
