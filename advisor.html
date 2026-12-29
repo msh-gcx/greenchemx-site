@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool Advisor: Find the Right Calculator for Your Problem | GreenChemX</title>
+<meta name="description" content="Say what you need to do and get a short set of tools in a useful order, for materials, formulation, processes, testing and simulation.">
+<meta name="theme-color" content="#071319">
+<link rel="canonical" href="https://greenchemx.com/advisor.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tool Advisor: Find the Right Calculator for Your Problem">
+<meta property="og:description" content="Say what you need to do and get a short set of tools in a useful order, for materials, formulation, processes, testing and simulation.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css?v=20261228n">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+
+<script>
+  (function () {
+    document.documentElement.classList.add('has-js');
+    try {
+      var stored = localStorage.getItem('gcx-theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to Main Content</a>
+
+<header class="site-header" data-nav-root>
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+      </a>
+
+      <ul class="nav__links">
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="capabilities"
+                  aria-expanded="false" aria-controls="menu-capabilities">Capabilities <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="industries"
+                  aria-expanded="false" aria-controls="menu-industries">Industries <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="case-studies.html">Technical Articles</a></li>
+        <li><a class="nav__link" href="insights.html">Market Insight</a></li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger is-current" type="button" data-menu-trigger="tools"
+                  aria-expanded="false" aria-controls="menu-tools">Tools <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <a class="nav__account" href="https://data.greenchemx.com/account/sign-in?next=/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20a7.25 7.25 0 0 1 14.5 0"/></svg>Sign In</a>
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an Inquiry</a>
+        <button class="icon-btn nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="megamenu" id="menu-capabilities" data-menu-panel="capabilities" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-cap">Capabilities</p>
+          <ul class="megamenu__list" aria-labelledby="mm-cap">
+            <li>
+              <a class="mm-item" href="capabilities.html#root-cause-analysis">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Root-Cause Analysis</span>
+                  <span class="mm-item__desc">Bonding, contamination, batch variation</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#characterization">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Characterization &amp; Materials Testing</span>
+                  <span class="mm-item__desc">Composition, structure and service life</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#ip-support">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">IP Support &amp; Expert Witness</span>
+                  <span class="mm-item__desc">Claim charts, evidence of use</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-eng">Engagement</p>
+          <ul class="megamenu__list" aria-labelledby="mm-eng">
+            <li>
+              <a class="mm-item" href="capabilities.html#engagement-models">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Models</span>
+                  <span class="mm-item__desc">Opinion, investigation, embedded support</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#practicalities">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Practicalities</span>
+                  <span class="mm-item__desc">Laboratories, IP, confidentiality</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="about.html#terms">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Terms</span>
+                  <span class="mm-item__desc">NDA, scope, updates and handover</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-industries" data-menu-panel="industries" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-0">Storage &amp; Chemistry</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-0">
+            <li>
+              <a class="mm-item" href="industries.html#batteries" style="--sector: var(--sig-batt)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Batteries &amp; Energy Storage</span>
+                  <span class="mm-item__desc">Capacity fade, coating, safety</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#chemicals" style="--sector: var(--sig-chem)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Specialty Chemicals</span>
+                  <span class="mm-item__desc">Impurities, crystallization, batches</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-1">Interfaces &amp; Structures</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-1">
+            <li>
+              <a class="mm-item" href="industries.html#adhesives" style="--sector: var(--sig-adhesive)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Adhesives, Sealants &amp; Coatings</span>
+                  <span class="mm-item__desc">Surface prep, cure, durability</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#composites" style="--sector: var(--sig-composite)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Composites</span>
+                  <span class="mm-item__desc">Porosity, cure cycle, joints</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-tools" data-menu-panel="tools" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-materials-chemistry">Materials and Chemistry</p>
+          <ul class="megamenu__list" aria-labelledby="mm-materials-chemistry">
+            <li><a class="mm-item" href="tools-materials-formulation.html"><span class="mm-item__title">Materials and Formulation</span></a></li>
+            <li><a class="mm-item" href="tools-formulation-additives.html"><span class="mm-item__title">Formulation Additives</span></a></li>
+            <li><a class="mm-item" href="tools-thermoplastics.html"><span class="mm-item__title">Thermoplastics</span></a></li>
+            <li><a class="mm-item" href="tools-surface-analysis.html"><span class="mm-item__title">Surface and Chemical Analysis</span></a></li>
+            <li><a class="mm-item" href="tools-corrosion-durability.html"><span class="mm-item__title">Corrosion and Durability</span></a></li>
+            <li><a class="mm-item" href="tools-properties-units.html"><span class="mm-item__title">Properties and Units</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-process-transport">Process and Transport</p>
+          <ul class="megamenu__list" aria-labelledby="mm-process-transport">
+            <li><a class="mm-item" href="tools-process-engineering.html"><span class="mm-item__title">Process Engineering</span></a></li>
+            <li><a class="mm-item" href="tools-heat-transfer.html"><span class="mm-item__title">Heat Transfer</span></a></li>
+            <li><a class="mm-item" href="tools-chemical-species-transport.html"><span class="mm-item__title">Chemical Species Transport</span></a></li>
+            <li><a class="mm-item" href="tools-fluid-flow-and-cfd.html"><span class="mm-item__title">Fluid Flow and CFD</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-electrochemistry-energy">Electrochemistry and Energy</p>
+          <ul class="megamenu__list" aria-labelledby="mm-electrochemistry-energy">
+            <li><a class="mm-item" href="tools-electrochemistry.html"><span class="mm-item__title">Electrochemistry</span></a></li>
+            <li><a class="mm-item" href="tools-batteries.html"><span class="mm-item__title">Batteries</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-devices-physics">Devices and Physics</p>
+          <ul class="megamenu__list" aria-labelledby="mm-devices-physics">
+            <li><a class="mm-item" href="tools-semiconductors.html"><span class="mm-item__title">Semiconductors</span></a></li>
+            <li><a class="mm-item" href="tools-plasma.html"><span class="mm-item__title">Plasma</span></a></li>
+            <li><a class="mm-item" href="tools-optics.html"><span class="mm-item__title">Optics</span></a></li>
+            <li><a class="mm-item" href="tools-molecular-dynamics.html"><span class="mm-item__title">Molecular Dynamics</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-engineering-mathematics">Engineering and Mathematics</p>
+          <ul class="megamenu__list" aria-labelledby="mm-engineering-mathematics">
+            <li><a class="mm-item" href="tools-design-engineering.html"><span class="mm-item__title">Design Engineering</span></a></li>
+            <li><a class="mm-item" href="tools-mathematics.html"><span class="mm-item__title">Mathematics</span></a></li>
+            <li><a class="mm-item" href="tools-statistics.html"><span class="mm-item__title">Statistics</span></a></li>
+          </ul>
+        </div>
+    </div>
+    <ul class="container megamenu__foot">
+      <li><a href="tools.html">All 270 Tools</a></li>
+      <li><a href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">Molecular Weight Calculator</a></li>
+      <li><a href="https://data.greenchemx.com/tools/materials-unit-converter.html">Materials Unit Converter</a></li>
+      <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav__head">
+    <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+    </span>
+    <button class="icon-btn" type="button" data-nav-close aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <nav aria-label="Mobile">
+    <a class="mobile-nav__link" href="index.html">Home</a>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Capabilities <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="capabilities.html#root-cause-analysis"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg><span>Root-Cause Analysis</span></a></li>
+        <li><a href="capabilities.html#characterization"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg><span>Characterization &amp; Materials Testing</span></a></li>
+        <li><a href="capabilities.html#ip-support"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>IP Support &amp; Expert Witness</span></a></li>
+        <li><a href="capabilities.html#engagement-models"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg><span>Engagement Models</span></a></li>
+        <li><a href="capabilities.html#practicalities"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg><span>Practicalities</span></a></li>
+        <li><a href="about.html#terms"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>Engagement Terms</span></a></li>
+      </ul>
+    </details>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Industries <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="industries.html#batteries" style="--sector: var(--sig-batt)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg><span>Batteries &amp; Energy Storage</span></a></li>
+        <li><a href="industries.html#chemicals" style="--sector: var(--sig-chem)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg><span>Specialty Chemicals</span></a></li>
+        <li><a href="industries.html#adhesives" style="--sector: var(--sig-adhesive)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg><span>Adhesives, Sealants &amp; Coatings</span></a></li>
+        <li><a href="industries.html#composites" style="--sector: var(--sig-composite)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg><span>Composites</span></a></li>
+      </ul>
+    </details>
+    <a class="mobile-nav__link" href="about.html">About</a>
+    <a class="mobile-nav__link" href="case-studies.html">Technical Articles</a>
+    <a class="mobile-nav__link" href="insights.html">Market Insight</a>
+    <details class="mobile-nav__group" open>
+      <summary class="mobile-nav__link">Tools <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="tools.html">All 270 Tools</a></li>
+        <li class="mobile-nav__label">Materials and Chemistry</li>
+        <li><a href="tools-materials-formulation.html">Materials and Formulation</a></li>
+        <li><a href="tools-formulation-additives.html">Formulation Additives</a></li>
+        <li><a href="tools-thermoplastics.html">Thermoplastics</a></li>
+        <li><a href="tools-surface-analysis.html">Surface and Chemical Analysis</a></li>
+        <li><a href="tools-corrosion-durability.html">Corrosion and Durability</a></li>
+        <li><a href="tools-properties-units.html">Properties and Units</a></li>
+        <li class="mobile-nav__label">Process and Transport</li>
+        <li><a href="tools-process-engineering.html">Process Engineering</a></li>
+        <li><a href="tools-heat-transfer.html">Heat Transfer</a></li>
+        <li><a href="tools-chemical-species-transport.html">Chemical Species Transport</a></li>
+        <li><a href="tools-fluid-flow-and-cfd.html">Fluid Flow and CFD</a></li>
+        <li class="mobile-nav__label">Electrochemistry and Energy</li>
+        <li><a href="tools-electrochemistry.html">Electrochemistry</a></li>
+        <li><a href="tools-batteries.html">Batteries</a></li>
+        <li class="mobile-nav__label">Devices and Physics</li>
+        <li><a href="tools-semiconductors.html">Semiconductors</a></li>
+        <li><a href="tools-plasma.html">Plasma</a></li>
+        <li><a href="tools-optics.html">Optics</a></li>
+        <li><a href="tools-molecular-dynamics.html">Molecular Dynamics</a></li>
+        <li class="mobile-nav__label">Engineering and Mathematics</li>
+        <li><a href="tools-design-engineering.html">Design Engineering</a></li>
+        <li><a href="tools-mathematics.html">Mathematics</a></li>
+        <li><a href="tools-statistics.html">Statistics</a></li>
+        <li class="mobile-nav__label">Data</li>
+        <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+      </ul>
+    </details>
+  </nav>
+
+  <a class="btn btn--primary btn--lg" href="contact.html">Start an Inquiry</a>
+  <p class="mobile-nav__meta">We reply in writing within two working days.</p>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li>Tool Advisor</li>
+      </ol>
+      <h1>Tool Advisor</h1>
+      <p class="lede">Say what you need to do, and get a short set of tools in a useful order. Your answers stay in your browser.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="advisor" data-advisor>
+
+        <section class="tool-group" data-goal>
+          <h2>Fix a Failure</h2>
+
+          <section class="advisor__route" id="bond-moisture" data-route>
+            <h3>A bonded joint weakens after heat and humidity</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/surface-energy-calculator.html">Surface Energy Calculator</a>
+                <p>Did the adhesive wet the surface in the first place?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/moisture-diffusion-calculator.html">Moisture Uptake and Drying Calculator</a>
+                <p>Could water have reached the bond in that time?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/thermal-mismatch-stress-calculator.html">Thermal Mismatch Stress Calculator</a>
+                <p>How much stress did temperature changes add?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/xps-peak-finder.html">XPS Peak Finder</a>
+                <p>If you have XPS data from the failed surfaces, which chemical states could the peaks be?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not show which cause was decisive. That takes examination of the broken surfaces and a comparison with a sound joint.</p>
+          </section>
+
+          <section class="advisor__route" id="bond-weak" data-route>
+            <h3>A bonded joint is weak from the start</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a>
+                <p>Could moisture have condensed on the surface before bonding?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/surface-energy-calculator.html">Surface Energy Calculator</a>
+                <p>Does the adhesive wet the surface?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/bond-strength-estimator.html">Bond Strength Estimator</a>
+                <p>What load could the joint carry if the interface were sound?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/adhesion-promoter-selector.html">Adhesion Promoter Selector</a>
+                <p>Which promoters suit this surface and cure?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The strength estimate assumes a sound interface, and good wetting does not predict strength. Look first at where the joint broke.</p>
+          </section>
+
+          <section class="advisor__route" id="coating-defects" data-route>
+            <h3>A coating sags, foams, levels poorly or pulls back</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/additive-finder.html">Additive Finder for Epoxy and Urethane Formulas</a>
+                <p>Which type of additive addresses this defect? (epoxy and urethane)</p></li>
+              <li><a href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a>
+                <p>Was the surface far enough above the dew point?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/surface-energy-calculator.html">Surface Energy Calculator</a>
+                <p>Does the coating wet the surface?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/recipe-check.html">Recipe Check: Additive Conflicts and Order of Addition</a>
+                <p>Does the corrected recipe contain a known conflict?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not identify a contaminant. Craters often need surface analysis.</p>
+          </section>
+
+          <section class="advisor__route" id="cure-problem" data-route>
+            <h3>A resin cures too slowly, too hot or not fully</h3>
+            <p data-ask>Which chemistry?</p>
+            <ul data-answers>
+              <li data-answer="epoxy">Epoxy</li>
+              <li data-answer="pu">Polyurethane</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/epoxy-amine-calculator.html">Epoxy–Amine Mix Ratio Calculator</a>
+                <p><span data-if>For “Epoxy”: </span>Was the mix ratio right?</p></li>
+              <li data-for="pu"><a href="https://data.greenchemx.com/tools/polyurethane-mix-ratio-calculator.html">Polyurethane Mix Ratio Calculator</a>
+                <p><span data-if>For “Polyurethane”: </span>Was the mix ratio right, counting water and index?</p></li>
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/cure-glass-transition-calculator.html">Cure and Glass Transition Calculator</a>
+                <p><span data-if>For “Epoxy”: </span>How far did it cure, from DSC data?</p></li>
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a>
+                <p><span data-if>For “Epoxy”: </span>How hot could the mass get if no heat escaped?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/catalyst-selector.html">Catalyst and Accelerator Selector</a>
+                <p>Which catalyst or accelerator fits the working time?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not predict the time to peak temperature, and a low exotherm result does not mean that a pour is safe.</p>
+          </section>
+
+          <section class="advisor__route" id="corrosion" data-route>
+            <h3>Metal is corroding</h3>
+            <p data-ask>What data do you have?</p>
+            <ul data-answers>
+              <li data-answer="none">None yet</li>
+              <li data-answer="coupon">Coupon weight loss</li>
+              <li data-answer="electro">Electrochemical tests</li>
+              <li data-answer="wall">Wall thickness readings</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/galvanic-corrosion-checker.html">Galvanic Corrosion Checker: Metal Pair and Area Ratio</a>
+                <p>Could contact with a second metal be driving the attack?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/pourbaix-diagram-viewer.html">Pourbaix Diagram Viewer: Iron, Zinc, Copper and Aluminum</a>
+                <p>For iron, zinc, copper or aluminum, which form is stable at this pH and potential?</p></li>
+              <li data-for="coupon"><a href="https://data.greenchemx.com/tools/corrosion-rate-calculator.html">Corrosion Rate Calculator from Weight Loss</a>
+                <p><span data-if>For “Coupon weight loss”: </span>How fast is the metal lost, from coupons?</p></li>
+              <li data-for="electro"><a href="https://data.greenchemx.com/tools/tafel-fit-calculator.html">Tafel Fit Calculator for Polarization Curves</a>
+                <p><span data-if>For “Electrochemical tests”: </span>What corrosion rate does a polarization curve give?</p></li>
+              <li data-for="electro"><a href="https://data.greenchemx.com/tools/polarization-resistance-calculator.html">Polarization Resistance Calculator (Stern-Geary Equation)</a>
+                <p><span data-if>For “Electrochemical tests”: </span>What corrosion rate does polarization resistance give?</p></li>
+              <li data-for="wall"><a href="https://data.greenchemx.com/tools/remaining-wall-life-calculator.html">Remaining Wall Life and Inspection Interval Calculator</a>
+                <p><span data-if>For “Wall thickness readings”: </span>How long until the wall reaches its required thickness?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>Average rates miss pitting and cracking. A wall life result holds for one location and does not replace an inspection code.</p>
+          </section>
+
+          <section class="advisor__route" id="unknown-peak" data-route>
+            <h3>An unknown impurity or surface signal appears</h3>
+            <p data-ask>Which kind of data?</p>
+            <ul data-answers>
+              <li data-answer="ms">Mass spectrum</li>
+              <li data-answer="chrom">Chromatogram</li>
+              <li data-answer="xps">XPS</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="ms"><a href="https://data.greenchemx.com/tools/impurity-mass-difference-finder.html">Impurity Mass Difference Finder</a>
+                <p><span data-if>For “Mass spectrum”: </span>Which chemical changes match the mass difference?</p></li>
+              <li data-for="chrom"><a href="https://data.greenchemx.com/tools/peak-analysis-calculator.html">Peak Analysis Calculator: Area, Height and Width</a>
+                <p><span data-if>For “Chromatogram”: </span>How large is the peak, as a share of the total area?</p></li>
+              <li data-for="xps"><a href="https://data.greenchemx.com/tools/xps-peak-finder.html">XPS Peak Finder</a>
+                <p><span data-if>For “XPS”: </span>Which chemical states lie close to this binding energy?</p></li>
+              <li data-for="xps"><a href="https://data.greenchemx.com/tools/xps-composition-thickness-calculator.html">XPS Composition and Film Thickness Calculator</a>
+                <p><span data-if>For “XPS”: </span>What is the surface composition, and how thick is a thin film?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They list candidates. An identification needs a reference sample or a second method.</p>
+          </section>
+
+          <section class="advisor__route" id="cracked-part" data-route>
+            <h3>A metal part cracked in service</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/stress-concentration-calculator.html">Stress Concentration Factor Calculator</a>
+                <p>How much did a hole or shoulder raise the stress?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/fatigue-life-calculator.html">Fatigue Life Calculator: Stress-Life Method</a>
+                <p>Could repeated loading explain the break?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/critical-crack-size-calculator.html">Critical Crack Size and Growth Life Calculator</a>
+                <p>How large could a crack grow before the part broke?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not show how the crack started. The fracture surface does. If failure can hurt people, a qualified engineer must review the case.</p>
+          </section>
+
+          <section class="advisor__route" id="battery-fade" data-route>
+            <h3>A battery cell loses capacity too fast</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/battery-capacity-fade-calculator.html">Battery Capacity Fade Calculator: Trend and End of Life</a>
+                <p>Which trend fits the loss, and when would it reach end of life?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/coulombic-efficiency-cycle-life-calculator.html">Coulombic Efficiency and Cycle Life Calculator</a>
+                <p>Is the efficiency high enough for the target life?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/battery-pulse-resistance-calculator.html">Battery Pulse Resistance and Power Calculator (HPPC)</a>
+                <p>Is resistance growing?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/battery-electrode-calculator.html">Battery Electrode Calculator</a>
+                <p>Are the porosity and N/P ratio as designed?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not name the aging mechanism, and early data do not reliably show a sudden drop. That takes cell teardown and analysis.</p>
+          </section>
+
+        </section>
+
+        <section class="tool-group" data-goal>
+          <h2>Choose a Material</h2>
+
+          <section class="advisor__route" id="choose-resin" data-route>
+            <h3>Choose a resin system</h3>
+            <p data-ask>How far are you?</p>
+            <ul data-answers>
+              <li data-answer="open">Resin family not chosen</li>
+              <li data-answer="epoxy">Epoxy</li>
+              <li data-answer="pu">Polyurethane</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="open"><a href="https://data.greenchemx.com/tools/resin-selector.html">Resin Selector for Coatings and Composites</a>
+                <p><span data-if>For “Resin family not chosen”: </span>Which resin families fit the use, cure and temperature?</p></li>
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/epoxy-resin-selector.html">Epoxy Resin Selector</a>
+                <p><span data-if>For “Epoxy”: </span>Which epoxy resin fits?</p></li>
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/curing-agent-selector.html">Epoxy Curing Agent Selector</a>
+                <p><span data-if>For “Epoxy”: </span>Which curing agent fits the temperature and working time?</p></li>
+              <li data-for="pu"><a href="https://data.greenchemx.com/tools/polyol-isocyanate-selector.html">Polyol and Isocyanate Selector</a>
+                <p><span data-if>For “Polyurethane”: </span>Which polyol and isocyanate fit?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They give a shortlist to test. Limits depend on the grade, the cure and whether the part is wet.</p>
+          </section>
+
+          <section class="advisor__route" id="choose-plastic" data-route>
+            <h3>Choose a thermoplastic for a part</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/thermoplastic-selector.html">Thermoplastic Selector for Parts, Film and 3D Printing</a>
+                <p>Which plastics meet the heat, load, chemical and cost needs?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/thermoplastic-additive-selector.html">Thermoplastic Additive Selector and Compatibilizer Guide</a>
+                <p>Which additives or compatibilizers does it need?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/thermoplastic-process-settings.html">Thermoplastic Process Settings: Drying, Melt and Mold Temperature</a>
+                <p>Which drying, melt and mold temperatures are a starting point?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/compound-sheet.html">Compound Sheet: Recipe, Settings, Tests and Open Points</a>
+                <p>What does the whole compound look like on one page?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not replace grade data sheets or molded test parts.</p>
+          </section>
+
+          <section class="advisor__route" id="choose-metal" data-route>
+            <h3>Choose a metal for a wet or corrosive place</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/stainless-steel-selector.html">Stainless Steel Selector for Water with Chloride</a>
+                <p>Which stainless grade should be considered first for this water?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/pren-calculator.html">PREN Calculator: Pitting Resistance of Stainless Steels</a>
+                <p>Within one steel family, how do the grades compare in pitting resistance?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/galvanic-corrosion-checker.html">Galvanic Corrosion Checker: Metal Pair and Area Ratio</a>
+                <p>Is there a galvanic risk with the metals it touches?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The steel guide covers water only. Acids, hydrogen sulfide and process chemicals need their own data.</p>
+          </section>
+
+          <section class="advisor__route" id="replace-solvent" data-route>
+            <h3>Replace a solvent</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/solvent-selector.html">Solvent Selector</a>
+                <p>Which solvents or blends come close to the current one, within flash and boiling limits?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/resin-solvent-match.html">Resin and Solvent Match</a>
+                <p>Is the resin likely to dissolve in them?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/vapor-pressure-boiling-point-calculator.html">Vapor Pressure and Boiling Point Calculator</a>
+                <p>For common solvents, how volatile is the replacement?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/coating-coverage-voc-calculator.html">Coating Coverage and VOC Calculator</a>
+                <p>What does the change do to VOC content?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not settle health, regulatory or compatibility questions. Check the safety data sheet and test the real formula.</p>
+          </section>
+
+          <section class="advisor__route" id="functional-filler" data-route>
+            <h3>Make a polymer conduct heat or electricity</h3>
+            <p data-ask>Which goal?</p>
+            <ul data-answers>
+              <li data-answer="heat">Heat</li>
+              <li data-answer="elec">Electricity or shielding</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="heat"><a href="https://data.greenchemx.com/tools/thermally-conductive-filler-selector.html">Thermally Conductive Filler Selector</a>
+                <p><span data-if>For “Heat”: </span>Which ceramic fillers fit?</p></li>
+              <li data-for="heat"><a href="https://data.greenchemx.com/tools/filled-polymer-conductivity-calculator.html">Thermal Conductivity of Filled Polymers Calculator</a>
+                <p><span data-if>For “Heat”: </span>What conductivity could the blend reach?</p></li>
+              <li data-for="elec"><a href="https://data.greenchemx.com/tools/conductive-filler-selector.html">Electrically Conductive Filler Selector</a>
+                <p><span data-if>For “Electricity or shielding”: </span>Which carbon or metal fillers fit?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/filler-weight-volume-calculator.html">Filler Weight and Volume Calculator</a>
+                <p>How much is that by weight and by volume?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/filler-viscosity-calculator.html">Viscosity with Filler Calculator</a>
+                <p>Will the mix still flow?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The viscosity estimate does not hold for particles that attract each other, as many carbon blacks do. Measure a trial batch.</p>
+          </section>
+
+        </section>
+
+        <section class="tool-group" data-goal>
+          <h2>Formulate and Make</h2>
+
+          <section class="advisor__route" id="mix-batch" data-route>
+            <h3>Work out a two-part mix</h3>
+            <p data-ask>Which chemistry?</p>
+            <ul data-answers>
+              <li data-answer="epoxy">Epoxy and amine</li>
+              <li data-answer="pu">Polyurethane</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/epoxy-amine-calculator.html">Epoxy–Amine Mix Ratio Calculator</a>
+                <p><span data-if>For “Epoxy and amine”: </span>How much hardener does the batch need?</p></li>
+              <li data-for="pu"><a href="https://data.greenchemx.com/tools/polyurethane-mix-ratio-calculator.html">Polyurethane Mix Ratio Calculator</a>
+                <p><span data-if>For “Polyurethane”: </span>How much isocyanate does the batch need?</p></li>
+              <li data-for="epoxy"><a href="https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a>
+                <p><span data-if>For “Epoxy and amine”: </span>How hot could the pot get if no heat escaped?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/recipe-check.html">Recipe Check: Additive Conflicts and Order of Addition</a>
+                <p>Do any additives conflict, and in what order do they go in?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>A correct ratio does not guarantee full cure. No conflict found means only that none is known to the tool.</p>
+          </section>
+
+          <section class="advisor__route" id="pigmented-coating" data-route>
+            <h3>Formulate a pigmented coating</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/dispersing-agent-selector.html">Dispersing Agent Selector</a>
+                <p>Which dispersing agent suits the pigment and carrier?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/pigment-volume-concentration-calculator.html">Pigment Volume Concentration Calculator</a>
+                <p>Is there enough binder for the pigment?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/coating-coverage-voc-calculator.html">Coating Coverage and VOC Calculator</a>
+                <p>What wet film, coverage and VOC result?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/dew-point-coating-calculator.html">Dew Point and Coating Conditions Checker</a>
+                <p>Is the surface far enough above the dew point to coat?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not predict gloss, weathering or shelf life.</p>
+          </section>
+
+          <section class="advisor__route" id="pu-foam" data-route>
+            <h3>Make a polyurethane foam</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/blowing-agent-selector.html">Blowing Agent Selector</a>
+                <p>Which blowing agent fits the foam, site and market?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/polyurethane-mix-ratio-calculator.html">Polyurethane Mix Ratio Calculator</a>
+                <p>How much isocyanate, counting the water?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/foam-density-calculator.html">Urethane Foam Density Calculator</a>
+                <p>What density should result?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/surfactant-selector.html">Surfactant Selector</a>
+                <p>Which surfactant keeps the cells stable?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not predict foam collapse or shrinkage. A cup test comes first.</p>
+          </section>
+
+          <section class="advisor__route" id="composite-part" data-route>
+            <h3>Make or check a composite laminate</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/resin-infusion-calculator.html">Resin Infusion Fill Time Calculator</a>
+                <p>Will the resin fill the part within its working time?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/epoxy-exotherm-calculator.html">Epoxy Exotherm Calculator</a>
+                <p>Could a thick epoxy section overheat?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/cure-glass-transition-calculator.html">Cure and Glass Transition Calculator</a>
+                <p>How far did it cure, from DSC data?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/composite-laminate-calculator.html">Composite Laminate Calculator</a>
+                <p>What are the fiber volume fraction and void content?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The infusion estimate leaves out race tracks and flow through the thickness. A void figure does not show where the voids are.</p>
+          </section>
+
+          <section class="advisor__route" id="battery-electrode" data-route>
+            <h3>Design a battery electrode</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/battery-theoretical-capacity-calculator.html">Theoretical Capacity Calculator for Battery Materials</a>
+                <p>What can the active material hold?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/battery-electrode-calculator.html">Battery Electrode Calculator</a>
+                <p>What porosity, areal capacity and N/P ratio result?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/electrolyte-limiting-current-calculator.html">Diffusion-Limited C-Rate Calculator for Porous Electrodes</a>
+                <p>Can it charge at the planned rate?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/battery-electrolyte-amount-calculator.html">Electrolyte Amount Calculator for Lithium-Ion Cells</a>
+                <p>How much electrolyte do the pores need?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not cover slurry stability, coating defects or adhesion to the foil.</p>
+          </section>
+
+        </section>
+
+        <section class="tool-group" data-goal>
+          <h2>Design a Process</h2>
+
+          <section class="advisor__route" id="distillation" data-route>
+            <h3>Separate liquids by distillation</h3>
+            <p data-ask>How many components?</p>
+            <ul data-answers>
+              <li data-answer="two">Two</li>
+              <li data-answer="many">Three or more</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/thermodynamic-model-selector.html">Thermodynamic Model Selector for Process Simulation</a>
+                <p>Which property model should be tried first?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/bubble-dew-point-flash-calculator.html">Bubble Point, Dew Point and Flash Calculator</a>
+                <p>For similar solvents without water, where does the mixture boil and condense?</p></li>
+              <li data-for="two"><a href="https://data.greenchemx.com/tools/mccabe-thiele-calculator.html">McCabe-Thiele Calculator for Distillation Stages</a>
+                <p><span data-if>For “Two”: </span>How many stages does it take?</p></li>
+              <li data-for="many"><a href="https://data.greenchemx.com/tools/shortcut-distillation-calculator.html">Shortcut Distillation Calculator (Fenske, Underwood, Gilliland)</a>
+                <p><span data-if>For “Three or more”: </span>How many stages and what reflux does it take?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/column-diameter-calculator.html">Column Diameter and Flooding Calculator for Sieve Trays</a>
+                <p>How wide is a sieve tray column?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The stage methods do not handle azeotropes or strongly non-ideal mixtures. Those need a rigorous simulation.</p>
+          </section>
+
+          <section class="advisor__route" id="reactor" data-route>
+            <h3>Size or scale up a reactor</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/activation-energy-calculator.html">Activation Energy Calculator from Rate Constants</a>
+                <p>How does the rate change with temperature?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/reactor-size-calculator.html">Reactor Size Calculator: Batch, Stirred Tank and Plug Flow</a>
+                <p>What volume does the conversion need?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/adiabatic-temperature-rise-calculator.html">Adiabatic Temperature Rise and Criticality Class Calculator</a>
+                <p>How hot could the batch get if cooling failed?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/stirred-tank-calculator.html">Stirred Tank Calculator: Power, Blend Time and Solids</a>
+                <p>What stirring power and speed does it need?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/batch-heating-cooling-calculator.html">Batch Vessel Heating and Cooling Time Calculator</a>
+                <p>How long does heating or cooling take, without reaction heat?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They screen only. They do not replace calorimetry, a safety review or the design of a relief system.</p>
+          </section>
+
+          <section class="advisor__route" id="solid-product" data-route>
+            <h3>Isolate and dry a solid product</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/crystallization-yield-calculator.html">Crystallization Yield Calculator</a>
+                <p>What is the highest yield the solubility allows?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/filtration-calculator.html">Filtration Calculator: Cake Resistance and Scale-Up</a>
+                <p>How long will filtration take on a larger filter?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/drying-time-calculator.html">Drying Time Calculator: Constant and Falling Rate</a>
+                <p>How long will drying take?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not predict crystal form, crystal size or caking.</p>
+          </section>
+
+          <section class="advisor__route" id="pump-fluid" data-route>
+            <h3>Move a fluid through a pipe</h3>
+            <p data-ask>Liquid or gas?</p>
+            <ul data-answers>
+              <li data-answer="liquid">Liquid</li>
+              <li data-answer="thick">Shear-thinning liquid</li>
+              <li data-answer="gas">Gas</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="liquid gas"><a href="https://data.greenchemx.com/tools/fluid-properties-calculator.html">Fluid Properties Calculator: Water and Air</a>
+                <p><span data-if>For “Liquid” or “Gas”: </span>For water or air, what are the density and viscosity?</p></li>
+              <li data-for="liquid gas"><a href="https://data.greenchemx.com/tools/pipe-pressure-drop-calculator.html">Pipe Pressure Drop Calculator</a>
+                <p><span data-if>For “Liquid” or “Gas”: </span>What pressure does the pipe lose?</p></li>
+              <li data-for="liquid thick"><a href="https://data.greenchemx.com/tools/pump-power-npsh-calculator.html">Pump Power and NPSH Calculator</a>
+                <p><span data-if>For “Liquid” or “Shear-thinning liquid”: </span>What pump power is needed, and is there a cavitation margin?</p></li>
+              <li data-for="thick"><a href="https://data.greenchemx.com/tools/shear-thinning-flow-calculator.html">Shear-Thinning Fluid Calculator: Power Law, Cross and Carreau</a>
+                <p><span data-if>For “Shear-thinning liquid”: </span>What viscosity and pressure drop does it have when it flows?</p></li>
+              <li data-for="gas"><a href="https://data.greenchemx.com/tools/compressor-power-calculator.html">Compressor Power and Outlet Temperature Calculator</a>
+                <p><span data-if>For “Gas”: </span>What compressor power is needed?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>The gas pressure drop holds only for small losses. The shear-thinning tool covers laminar flow without a yield stress.</p>
+          </section>
+
+          <section class="advisor__route" id="heat-exchange" data-route>
+            <h3>Heat or cool a process stream</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/heat-transfer-coefficient-calculator.html">Heat Transfer Coefficient Calculator</a>
+                <p>What convection coefficient applies?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/heat-exchanger-calculator.html">Heat Exchanger Size Calculator (LMTD and Effectiveness)</a>
+                <p>What area do the two streams need?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/pinch-analysis-calculator.html">Pinch Analysis Calculator: Heat Recovery Targets</a>
+                <p>With several streams, how much heat can be recovered?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They do not give a mechanical design or predict fouling.</p>
+          </section>
+
+        </section>
+
+        <section class="tool-group" data-goal>
+          <h2>Plan Tests and Analyze Data</h2>
+
+          <section class="advisor__route" id="compare-groups" data-route>
+            <h3>Find out if groups really differ</h3>
+            <p data-ask>How many groups?</p>
+            <ul data-answers>
+              <li data-answer="two">Two</li>
+              <li data-answer="many">Three or more</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/sample-size-calculator.html">Sample Size and Power Calculator</a>
+                <p>How many samples are needed? Use it before testing.</p></li>
+              <li><a href="https://data.greenchemx.com/tools/normality-and-outlier-test.html">Normality Test and Outlier Test Calculator</a>
+                <p>Do the data suit the test?</p></li>
+              <li data-for="two"><a href="https://data.greenchemx.com/tools/two-group-t-test-calculator.html">t-Test Calculator to Compare Two Groups</a>
+                <p><span data-if>For “Two”: </span>Do the two means differ?</p></li>
+              <li data-for="many"><a href="https://data.greenchemx.com/tools/one-way-anova-calculator.html">One-Way ANOVA Calculator with Tukey Test</a>
+                <p><span data-if>For “Three or more”: </span>Which means differ?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/rank-test-calculator.html">Mann-Whitney, Wilcoxon and Kruskal-Wallis Test Calculator</a>
+                <p>What if the data are not normal?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>A significant difference is not always an important one, and the test cannot tell why the groups differ.</p>
+          </section>
+
+          <section class="advisor__route" id="plan-experiments" data-route>
+            <h3>Find which factors matter</h3>
+            <p data-ask>What is the task?</p>
+            <ul data-answers>
+              <li data-answer="screen">Screen many factors</li>
+              <li data-answer="few">Study a few factors</li>
+              <li data-answer="best">Find the best settings</li>
+              <li data-answer="blend">Optimize a blend</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="screen"><a href="https://data.greenchemx.com/tools/plackett-burman-design-planner.html">Plackett-Burman Screening Design Planner</a>
+                <p><span data-if>For “Screen many factors”: </span>Which few runs screen up to 19 factors?</p></li>
+              <li data-for="few"><a href="https://data.greenchemx.com/tools/factorial-design-planner.html">Factorial Design Planner: Full and Fractional</a>
+                <p><span data-if>For “Study a few factors”: </span>Which runs show the effects of 2 to 7 factors?</p></li>
+              <li data-for="few"><a href="https://data.greenchemx.com/tools/factorial-design-analysis-calculator.html">Factorial Design Analysis Calculator: Effects and Pareto Chart</a>
+                <p><span data-if>For “Study a few factors”: </span>Which effects stand out from the scatter?</p></li>
+              <li data-for="best"><a href="https://data.greenchemx.com/tools/response-surface-calculator.html">Response Surface Calculator: Central Composite and Box-Behnken</a>
+                <p><span data-if>For “Find the best settings”: </span>Where is the best setting of 2 to 4 factors?</p></li>
+              <li data-for="blend"><a href="https://data.greenchemx.com/tools/mixture-design-calculator.html">Mixture Design Calculator for Formulations</a>
+                <p><span data-if>For “Optimize a blend”: </span>Which blend of 3 to 5 components is best?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>A design finds effects only within the ranges tested and for the factors included.</p>
+          </section>
+
+          <section class="advisor__route" id="process-control" data-route>
+            <h3>Check if a process is stable and capable</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/gage-rr-calculator.html">Gage R&amp;amp;R Calculator for Measurement Systems</a>
+                <p>Is the measurement good enough?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/control-chart-calculator.html">Control Chart Calculator: X-bar R, X-bar S and I-MR</a>
+                <p>Is the process stable?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/process-capability-calculator.html">Process Capability Calculator: Cp, Cpk, Pp and Ppk</a>
+                <p>Does it meet the specification?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>Capability means little until the process is stable. The charts show that something changed, not what.</p>
+          </section>
+
+          <section class="advisor__route" id="service-life" data-route>
+            <h3>Estimate how long a product lasts</h3>
+            <p data-ask>What data do you have?</p>
+            <ul data-answers>
+              <li data-answer="none">None yet</li>
+              <li data-answer="aging">Heat aging results</li>
+              <li data-answer="fail">Failure times</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="none"><a href="https://data.greenchemx.com/tools/accelerated-aging-calculator.html">Accelerated Aging Calculator</a>
+                <p><span data-if>For “None yet”: </span>How long must an oven test run to represent the storage or use period?</p></li>
+              <li data-for="aging"><a href="https://data.greenchemx.com/tools/service-life-estimator.html">Service Life Estimator</a>
+                <p><span data-if>For “Heat aging results”: </span>When might the material reach its end point at the use temperature?</p></li>
+              <li data-for="fail"><a href="https://data.greenchemx.com/tools/weibull-analysis-calculator.html">Weibull Analysis Calculator for Life Data</a>
+                <p><span data-if>For “Failure times”: </span>What life do the failure times show?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>Heat aging alone leaves out moisture, light and load. A hotter test can also trigger a different mechanism.</p>
+          </section>
+
+        </section>
+
+        <section class="tool-group" data-goal>
+          <h2>Set Up a Simulation</h2>
+
+          <section class="advisor__route" id="cfd" data-route>
+            <h3>Set up a flow simulation (CFD)</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/reynolds-number-calculator.html">Reynolds Number and Flow Regime Calculator</a>
+                <p>Is the flow laminar or turbulent?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/turbulence-model-selector.html">Turbulence Model Selector</a>
+                <p>Which turbulence model should be tried first?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/y-plus-calculator.html">First Cell Height Calculator: y+</a>
+                <p>How thin is the first cell at the wall?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/courant-number-calculator.html">Time Step and Courant Number Calculator</a>
+                <p>What time step suits an unsteady run?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/mesh-independence-calculator.html">Mesh Independence Calculator: Grid Convergence Index</a>
+                <p>Is the mesh fine enough?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>They set up a run. They do not validate it. Compare the result with measurements.</p>
+          </section>
+
+          <section class="advisor__route" id="md" data-route>
+            <h3>Set up a molecular dynamics simulation</h3>
+            <ol class="advisor__steps">
+              <li><a href="https://data.greenchemx.com/tools/force-field-selector.html">Force Field Selector</a>
+                <p>Which force field suits the material and question?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/simulation-box-builder.html">Simulation Box Builder</a>
+                <p>How large is the box?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/md-time-step-selector.html">Time Step Selector for Molecular Dynamics</a>
+                <p>What time step is a reasonable start?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/thermostat-and-barostat-selector.html">Thermostat and Barostat Settings</a>
+                <p>Which temperature and pressure control fits?</p></li>
+              <li><a href="https://data.greenchemx.com/tools/md-run-time-and-storage-calculator.html">Run Time and Storage Calculator</a>
+                <p>How long will it run?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>A stable run is not a correct one. Check density or another measured value first.</p>
+          </section>
+
+          <section class="advisor__route" id="bond-fem" data-route>
+            <h3>Simulate a bonded or rubber part (FEA)</h3>
+            <p data-ask>Which model?</p>
+            <ul data-answers>
+              <li data-answer="bond">Bonded joint</li>
+              <li data-answer="rubber">Rubber</li>
+              <li data-answer="solid">Metal or plastic</li>
+            </ul>
+            <ol class="advisor__steps">
+              <li data-for="bond"><a href="https://data.greenchemx.com/tools/cohesive-zone-calculator.html">Adhesive Cohesive Zone Inputs Calculator</a>
+                <p><span data-if>For “Bonded joint”: </span>Which stiffness, separations and element size does the bond need?</p></li>
+              <li data-for="bond solid"><a href="https://data.greenchemx.com/tools/elastic-constant-converter.html">Elastic Constant Converter: E, G, K and Poisson’s Ratio</a>
+                <p><span data-if>For “Bonded joint” or “Metal or plastic”: </span>How do the elastic constants convert?</p></li>
+              <li data-for="rubber"><a href="https://data.greenchemx.com/tools/rubber-model-fit.html">Rubber Model Fit: Neo-Hookean, Mooney-Rivlin and Yeoh</a>
+                <p><span data-if>For “Rubber”: </span>Which rubber constants fit the tensile test?</p></li>
+              <li data-for="solid"><a href="https://data.greenchemx.com/tools/stress-strain-converter.html">Stress-Strain Converter: True Stress and Plastic Strain</a>
+                <p><span data-if>For “Metal or plastic”: </span>What is the true stress and plastic strain?</p></li>
+            </ol>
+            <h4>What These Tools Cannot Tell You</h4>
+            <p data-limits>Toughness values must come from tests at the real bond thickness. The tools do not supply them.</p>
+          </section>
+
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta-band__inner">
+        <div>
+          <h2>When the Tools Are Not Enough</h2>
+          <p>Describe the material, the problem and what you have already tested.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href="contact.html#from=tool-advisor">Start an Inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__newsletter">
+      <p><strong>The GreenChemX Newsletter.</strong> One issue a month on materials, chemicals and testing.</p>
+      <a class="btn btn--secondary" href="newsletter.html">Subscribe to the Newsletter</a>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+          </svg>
+          <span class="brand__name">GreenChem<em>X</em></span>
+        </a>
+        <p>Independent technical consulting in materials science, chemistry and chemical engineering.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause-analysis">Root-Cause Analysis</a></li>
+          <li><a href="capabilities.html#characterization">Characterization &amp; Materials Testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP Support &amp; Expert Witness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; Energy Storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty Chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, Sealants &amp; Coatings</a></li>
+          <li><a href="industries.html#composites">Composites &amp; Advanced Structures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Technical Articles</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:info@greenchemx.com">info@greenchemx.com</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>We sign a mutual NDA before the first technical call.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=20261228a" defer></script>
+</body>
+</html>

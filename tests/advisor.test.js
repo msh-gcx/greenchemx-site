@@ -1,0 +1,54 @@
+// Run with: node --test "tests/*.test.js"
+// The Tool Advisor: its routes are plain HTML in advisor.html, and main.js turns them into questions.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const read = (name) => fs.readFileSync(path.join(__dirname, '..', name), 'utf8').replace(/\r/g, '');
+const all = (text, pattern) => [...text.matchAll(pattern)].map((m) => m[1]);
+const menu = read('tools.html').match(/id="menu-tools"[\s\S]*?\n  <\/div>/)[0];
+const boxes = all(menu, /href="(tools-[a-z-]+\.html)"/g);
+
+const page = fs.existsSync(path.join(__dirname, '..', 'advisor.html')) ? read('advisor.html') : '';
+const goals = all(page, /<section class="tool-group" data-goal>\s*<h2>(.*?)<\/h2>/g);
+const routes = page.split('<section class="advisor__route"').slice(1).map((part) => part.split('</section>')[0]).map((part) => ({
+  id: part.match(/ id="([^"]+)"/)[1],
+  answers: all(part, /<li data-answer="([^"]+)"/g),
+  limits: part.match(/<p data-limits>(.*?)<\/p>/)[1],
+  steps: [...part.matchAll(/<li(?: data-for="([^"]*)")?><a href="([^"]+)">(.*?)<\/a>/g)].map((m) => ({ for: m[1] ? m[1].split(' ') : [], href: m[2], title: m[3] })),
+}));
+
+test('there are 30 routes under six goals, each with its own address', () => {
+  assert.equal(goals.length, 6);
+  assert.equal(routes.length, 30);
+  assert.equal(new Set(routes.map((r) => r.id)).size, 30);
+});
+
+test('every tool in a route is on a toolbox page under the same name', () => {
+  const titles = Object.fromEntries(boxes.flatMap((f) => [...read(f).matchAll(/<h3><a href="([^"]+)">(.*?)<\/a><\/h3>/g)].map((m) => [m[1], m[2]])));
+  assert.notEqual(routes.length, 0);
+  for (const r of routes) for (const s of r.steps) assert.equal(s.title, titles[s.href], `${r.id}: ${s.href}`);
+});
+
+test('every answer gives one to five tools, and not sure at most six', () => {
+  assert.notEqual(routes.length, 0);
+  for (const r of routes) {
+    assert.ok(r.steps.length >= 1 && r.steps.length <= (r.answers.length ? 6 : 5), r.id);
+    for (const a of r.answers) {
+      const n = r.steps.filter((s) => !s.for.length || s.for.includes(a)).length;
+      assert.ok(n >= 1 && n <= 5, `${r.id}/${a}: ${n}`);
+    }
+    for (const s of r.steps) for (const f of s.for) assert.ok(r.answers.includes(f), `${r.id}: ${f}`);
+    assert.ok(!r.answers.includes('not-sure'), `${r.id}: not-sure is added by the script`);
+  }
+});
+
+test('every route says what its tools cannot tell', () => {
+  assert.notEqual(routes.length, 0);
+  for (const r of routes) assert.ok(r.limits.length > 20, r.id);
+});
+
+test('the page is in the sitemap', () => {
+  assert.match(read('sitemap.xml'), /<loc>https:\/\/greenchemx\.com\/advisor\.html<\/loc>/);
+});
