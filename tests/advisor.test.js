@@ -108,3 +108,24 @@ test('the Tools page offers the advisor before the list of areas', () => {
   const at = main.indexOf('href="advisor.html"');
   assert.ok(at > 0 && at < main.indexOf('class="tool-nav"'));
 });
+
+test('search ignores the kind of dash and apostrophe, and tool names show plain characters', () => {
+  const advisorSearch = pull('advisorSearch');
+  const tools = [['Epoxy–Amine Mix Ratio Calculator', 'a'], ['Poisson’s Ratio', 'b'], ['Gage R&R Calculator', 'c']].map(([name, href]) => ({ name, label: '', text: '', category: '', href }));
+  for (const [q, href] of [['epoxy-amine', 'a'], ['epoxy–amine', 'a'], ['epoxy amine', 'a'], ["poisson's", 'b'], ['poisson’s', 'b'], ['gage r&r', 'c']]) assert.deepEqual(advisorSearch(tools, q).map((t) => t.href), [href], q);
+  assert.deepEqual(advisorSearch(tools, ' - '), []);
+  for (const name of ['advisor.html', ...boxes]) assert.doesNotMatch(read(name), /&amp;amp;/, name);
+});
+
+test('the pump step comes after the pressure drop it needs', () => {
+  const steps = routes.find((r) => r.id === 'pump-fluid').steps.map((s) => s.href.split('/').pop());
+  for (const first of ['pipe-pressure-drop-calculator.html', 'shear-thinning-flow-calculator.html']) assert.ok(steps.indexOf(first) < steps.indexOf('pump-power-npsh-calculator.html'), first);
+});
+
+test('the routes still show when the script does not load', () => {
+  assert.match(page, /<script src="assets\/js\/main\.js\?v=\w+" defer onerror="document\.documentElement\.classList\.remove\('has-js'\)"><\/script>/);
+});
+
+test('a screen reader hears which tool set is shown', () => {
+  assert.match(mainJs, /status\.textContent = done \? [^;]*querySelector\('h3'\)\.textContent/);
+});

@@ -481,7 +481,7 @@
                 <p><span data-if>For “XPS”: </span>What is the surface composition, and how thick is a thin film?</p></li>
             </ol>
             <h4>What These Tools Cannot Tell You</h4>
-            <p data-limits>They list candidates. An identification needs a reference sample or a second method.</p>
+            <p data-limits>The mass difference and XPS peak tools list candidates only, and a peak area does not name a substance. An identification needs a reference sample or a second method.</p>
           </section>
 
           <section class="advisor__route" id="cracked-part" data-route>
@@ -692,12 +692,12 @@
               <li><a href="https://data.greenchemx.com/tools/battery-electrode-calculator.html">Battery Electrode Calculator</a>
                 <p>What porosity, areal capacity and N/P ratio result?</p></li>
               <li><a href="https://data.greenchemx.com/tools/electrolyte-limiting-current-calculator.html">Diffusion-Limited C-Rate Calculator for Porous Electrodes</a>
-                <p>Can it charge at the planned rate?</p></li>
+                <p>At what rate would diffusion in the electrolyte become the limit?</p></li>
               <li><a href="https://data.greenchemx.com/tools/battery-electrolyte-amount-calculator.html">Electrolyte Amount Calculator for Lithium-Ion Cells</a>
                 <p>How much electrolyte do the pores need?</p></li>
             </ol>
             <h4>What These Tools Cannot Tell You</h4>
-            <p data-limits>They do not cover slurry stability, coating defects or adhesion to the foil.</p>
+            <p data-limits>Other limits, such as reaction speed and heat, can come at a lower rate. They do not cover slurry stability, coating defects or adhesion to the foil.</p>
           </section>
 
         </section>
@@ -738,7 +738,7 @@
               <li><a href="https://data.greenchemx.com/tools/adiabatic-temperature-rise-calculator.html">Adiabatic Temperature Rise and Criticality Class Calculator</a>
                 <p>How hot could the batch get if cooling failed?</p></li>
               <li><a href="https://data.greenchemx.com/tools/stirred-tank-calculator.html">Stirred Tank Calculator: Power, Blend Time and Solids</a>
-                <p>What stirring power and speed does it need?</p></li>
+                <p>What power does a given speed draw, and what speed lifts solids?</p></li>
               <li><a href="https://data.greenchemx.com/tools/batch-heating-cooling-calculator.html">Batch Vessel Heating and Cooling Time Calculator</a>
                 <p>How long does heating or cooling take, without reaction heat?</p></li>
             </ol>
@@ -773,22 +773,22 @@
                 <p><span data-if>For “Liquid” or “Gas”: </span>For water or air, what are the density and viscosity?</p></li>
               <li data-for="liquid gas"><a href="https://data.greenchemx.com/tools/pipe-pressure-drop-calculator.html">Pipe Pressure Drop Calculator</a>
                 <p><span data-if>For “Liquid” or “Gas”: </span>What pressure does the pipe lose?</p></li>
-              <li data-for="liquid thick"><a href="https://data.greenchemx.com/tools/pump-power-npsh-calculator.html">Pump Power and NPSH Calculator</a>
-                <p><span data-if>For “Liquid” or “Shear-thinning liquid”: </span>What pump power is needed, and is there a cavitation margin?</p></li>
               <li data-for="thick"><a href="https://data.greenchemx.com/tools/shear-thinning-flow-calculator.html">Shear-Thinning Fluid Calculator: Power Law, Cross and Carreau</a>
                 <p><span data-if>For “Shear-thinning liquid”: </span>What viscosity and pressure drop does it have when it flows?</p></li>
+              <li data-for="liquid thick"><a href="https://data.greenchemx.com/tools/pump-power-npsh-calculator.html">Pump Power and NPSH Calculator</a>
+                <p><span data-if>For “Liquid” or “Shear-thinning liquid”: </span>What pump power is needed, and is there a cavitation margin?</p></li>
               <li data-for="gas"><a href="https://data.greenchemx.com/tools/compressor-power-calculator.html">Compressor Power and Outlet Temperature Calculator</a>
                 <p><span data-if>For “Gas”: </span>What compressor power is needed?</p></li>
             </ol>
             <h4>What These Tools Cannot Tell You</h4>
-            <p data-limits>The gas pressure drop holds only for small losses. The shear-thinning tool covers laminar flow without a yield stress.</p>
+            <p data-limits>The gas pressure drop holds only for small losses. The shear-thinning tool covers laminar flow without a yield stress. Viscous liquids lower pump head and efficiency.</p>
           </section>
 
           <section class="advisor__route" id="heat-exchange" data-route>
             <h3>Heat or cool a process stream</h3>
             <ol class="advisor__steps">
               <li><a href="https://data.greenchemx.com/tools/heat-transfer-coefficient-calculator.html">Heat Transfer Coefficient Calculator</a>
-                <p>What convection coefficient applies?</p></li>
+                <p>What is the coefficient on each side? Combine both sides, the wall and fouling before the next step.</p></li>
               <li><a href="https://data.greenchemx.com/tools/heat-exchanger-calculator.html">Heat Exchanger Size Calculator (LMTD and Effectiveness)</a>
                 <p>What area do the two streams need?</p></li>
               <li><a href="https://data.greenchemx.com/tools/pinch-analysis-calculator.html">Pinch Analysis Calculator: Heat Recovery Targets</a>
@@ -854,7 +854,7 @@
           <section class="advisor__route" id="process-control" data-route>
             <h3>Check if a process is stable and capable</h3>
             <ol class="advisor__steps">
-              <li><a href="https://data.greenchemx.com/tools/gage-rr-calculator.html">Gage R&amp;amp;R Calculator for Measurement Systems</a>
+              <li><a href="https://data.greenchemx.com/tools/gage-rr-calculator.html">Gage R&amp;R Calculator for Measurement Systems</a>
                 <p>Is the measurement good enough?</p></li>
               <li><a href="https://data.greenchemx.com/tools/control-chart-calculator.html">Control Chart Calculator: X-bar R, X-bar S and I-MR</a>
                 <p>Is the process stable?</p></li>
@@ -882,7 +882,7 @@
                 <p><span data-if>For “Failure times”: </span>What life do the failure times show?</p></li>
             </ol>
             <h4>What These Tools Cannot Tell You</h4>
-            <p data-limits>Heat aging alone leaves out moisture, light and load. A hotter test can also trigger a different mechanism.</p>
+            <p data-limits>An oven time rests on an assumed activation energy or Q10 factor. Heat aging alone leaves out moisture, light and load. A hotter test can also trigger a different mechanism.</p>
           </section>
 
         </section>
@@ -1029,6 +1029,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261229a" defer></script>
+<script src="assets/js/main.js?v=20261229b" defer onerror="document.documentElement.classList.remove('has-js')"></script>
 </body>
 </html>

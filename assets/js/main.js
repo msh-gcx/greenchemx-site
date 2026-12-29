@@ -520,9 +520,11 @@
   }
 
   function advisorSearch(tools, query) {
-    var words = query.toLowerCase().split(/\s+/).filter(Boolean);
+    // Titles use typographic dashes and apostrophes, keyboards do not.
+    function plain(text) { return text.toLowerCase().replace(/[-\u2010-\u2015]/g, ' ').replace(/[\u2018\u2019]/g, "'"); }
+    var words = plain(query).split(/\s+/).filter(Boolean);
     function has(text) {
-      return words.every(function (word) { return text.toLowerCase().indexOf(word) > -1; });
+      return words.every(function (word) { return plain(text).indexOf(word) > -1; });
     }
     if (!words.length) return [];
     var named = tools.filter(function (tool) { return has(tool.name); });
@@ -699,7 +701,7 @@
       }
       actions.hidden = !done;
       copied.textContent = '';
-      status.textContent = done ? 'Your tool set: ' + (shown === 1 ? '1 tool.' : shown + ' tools, in a useful order.') : '';
+      status.textContent = done ? shown + (shown === 1 ? ' tool' : ' tools') + ' for: ' + route.querySelector('h3').textContent : '';
       root.classList.add('is-ready');
     }
 
