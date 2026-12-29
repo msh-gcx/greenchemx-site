@@ -774,7 +774,7 @@
     var counter = document.createElement('script');
     counter.type = 'module';
     counter.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-    counter.setAttribute('data-cf-beacon', '{"token": "ecac540808054a0b8aeb24b4be35c067"}');
+    counter.setAttribute('data-cf-beacon', '{"token": "ecac540808054a0b8aeb24b4be35c067", "send": {"to": "/cdn-cgi/rum"}}');
     document.body.appendChild(counter);
   }
 
