@@ -375,7 +375,8 @@
       '#from=thermal-mismatch-stress-calculator': 'Thermal mismatch: ',
       '#from=lap-joint-stress-calculator': 'Lap joint stress: ',
       '#from=bond-strength-estimator': 'Bond strength: ',
-      '#from=materials-unit-converter': 'Test results: '
+      '#from=materials-unit-converter': 'Test results: ',
+      '#from=tool-advisor': 'Tool Advisor: '
     }[location.hash];
     if (question && !question.value && topic) {
       question.value = topic;
@@ -505,6 +506,145 @@
   }
 
   /* ---------------------------------------------------------------------------
+     Tool Advisor
+     advisor.html holds every route as plain text. This turns them into questions
+     and shows one route at a time. The address after # holds the route and the
+     answer, so Back works and a result can be shared.
+     ------------------------------------------------------------------------- */
+  function advisorState(hash, routes) {
+    var parts = hash.slice(1).split('/');
+    var known = Object.prototype.hasOwnProperty.call(routes, parts[0]);
+    var answers = known ? routes[parts[0]] : [];
+    var fits = answers.indexOf(parts[1]) > -1 || (answers.length > 0 && parts[1] === 'not-sure');
+    return { route: known ? parts[0] : null, answer: fits ? parts[1] : null };
+  }
+
+  function initAdvisor() {
+    var root = document.querySelector('[data-advisor]');
+    if (!root) return;
+
+    var routes = {};
+    var goals = Array.prototype.map.call(root.querySelectorAll('[data-goal]'), function (section) {
+      section.querySelector('h2').hidden = true;
+      return {
+        section: section,
+        name: section.querySelector('h2').textContent,
+        routes: Array.prototype.map.call(section.querySelectorAll('[data-route]'), function (route) {
+          routes[route.id] = Array.prototype.map.call(route.querySelectorAll('[data-answer]'), function (item) {
+            return item.dataset.answer;
+          });
+          route.querySelectorAll('[data-ask], [data-answers]').forEach(function (el) { el.hidden = true; });
+          return route;
+        })
+      };
+    });
+
+    var form = document.createElement('form');
+    form.className = 'form';
+    form.innerHTML = '<fieldset></fieldset><fieldset hidden></fieldset><fieldset hidden></fieldset>';
+    var sets = form.querySelectorAll('fieldset');
+    var status = document.createElement('p');
+    status.className = 'advisor__status';
+    status.setAttribute('role', 'status');
+    var actions = document.createElement('div');
+    actions.className = 'advisor__actions';
+    actions.innerHTML =
+      '<div class="btn-row"><a class="btn btn--primary" href="contact.html#from=tool-advisor">Start an Inquiry</a>' +
+      '<button class="btn btn--secondary" type="button" data-copy>Copy a Link</button>' +
+      '<button class="btn btn--secondary" type="button" data-restart>Start Over</button></div>' +
+      '<p class="field__hint" role="status" data-copied></p>';
+    var copied = actions.querySelector('[data-copied]');
+    root.prepend(form, status);
+    root.append(actions);
+
+    // Rebuilding a set would drop the keyboard focus, so each one is rebuilt only when its question changes.
+    function ask(set, key, question, choices, chosen) {
+      set.hidden = key === null;
+      if (set.dataset.key !== String(key)) {
+        set.dataset.key = String(key);
+        set.innerHTML = '<legend></legend><div class="checks"></div>';
+        set.firstChild.textContent = question;
+        choices.forEach(function (choice) {
+          var label = document.createElement('label');
+          label.className = 'check';
+          label.innerHTML = '<input type="radio">';
+          label.firstChild.name = 'advisor-' + Array.prototype.indexOf.call(sets, set);
+          label.firstChild.value = choice[0];
+          label.append(choice[1]);
+          set.lastChild.append(label);
+        });
+      }
+      set.querySelectorAll('input').forEach(function (input) { input.checked = input.value === chosen; });
+    }
+
+    function draw() {
+      var state = advisorState(location.hash, routes);
+      var goal = goals.findIndex(function (g) {
+        return g.routes.some(function (route) { return route.id === state.route; });
+      });
+      if (goal < 0 && history.state && goals[history.state.goal]) goal = history.state.goal;
+      var route = state.route && document.getElementById(state.route);
+      var asks = route && routes[route.id].length > 0;
+      var done = Boolean(route && (!asks || state.answer));
+
+      ask(sets[0], 'goals', 'What do you need to do?', goals.map(function (g, i) { return [String(i), g.name]; }), String(goal));
+      ask(sets[1], goal < 0 ? null : goal, 'Which is closest?', goal < 0 ? [] : goals[goal].routes.map(function (r) {
+        return [r.id, r.querySelector('h3').textContent];
+      }), state.route);
+      ask(sets[2], asks ? route.id : null, asks ? route.querySelector('[data-ask]').textContent : '', asks ? Array.prototype.map.call(route.querySelectorAll('[data-answer]'), function (item) {
+        return [item.dataset.answer, item.textContent];
+      }).concat([['not-sure', 'Not sure']]) : [], state.answer);
+
+      goals.forEach(function (g, i) {
+        g.section.hidden = !done || i !== goal;
+        g.routes.forEach(function (r) { r.hidden = r !== route; });
+      });
+      var shown = 0;
+      if (done) {
+        route.querySelectorAll('.advisor__steps li').forEach(function (step) {
+          var answers = step.dataset.for ? step.dataset.for.split(' ') : [];
+          step.hidden = answers.length > 0 && state.answer !== 'not-sure' && answers.indexOf(state.answer) < 0;
+          var tag = step.querySelector('[data-if]');
+          if (tag) tag.hidden = state.answer !== 'not-sure';
+          if (!step.hidden) shown += 1;
+        });
+      }
+      actions.hidden = !done;
+      copied.textContent = '';
+      status.textContent = done ? shown + (shown === 1 ? ' tool' : ' tools') + ' for: ' + route.querySelector('h3').textContent : '';
+      root.classList.add('is-ready');
+    }
+
+    function go(hash, goal) {
+      history.pushState({ goal: goal }, '', location.pathname + location.search + hash);
+      draw();
+    }
+
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    form.addEventListener('change', function (e) {
+      var value = e.target.value;
+      if (sets[0].contains(e.target)) go('', Number(value));
+      else if (sets[1].contains(e.target)) go('#' + value);
+      else go('#' + advisorState(location.hash, routes).route + '/' + value);
+      // On a phone the next question or the tools can be below the screen.
+      var next = status.textContent ? status : sets[2].hidden ? sets[1] : sets[2];
+      next.scrollIntoView({ block: 'nearest', behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+    });
+    actions.querySelector('[data-restart]').addEventListener('click', function () {
+      go('');
+      sets[0].querySelector('input').focus();
+    });
+    actions.querySelector('[data-copy]').addEventListener('click', function () {
+      var link = location.href;
+      function failed() { copied.textContent = 'Copy this address: ' + link; }
+      if (!navigator.clipboard) return failed();
+      navigator.clipboard.writeText(link).then(function () { copied.textContent = 'Link copied.'; }, failed);
+    });
+    window.addEventListener('popstate', draw);
+    draw();
+  }
+
+  /* ---------------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------------- */
   function boot() {
@@ -516,6 +656,7 @@
     initProcess();
     initForm();
     initAccount();
+    initAdvisor();
 
     var yearEl = document.querySelectorAll('[data-year]');
     yearEl.forEach(function (el) {

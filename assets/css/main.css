@@ -2445,6 +2445,24 @@ article.prose .sources {
 .chart__player { flex-wrap: wrap; }
 .chart__player input { flex-basis: 8rem; }
 
+/* Tool Advisor. Without JavaScript every route shows; with it, none until the script is ready. */
+.advisor [hidden] { display: none; }
+.has-js .advisor:not(.is-ready) { visibility: hidden; }
+.advisor legend { margin-bottom: var(--sp-3); font-size: var(--step-1); }
+.advisor .checks { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.advisor__status { margin-top: var(--sp-6); color: var(--fg-muted); scroll-margin-block: var(--sp-9); }
+.advisor__status:empty { margin: 0; }
+.advisor .tool-group { margin-top: var(--sp-5); }
+.advisor__route { max-width: 46rem; scroll-margin-top: var(--sp-9); }
+.advisor__route + .advisor__route { margin-top: var(--sp-7); }
+.advisor__route h3 { font-size: var(--step-2); }
+.advisor__route h4 { margin-top: var(--sp-5); font-size: var(--step-0); }
+.advisor__route p { margin-top: var(--sp-1); color: var(--fg-muted); }
+.advisor__steps { display: grid; gap: var(--sp-4); margin: var(--sp-5) 0 0; padding-left: 1.5rem; }
+.advisor__steps a { color: var(--accent); font-weight: 600; }
+.advisor__steps a:hover { text-decoration: underline; }
+.advisor__actions { margin-top: var(--sp-6); }
+
 /* Compound sheet: print only the title, the result and the use limitations, black on white. */
 @media print {
   html:has(.print-sheet) { font-size: 10px; background: #fff !important; color-scheme: light !important; }

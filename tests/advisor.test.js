@@ -52,3 +52,26 @@ test('every route says what its tools cannot tell', () => {
 test('the page is in the sitemap', () => {
   assert.match(read('sitemap.xml'), /<loc>https:\/\/greenchemx\.com\/advisor\.html<\/loc>/);
 });
+
+const mainJs = read('assets/js/main.js');
+const pull = (name) => new Function(`${(mainJs.match(new RegExp(`function ${name}\\([\\s\\S]*?\\n  \\}\\n`)) || [''])[0]}; return typeof ${name} === 'function' ? ${name} : null;`)();
+
+test('the address opens the right question or tool set', () => {
+  const advisorState = pull('advisorState');
+  assert.ok(advisorState, 'advisorState is missing');
+  const at = (hash) => { const s = advisorState(hash, { 'bond-moisture': [], 'cure-problem': ['epoxy', 'pu'] }); return [s.route, s.answer]; };
+  assert.deepEqual(at(''), [null, null]);
+  assert.deepEqual(at('#bond-moisture'), ['bond-moisture', null]);
+  assert.deepEqual(at('#cure-problem'), ['cure-problem', null]);
+  assert.deepEqual(at('#cure-problem/epoxy'), ['cure-problem', 'epoxy']);
+  assert.deepEqual(at('#cure-problem/not-sure'), ['cure-problem', 'not-sure']);
+  assert.deepEqual(at('#cure-problem/xyz'), ['cure-problem', null]);
+  assert.deepEqual(at('#bond-moisture/epoxy'), ['bond-moisture', null]);
+  assert.deepEqual(at('#bond-moisture/not-sure'), ['bond-moisture', null]);
+  assert.deepEqual(at('#nonsense'), [null, null]);
+  assert.deepEqual(at('#constructor'), [null, null]);
+});
+
+test('the contact form knows the advisor', () => {
+  assert.ok(mainJs.includes("'#from=tool-advisor': 'Tool Advisor: '"));
+});
