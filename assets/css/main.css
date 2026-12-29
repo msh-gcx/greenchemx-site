@@ -2497,7 +2497,7 @@ article.prose .sources {
 .megamenu__foot::before { content: ''; flex-basis: 100%; border-top: 1px solid var(--border); margin-bottom: var(--sp-2); }
 .megamenu__foot a { display: inline-block; padding: var(--sp-2) var(--sp-3); color: var(--accent); font-size: 0.875rem; font-weight: 600; }
 .megamenu__foot a:hover { text-decoration: underline; }
-.mobile-nav__label { padding: var(--sp-4) var(--sp-2) var(--sp-1); color: var(--fg-subtle); font-size: 0.8125rem; font-weight: 600; }
+.mobile-nav__label { margin: var(--sp-5) var(--sp-2) var(--sp-1); padding-bottom: var(--sp-2); border-bottom: 2px solid var(--accent); color: var(--fg); font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
 .mobile-nav__sub a[aria-current='page'] { color: var(--fg); font-weight: 600; }
 .tool-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); gap: var(--sp-6) var(--sp-7); margin-top: var(--sp-5); }
 .tool-fields h3 { font-size: var(--step-1); }
