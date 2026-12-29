@@ -1575,6 +1575,17 @@ legend {
   padding-block: var(--sp-8) var(--sp-6);
 }
 
+.footer__newsletter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4) var(--sp-6);
+  padding-bottom: var(--sp-6);
+  margin-bottom: var(--sp-7);
+  border-bottom: 1px solid var(--border);
+}
+
 .footer__grid {
   display: grid;
   gap: var(--sp-7);
