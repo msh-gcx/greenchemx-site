@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const boxes = ['tools-materials-formulation.html', 'tools-formulation-additives.html', 'tools-surface-analysis.html', 'tools-corrosion-durability.html', 'tools-properties-units.html', 'tools-process-engineering.html', 'tools-heat-transfer.html', 'tools-chemical-species-transport.html', 'tools-fluid-flow-and-cfd.html', 'tools-electrochemistry.html', 'tools-batteries.html', 'tools-semiconductors.html', 'tools-plasma.html', 'tools-optics.html', 'tools-molecular-dynamics.html', 'tools-design-engineering.html', 'tools-mathematics.html', 'tools-statistics.html'];
+const boxes = ['tools-materials-formulation.html', 'tools-formulation-additives.html', 'tools-thermoplastics.html', 'tools-surface-analysis.html', 'tools-corrosion-durability.html', 'tools-properties-units.html', 'tools-process-engineering.html', 'tools-heat-transfer.html', 'tools-chemical-species-transport.html', 'tools-fluid-flow-and-cfd.html', 'tools-electrochemistry.html', 'tools-batteries.html', 'tools-semiconductors.html', 'tools-plasma.html', 'tools-optics.html', 'tools-molecular-dynamics.html', 'tools-design-engineering.html', 'tools-mathematics.html', 'tools-statistics.html'];
 const pages = fs.readdirSync(root).filter((f) => /-(calculator|selector|finder|match)\.html$/.test(f));
 
 test('each older tool keeps its page with a worked example and a way in', () => {
@@ -47,11 +47,11 @@ test('every page has the Tools menu, and every link to a tool group finds it', (
   }
 });
 
-test('the subpages list all 266 tools once', () => {
+test('the subpages list all 270 tools once', () => {
   const listed = boxes.flatMap((f) =>
     [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<h3><a href="https:\/\/data\.greenchemx\.com\/tools\/([^"]+)"/g)].map((m) => m[1]));
-  assert.equal(listed.length, 266);
-  assert.equal(new Set(listed).size, 266);
+  assert.equal(listed.length, 270);
+  assert.equal(new Set(listed).size, 270);
 });
 
 test('the header follows the shared sign-in cookie', () => {
