@@ -771,6 +771,39 @@ p {
   color: var(--accent);
 }
 
+/* The two ways into the whole collection, above the list of toolboxes. */
+.megamenu__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-4);
+  padding-top: var(--sp-5);
+  animation: mm-in 200ms var(--ease-out) both;
+}
+
+.megamenu__feature {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--accent-quiet);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--dur) var(--ease-out);
+}
+
+.megamenu__feature:hover {
+  border-color: var(--accent);
+}
+
+.megamenu__feature svg {
+  flex: none;
+  color: var(--accent);
+}
+
+.megamenu__feature .mm-item__title {
+  font-size: 1rem;
+}
+
 .mm-item[aria-current='page'] {
   background: var(--bg-subtle);
 }
@@ -2416,6 +2449,10 @@ article.prose .sources {
 .chart__key .is-a::before { background: var(--chart-a); }
 .chart__key .is-b::before { background: var(--chart-b); }
 .chart__key .is-ink::before { background: var(--fg); }
+.chart__key .is-map::before { width: 4rem; height: 0.625rem; border: 1px solid var(--border); background: linear-gradient(to right, transparent, #2563eb); }
+.chart__player { display: flex; align-items: center; gap: var(--sp-3); margin-top: var(--sp-3); }
+.chart__player input { flex: 1; min-width: 0; }
+.chart__player output { min-width: 6rem; font-variant-numeric: tabular-nums; }
 .chart__key .is-dot::before { width: 0.5rem; height: 0.5rem; border-radius: 50%; }
 .calc__row > .field--wide { grid-column: 1 / -1; }
 .calc .field textarea { font-variant-numeric: tabular-nums; }

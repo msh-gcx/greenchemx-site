@@ -99,7 +99,8 @@ test('every page links to the advisor from the Tools menu and the phone menu', (
   for (const name of fs.readdirSync(path.join(__dirname, '..')).filter((f) => f.endsWith('.html'))) {
     const text = read(name);
     if (!text.includes('data-menu-panel="tools"')) continue;
-    assert.equal(all(text, /(<li><a href="advisor\.html"[^>]*>Tool Advisor<\/a><\/li>)/g).length, 2, name);
+    assert.equal(all(text, /(<li><a href="advisor\.html"[^>]*>Tool Advisor<\/a><\/li>)/g).length, 1, name);
+    assert.equal(all(text, /(<a class="megamenu__feature" href="advisor\.html")/g).length, 1, name);
   }
 });
 

@@ -494,15 +494,30 @@
     var link = document.querySelector('.nav__account');
     if (!link) return;
     var url = new URL(link.href), isTool = link.hasAttribute('data-join');
-    if (/(?:^|; )gcx_member=1(?:;|$)/.test(document.cookie)) {
+    var here = (location.origin === url.origin ? '' : location.origin) + location.pathname;
+    var signIn = isTool ? link.href : url.origin + '/account/sign-in?next=' + encodeURIComponent(here);
+
+    function show(returned) {
+      var member = /(?:^|; )gcx_member=1(?:;|$)/.test(document.cookie);
       // A member needs the tool itself, not the page that invites visitors to join.
-      if (isTool) return location.replace(url.origin + url.searchParams.get('next') + location.hash);
-      link.href = url.origin + '/account';
-      link.lastChild.textContent = 'Account';
-    } else if (!isTool) {
-      url.searchParams.set('next', location.origin + location.pathname);
-      link.href = url.href;
+      if (member && isTool) {
+        var tool = url.origin + url.searchParams.get('next') + location.hash;
+        if (tool !== location.href) location.replace(tool);
+        else if (returned === true) location.reload();
+        return;
+      }
+      link.href = member ? url.origin + '/account' : signIn;
+      link.lastChild.textContent = member ? 'Account' : 'Sign In';
     }
+
+    show();
+    // Someone may have signed in or out in another tab, or come back with the Back button.
+    window.addEventListener('pageshow', function (e) {
+      if (e.persisted) show(true);
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') show(true);
+    });
   }
 
   /* ---------------------------------------------------------------------------
@@ -752,6 +767,15 @@
     yearEl.forEach(function (el) {
       el.textContent = String(new Date().getFullYear());
     });
+  }
+
+  // Cloudflare Web Analytics for the tool pages, which use this same file. Cloudflare adds it to the website's own pages.
+  if (location.hostname === 'data.greenchemx.com') {
+    var counter = document.createElement('script');
+    counter.type = 'module';
+    counter.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    counter.setAttribute('data-cf-beacon', '{"token": "ecac540808054a0b8aeb24b4be35c067"}');
+    document.body.appendChild(counter);
   }
 
   if (document.readyState === 'loading') {

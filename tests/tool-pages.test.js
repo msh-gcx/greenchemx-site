@@ -60,7 +60,7 @@ test('the header follows the shared sign-in cookie', () => {
     const link = { href, lastChild: { textContent: 'Sign In' }, hasAttribute: () => isTool };
     let went = null;
     const location = { origin: 'https://greenchemx.com', pathname: '/about.html', hash: '', replace: (to) => { went = to; } };
-    new Function('document', 'location', code + 'initAccount();')({ cookie, querySelector: () => link }, location);
+    new Function('document', 'location', 'window', code + 'initAccount();')({ cookie, querySelector: () => link, addEventListener() {} }, location, { addEventListener() {} });
     return [link.lastChild.textContent, link.href, went];
   };
   const signIn = 'https://data.greenchemx.com/account/sign-in?next=/';
