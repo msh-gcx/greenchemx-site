@@ -2445,6 +2445,8 @@ article.prose .sources {
 .chart__player { flex-wrap: wrap; }
 .chart__player input { flex-basis: 8rem; }
 
+.advisor-link { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3) var(--sp-4); margin-bottom: var(--sp-6); }
+
 /* Tool Advisor. Without JavaScript every route shows; with it, none until the script is ready. */
 .advisor [hidden] { display: none; }
 .has-js .advisor:not(.is-ready) { visibility: hidden; }

@@ -94,3 +94,17 @@ test('search finds tools by name and by description, names first', () => {
   const small = [{ name: 'A', label: '', text: 'pump', category: '', href: 'a' }, { name: 'Pump', label: '', text: '', category: '', href: 'b' }];
   assert.deepEqual(advisorSearch(small, 'pump').map((t) => t.href), ['b', 'a']);
 });
+
+test('every page links to the advisor from the Tools menu and the phone menu', () => {
+  for (const name of fs.readdirSync(path.join(__dirname, '..')).filter((f) => f.endsWith('.html'))) {
+    const text = read(name);
+    if (!text.includes('data-menu-panel="tools"')) continue;
+    assert.equal(all(text, /(<li><a href="advisor\.html"[^>]*>Tool Advisor<\/a><\/li>)/g).length, 2, name);
+  }
+});
+
+test('the Tools page offers the advisor before the list of areas', () => {
+  const main = read('tools.html').split('<main')[1];
+  const at = main.indexOf('href="advisor.html"');
+  assert.ok(at > 0 && at < main.indexOf('class="tool-nav"'));
+});
