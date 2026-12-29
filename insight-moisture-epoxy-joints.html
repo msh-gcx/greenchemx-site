@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why One Hot-Wet Test Misreads Moisture Failure in Epoxy Joints | GreenChemX</title>
+<meta name="description" content="Moisture weakens an epoxy joint in the resin and at the metal surface. One hot-wet strength test cannot tell the two apart, so match the test to the question.">
+<meta name="theme-color" content="#071319">
+<link rel="canonical" href="https://greenchemx.com/insight-moisture-epoxy-joints.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why One Hot-Wet Test Misreads Moisture Failure in Epoxy Joints">
+<meta property="og:description" content="Moisture weakens an epoxy joint in the resin and at the metal surface. One hot-wet strength test cannot tell the two apart, so match the test to the question.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css?v=20261228i">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+
+<script>
+  (function () {
+    document.documentElement.classList.add('has-js');
+    try {
+      var stored = localStorage.getItem('gcx-theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to Main Content</a>
+
+<header class="site-header" data-nav-root>
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+      </a>
+
+      <ul class="nav__links">
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="capabilities"
+                  aria-expanded="false" aria-controls="menu-capabilities">Capabilities <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="industries"
+                  aria-expanded="false" aria-controls="menu-industries">Industries <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="case-studies.html">Case Studies</a></li>
+        <li><a class="nav__link" href="insights.html" aria-current="page">Market Insight</a></li>
+        <li class="nav__item">
+          <button class="nav__link nav__trigger" type="button" data-menu-trigger="tools"
+                  aria-expanded="false" aria-controls="menu-tools">Tools <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <a class="nav__account" href="https://data.greenchemx.com/account/sign-in?next=/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20a7.25 7.25 0 0 1 14.5 0"/></svg>Sign In</a>
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an Inquiry</a>
+        <button class="icon-btn nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="megamenu" id="menu-capabilities" data-menu-panel="capabilities" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-cap">Capabilities</p>
+          <ul class="megamenu__list" aria-labelledby="mm-cap">
+            <li>
+              <a class="mm-item" href="capabilities.html#root-cause-analysis">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Root-Cause Analysis</span>
+                  <span class="mm-item__desc">Bonding, contamination, batch variation</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#characterization">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Characterization &amp; Materials Testing</span>
+                  <span class="mm-item__desc">Composition, structure and service life</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#ip-support">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">IP Support &amp; Expert Witness</span>
+                  <span class="mm-item__desc">Claim charts, evidence of use</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-eng">Engagement</p>
+          <ul class="megamenu__list" aria-labelledby="mm-eng">
+            <li>
+              <a class="mm-item" href="capabilities.html#engagement-models">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Models</span>
+                  <span class="mm-item__desc">Opinion, investigation, embedded support</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="capabilities.html#practicalities">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Practicalities</span>
+                  <span class="mm-item__desc">Laboratories, IP, confidentiality</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="about.html#terms">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Engagement Terms</span>
+                  <span class="mm-item__desc">NDA, scope, updates and handover</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-industries" data-menu-panel="industries" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-0">Storage &amp; Chemistry</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-0">
+            <li>
+              <a class="mm-item" href="industries.html#batteries" style="--sector: var(--sig-batt)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Batteries &amp; Energy Storage</span>
+                  <span class="mm-item__desc">Capacity fade, coating, safety</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#chemicals" style="--sector: var(--sig-chem)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Specialty Chemicals</span>
+                  <span class="mm-item__desc">Impurities, crystallization, batches</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-ind-1">Interfaces &amp; Structures</p>
+          <ul class="megamenu__list" aria-labelledby="mm-ind-1">
+            <li>
+              <a class="mm-item" href="industries.html#adhesives" style="--sector: var(--sig-adhesive)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Adhesives, Sealants &amp; Coatings</span>
+                  <span class="mm-item__desc">Surface prep, cure, durability</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="mm-item" href="industries.html#composites" style="--sector: var(--sig-composite)">
+                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg></span>
+                <span>
+                  <span class="mm-item__title">Composites</span>
+                  <span class="mm-item__desc">Porosity, cure cycle, joints</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+  <div class="megamenu" id="menu-tools" data-menu-panel="tools" hidden>
+    <div class="container megamenu__inner">
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-materials-chemistry">Materials and Chemistry</p>
+          <ul class="megamenu__list" aria-labelledby="mm-materials-chemistry">
+            <li><a class="mm-item" href="tools-materials-formulation.html"><span class="mm-item__title">Materials and Formulation</span></a></li>
+            <li><a class="mm-item" href="tools-formulation-additives.html"><span class="mm-item__title">Formulation Additives</span></a></li>
+            <li><a class="mm-item" href="tools-surface-analysis.html"><span class="mm-item__title">Surface and Chemical Analysis</span></a></li>
+            <li><a class="mm-item" href="tools-corrosion-durability.html"><span class="mm-item__title">Corrosion and Durability</span></a></li>
+            <li><a class="mm-item" href="tools-properties-units.html"><span class="mm-item__title">Properties and Units</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-process-transport">Process and Transport</p>
+          <ul class="megamenu__list" aria-labelledby="mm-process-transport">
+            <li><a class="mm-item" href="tools-process-engineering.html"><span class="mm-item__title">Process Engineering</span></a></li>
+            <li><a class="mm-item" href="tools-heat-transfer.html"><span class="mm-item__title">Heat Transfer</span></a></li>
+            <li><a class="mm-item" href="tools-chemical-species-transport.html"><span class="mm-item__title">Chemical Species Transport</span></a></li>
+            <li><a class="mm-item" href="tools-fluid-flow-and-cfd.html"><span class="mm-item__title">Fluid Flow and CFD</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-electrochemistry-energy">Electrochemistry and Energy</p>
+          <ul class="megamenu__list" aria-labelledby="mm-electrochemistry-energy">
+            <li><a class="mm-item" href="tools-electrochemistry.html"><span class="mm-item__title">Electrochemistry</span></a></li>
+            <li><a class="mm-item" href="tools-batteries.html"><span class="mm-item__title">Batteries</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-devices-physics">Devices and Physics</p>
+          <ul class="megamenu__list" aria-labelledby="mm-devices-physics">
+            <li><a class="mm-item" href="tools-semiconductors.html"><span class="mm-item__title">Semiconductors</span></a></li>
+            <li><a class="mm-item" href="tools-plasma.html"><span class="mm-item__title">Plasma</span></a></li>
+            <li><a class="mm-item" href="tools-optics.html"><span class="mm-item__title">Optics</span></a></li>
+            <li><a class="mm-item" href="tools-molecular-dynamics.html"><span class="mm-item__title">Molecular Dynamics</span></a></li>
+          </ul>
+        </div>
+        <div class="megamenu__col">
+          <p class="megamenu__label" id="mm-engineering-mathematics">Engineering and Mathematics</p>
+          <ul class="megamenu__list" aria-labelledby="mm-engineering-mathematics">
+            <li><a class="mm-item" href="tools-design-engineering.html"><span class="mm-item__title">Design Engineering</span></a></li>
+            <li><a class="mm-item" href="tools-mathematics.html"><span class="mm-item__title">Mathematics</span></a></li>
+            <li><a class="mm-item" href="tools-statistics.html"><span class="mm-item__title">Statistics</span></a></li>
+          </ul>
+        </div>
+    </div>
+    <ul class="container megamenu__foot">
+      <li><a href="tools.html">All 266 Tools</a></li>
+      <li><a href="https://data.greenchemx.com/tools/molecular-weight-calculator.html">Molecular Weight Calculator</a></li>
+      <li><a href="https://data.greenchemx.com/tools/materials-unit-converter.html">Materials Unit Converter</a></li>
+      <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav__head">
+    <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">GreenChem<em>X</em></span>
+    </span>
+    <button class="icon-btn" type="button" data-nav-close aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <nav aria-label="Mobile">
+    <a class="mobile-nav__link" href="index.html">Home</a>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Capabilities <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="capabilities.html#root-cause-analysis"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg><span>Root-Cause Analysis</span></a></li>
+        <li><a href="capabilities.html#characterization"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg><span>Characterization &amp; Materials Testing</span></a></li>
+        <li><a href="capabilities.html#ip-support"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>IP Support &amp; Expert Witness</span></a></li>
+        <li><a href="capabilities.html#engagement-models"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg><span>Engagement Models</span></a></li>
+        <li><a href="capabilities.html#practicalities"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg><span>Practicalities</span></a></li>
+        <li><a href="about.html#terms"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>Engagement Terms</span></a></li>
+      </ul>
+    </details>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Industries <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="industries.html#batteries" style="--sector: var(--sig-batt)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg><span>Batteries &amp; Energy Storage</span></a></li>
+        <li><a href="industries.html#chemicals" style="--sector: var(--sig-chem)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg><span>Specialty Chemicals</span></a></li>
+        <li><a href="industries.html#adhesives" style="--sector: var(--sig-adhesive)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg><span>Adhesives, Sealants &amp; Coatings</span></a></li>
+        <li><a href="industries.html#composites" style="--sector: var(--sig-composite)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg><span>Composites</span></a></li>
+      </ul>
+    </details>
+    <a class="mobile-nav__link" href="about.html">About</a>
+    <a class="mobile-nav__link" href="case-studies.html">Case Studies</a>
+    <a class="mobile-nav__link" href="insights.html" aria-current="page">Market Insight</a>
+    <details class="mobile-nav__group">
+      <summary class="mobile-nav__link">Tools <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul class="mobile-nav__sub">
+        <li><a href="tools.html">All 266 Tools</a></li>
+        <li class="mobile-nav__label">Materials and Chemistry</li>
+        <li><a href="tools-materials-formulation.html">Materials and Formulation</a></li>
+        <li><a href="tools-formulation-additives.html">Formulation Additives</a></li>
+        <li><a href="tools-surface-analysis.html">Surface and Chemical Analysis</a></li>
+        <li><a href="tools-corrosion-durability.html">Corrosion and Durability</a></li>
+        <li><a href="tools-properties-units.html">Properties and Units</a></li>
+        <li class="mobile-nav__label">Process and Transport</li>
+        <li><a href="tools-process-engineering.html">Process Engineering</a></li>
+        <li><a href="tools-heat-transfer.html">Heat Transfer</a></li>
+        <li><a href="tools-chemical-species-transport.html">Chemical Species Transport</a></li>
+        <li><a href="tools-fluid-flow-and-cfd.html">Fluid Flow and CFD</a></li>
+        <li class="mobile-nav__label">Electrochemistry and Energy</li>
+        <li><a href="tools-electrochemistry.html">Electrochemistry</a></li>
+        <li><a href="tools-batteries.html">Batteries</a></li>
+        <li class="mobile-nav__label">Devices and Physics</li>
+        <li><a href="tools-semiconductors.html">Semiconductors</a></li>
+        <li><a href="tools-plasma.html">Plasma</a></li>
+        <li><a href="tools-optics.html">Optics</a></li>
+        <li><a href="tools-molecular-dynamics.html">Molecular Dynamics</a></li>
+        <li class="mobile-nav__label">Engineering and Mathematics</li>
+        <li><a href="tools-design-engineering.html">Design Engineering</a></li>
+        <li><a href="tools-mathematics.html">Mathematics</a></li>
+        <li><a href="tools-statistics.html">Statistics</a></li>
+        <li class="mobile-nav__label">Data</li>
+        <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+      </ul>
+    </details>
+  </nav>
+
+  <a class="btn btn--primary btn--lg" href="contact.html">Start an Inquiry</a>
+  <p class="mobile-nav__meta">We reply in writing within two working days.</p>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="insights.html">Market Insight</a></li>
+        <li>Why One Hot-Wet Test Misreads Moisture Failure in Epoxy Joints</li>
+      </ol>
+      <h1>Why One Hot-Wet Test Misreads Moisture Failure in Epoxy Joints</h1>
+      <p class="lede">Moisture weakens an epoxy joint in the resin and at the metal surface. One hot-wet strength test cannot tell the two apart, so match the test to the question.</p>
+      <p class="article__meta mt-6">Adhesives &#183; Dec 2026 &#183; 7 min read</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose">
+<p>When a bonded part loses strength in humid or wet service, its manufacturer needs to know how much strength is gone and which part of the joint lost it. A single hot-wet test answers only the first question. Water can soften the epoxy itself, and it can weaken the interface with the metal at a stressed crack, so the same loss can have two different origins [1, 2]. Telling them apart takes tests that examine the resin and the interface separately.</p>
+<h3>The Problem as a Manufacturer Meets It</h3>
+<p>A hot-wet result can be reported as a percentage: specimens are held at a set temperature and humidity, then tested, and their remaining strength is given as a share of the original. ASTM D1151, the standard practice for such exposures, defines the climates but leaves the soak time to the material specification <a class="link" href="#src-6">[6]</a>.</p>
+<p>Even when the soak time is known, the figure describes the specimen as much as the adhesive. Single-lap shear is the best-known joint test, yet the durability it shows shifts with joint geometry, loading and surface preparation [3, 5]. If the test is a static pull, it also leaves out sustained and repeated loads, under which bonded joints fail well below their static strength, and further below it in humid conditions <a class="link" href="#src-3">[3]</a>.</p>
+<p>The deeper difficulty is that the percentage merges two kinds of damage. In the resin, absorbed moisture plasticizes the epoxy: it softens the polymer and lowers its glass transition temperature (Tg), the point at which a rigid epoxy turns rubbery <a class="link" href="#src-1">[1]</a>. At the metal, liquid water at a stressed crack tip reduces the energy needed to separate the two materials, and does so before the bulk of the adhesive is saturated <a class="link" href="#src-2">[2]</a>. A lower percentage is consistent with either.</p>
+<h3>What the Evidence Says</h3>
+<p>The resin side is clearest in a study that aged two epoxies for 30 days at 80 °C, either in water or in air at 95% relative humidity. It tested bulk adhesive alongside single-lap joints between basalt-fiber composite plates, so no metal interface was involved. In the hot water, Tg fell by about 25 °C in the brittle adhesive and 27 °C in the toughened one, a change the authors attribute to hydrolytic chain scission, in which water breaks the polymer chains. The joints weakened too, by about 39% and 29% respectively, and failure that had begun as tearing of the composite's fibers shifted toward fracture within the epoxy. The authors report damage in both the adhesive and the composite <a class="link" href="#src-1">[1]</a>. In our reading, the drop in Tg and the change in fracture surfaces are the clearest signs that the resin was involved.</p>
+<p>The temperature of that test limits what it can say about service. Both adhesives started with a Tg below 60 °C, so at 80 °C they were aged in an already softened state <a class="link" href="#src-1">[1]</a>. Milder conditions gave a different picture in a two-year study of two cold-cured construction epoxies. In bulk specimens kept outdoors, Tg rose, which may reflect continued curing, even though tensile properties in the second year fell by up to 25% from the first. In water at 20 °C, Tg dropped and tensile properties measured wet fell by up to 75%. Across more than 105 published series of accelerated tests on bulk epoxy, the laboratory generally gave lower retention than outdoor exposure, but no reliable correlation linked the two. Without such a link, an accelerated test cannot be read as a prediction of service life <a class="link" href="#src-4">[4]</a>.</p>
+<p>Both studies describe the resin. A metal joint adds an interface, where water can act immediately <a class="link" href="#src-2">[2]</a>. To isolate that effect, a third study pulled aluminum-epoxy joints open in a double cantilever beam (DCB) test, which measures the energy needed to advance a crack, both in air and immediately after immersion. On smooth aluminum, where the crack ran along the interface, water cut that energy by 55% in one epoxy and 66% in the other. On laser-textured aluminum, where mechanical interlocking forced the crack into the epoxy, toughness held steady underwater. The authors attribute the interfacial loss mainly to disrupted hydrogen bonding, and note that their evidence for it is indirect <a class="link" href="#src-2">[2]</a>.</p>
+<p>That test allowed no time for soaking, whereas a joint in service may stay both wet and loaded. A fourth study held toughened-epoxy/aluminum DCB joints open with a spring in water at temperatures from 32 °C to 90 °C. Cracks grew under the held load, then slowed toward an arrest threshold, the energy level at which growth stops. In the worst case, on sandblasted aluminum at 90 °C, that threshold was only about 15% of the fracture energy measured in a static, dry test. Surface preparation mattered here too: chemical pickling held back crack growth better than sandblasting did <a class="link" href="#src-3">[3]</a>.</p>
+<h3>What We Would Test First and Why</h3>
+<p>These results suggest an order of work: the resin, then the interface, then sustained load if the part carries it. Bulk specimens and joints should be conditioned together, with thermal, surface and non-destructive checks before, during and after <a class="link" href="#src-5">[5]</a>.</p>
+<p><strong>We would start with the resin,</strong> because a change in Tg shows that the epoxy itself has altered. Tg can be measured by differential scanning calorimetry on scrapings from the fracture surface, or by dynamic mechanical analysis on bulk specimens. A lower value confirms softening, though not whether plasticization or hydrolysis caused it [1, 4]. A higher value does not clear the adhesive: if bulk strength has fallen at the same time, further curing and degradation may be happening together <a class="link" href="#src-4">[4]</a>.</p>
+<p><strong>The interface needs its own test,</strong> since lap-shear pulls alone will not isolate it. We would measure DCB fracture energy in air and immediately after immersion, on smooth metal and on laser-textured metal. If the wet loss appears on smooth metal but not on laser-textured metal, as it did in the published tests, that would point to the interface <a class="link" href="#src-2">[2]</a>. The broken surfaces should still go under a microscope, because a failure that looks interfacial can retain a thin film of epoxy <a class="link" href="#src-3">[3]</a>.</p>
+<p><strong>A part that carries load while wet should be tested that way,</strong> because a static pull after a soak does not measure slow cracking under load. We would pair creep-rupture tests with submerged fracture tests to find the arrest threshold, treating the spring-loaded DCB rig as a research-stage method [3, 5].</p>
+<p>With those answers in hand, the percentage becomes useful again. Conditioning to ASTM D1151, supported by surface and non-destructive checks, can then screen options against one another, provided the result is read only as a comparison [5, 6].</p>
+<h3>What Remains Open</h3>
+<p>These tests can show where a joint was damaged, but the evidence behind them does not settle how much of the damage is permanent. Neither aging study separated plasticization that reverses on drying from lasting harm: one did not test re-dried specimens <a class="link" href="#src-1">[1]</a>, and the other dried its outdoor specimens but tested the immersed ones wet <a class="link" href="#src-4">[4]</a>. Until that comparison is made, a fall in Tg shows softening but not whether it will last.</p>
+<p>Time is the second uncertainty. The immediate-immersion tests show what water does at an open crack, but not what happens when it diffuses slowly to a buried interface <a class="link" href="#src-2">[2]</a>. With no established relationship between accelerated and natural aging either <a class="link" href="#src-4">[4]</a>, none of these results converts a laboratory soak into years of service.</p>
+<p>Nor is it known how far the findings carry to other parts. The outdoor study included a marine-chloride site but no joints, metals or heat-cured adhesives <a class="link" href="#src-4">[4]</a>, and none of the four studies tested steel joints, corrosion-driven debonding or immersion in salt water [1, 2, 3, 4]. For inspection protocols and climate tables, consult the full National Physical Laboratory guide and ASTM D1151; we read only the abstract of the first and the public scope of the second [5, 6].</p>
+<p>Those limits are the reason to test your own adhesive, metal and surface preparation. The percentage will help compare options, while the resin, interface and wet-load tests show where the strength was lost.</p>
+<h3>Sources</h3>
+<ol class="sources"><li id="src-1"><a class="link" href="https://www.mdpi.com/2073-4360/14/9/1721" rel="noopener">Polymers (2022) — Influence of Hydrothermal Aging under Two Typical Adhesives on the Failure of BFRP Single Lap Joint</a></li><li id="src-2"><a class="link" href="https://www.mdpi.com/3042-6081/2/1/4" rel="noopener">Adhesives (2026) — Fracture Energy Reduction Caused by Water at the Crack Front of an Aluminum/Epoxy Resin Interface</a></li><li id="src-3"><a class="link" href="https://www.mdpi.com/1996-1944/16/2/607" rel="noopener">Materials (2023) — Creep Crack Growth Behavior during Hot Water Immersion of an Epoxy Adhesive Using a Spring-Loaded Double Cantilever Beam Test Method</a></li><li id="src-4"><a class="link" href="https://www.mdpi.com/1996-1944/14/6/1533" rel="noopener">Materials (2021) — Durability of Epoxy Adhesives and Carbon Fibre Reinforced Polymer Laminates Used in Strengthening Systems: Accelerated Ageing versus Natural Ageing</a></li><li id="src-5"><a class="link" href="https://eprintspublications.npl.co.uk/id/eprint/2423" rel="noopener">National Physical Laboratory (2023) — Durability performance of adhesive joints, Measurement Good Practice Guide 28 (Issue 2) (DOI: 10.47120/npl.mgpg28)</a></li><li id="src-6"><a class="link" href="https://www.astm.org/d1151-00r22.html" rel="noopener">ASTM International (2022) — ASTM D1151-00(2022): Standard Practice for Effect of Moisture and Temperature on Adhesive Bonds</a></li></ol>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
+          </svg>
+          <span class="brand__name">GreenChem<em>X</em></span>
+        </a>
+        <p>Independent technical consulting in materials science, chemistry and chemical engineering.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause-analysis">Root-Cause Analysis</a></li>
+          <li><a href="capabilities.html#characterization">Characterization &amp; Materials Testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP Support &amp; Expert Witness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; Energy Storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty Chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, Sealants &amp; Coatings</a></li>
+          <li><a href="industries.html#composites">Composites &amp; Advanced Structures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="https://data.greenchemx.com/">Chemical Database</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:info@greenchemx.com">info@greenchemx.com</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>We sign a mutual NDA before the first technical call.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=20261228a" defer></script>
+</body>
+</html>
