@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Epoxy–Amine Mix Ratio Calculator: phr from EEW and AHEW | GreenChemX</title>
-<meta name="description" content="Calculate the epoxy–amine mix ratio from EEW and AHEW: phr, weight and volume ratio, and batch weights, including blends of up to three resins and hardeners.">
+<title>Epoxy Curing Agent Mix Ratio Calculator: Amine and Anhydride | GreenChemX</title>
+<meta name="description" content="Calculate the mix ratio of an epoxy resin with an amine or an anhydride: phr, weight and volume ratio, and batch weights, for blends of up to three resins and curing agents.">
 <meta name="theme-color" content="#071319">
 <link rel="canonical" href="https://greenchemx.com/epoxy-amine-calculator.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Epoxy–Amine Mix Ratio Calculator: phr from EEW and AHEW | GreenChemX">
-<meta property="og:description" content="Calculate the epoxy–amine mix ratio from EEW and AHEW: phr, weight and volume ratio, and batch weights, including blends of up to three resins and hardeners.">
+<meta property="og:title" content="Epoxy Curing Agent Mix Ratio Calculator: Amine and Anhydride | GreenChemX">
+<meta property="og:description" content="Calculate the mix ratio of an epoxy resin with an amine or an anhydride: phr, weight and volume ratio, and batch weights, for blends of up to three resins and curing agents.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -350,10 +350,10 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="tools.html">Tools</a></li>
         <li><a href="tools-materials-formulation.html#formulation">Formulation and Mixing</a></li>
-        <li>Epoxy–Amine Calculator</li>
+        <li>Epoxy Curing Agent Calculator</li>
       </ol>
-      <h1>Epoxy–Amine Mix Ratio Calculator</h1>
-      <p class="lede">Choose the epoxy and the amine, or enter their equivalent weights, to get the mix ratio and the weight of each component in a batch. Your figures stay in this browser.</p>
+      <h1>Epoxy Curing Agent Mix Ratio Calculator</h1>
+      <p class="lede">Choose the epoxy and an amine or anhydride curing agent, or enter their equivalent weights, to get the mix ratio and the weight of each component in a batch. The calculation runs in the browser. Figures leave it only when a mix is saved to an account or its link is shared.</p>
     </div>
   </div>
 
@@ -372,6 +372,8 @@
           </div>
           <div>
             <h2>Worked Example</h2>
+            <h3>Curing Agent</h3>
+            <dl><div><dt>Chosen</dt><dd>Amine</dd></div></dl>
             <h3>Resin A</h3>
             <dl><div><dt>EEW (g/eq)</dt><dd>190</dd></div><div><dt>Density (g/mL)</dt><dd>1.16</dd></div></dl>
             <h3>Hardener A</h3>
@@ -417,6 +419,10 @@
           <p>The epoxy equivalent weight (EEW) is the mass of resin that contains one mole of epoxy groups. The amine hydrogen equivalent weight (AHEW) is the mass of hardener that contains one mole of reactive amine hydrogens. Both are in g/eq. <a class="link" href="#src-1">[1]</a> One amine hydrogen reacts with one epoxy group, so at an index of 1:</p>
           <p class="calc__formula">phr = 100 × AHEW ÷ EEW × index</p>
           <p>For example, triethylenetetramine has a molecular weight of 146.2 and six amine hydrogens, so its AHEW is 24.4. With a resin of EEW 190, the ratio is 100 × 24.4 ÷ 190 = 12.8 parts per 100 parts of resin.</p>
+          <h3>Anhydrides</h3>
+          <p>An anhydride uses the same formula, with its equivalent weight in place of the AHEW <a class="link" href="#src-8">[8]</a> and a ratio usually below 1:</p>
+          <p class="calc__formula">phr = 100 × anhydride equivalent weight ÷ EEW × ratio</p>
+          <p>With a resin of EEW 187 and an anhydride of 166 at a ratio of 0.9, that is 79.9 parts per 100 parts of resin. The ratio starts at 0.9, the value one resin supplier uses in its tests. <a class="link" href="#src-9">[9]</a> With 1 part of accelerator, a batch of 100 g holds 55.3 g of resin, 44.2 g of anhydride and 0.55 g of accelerator.</p>
           <h3>Blends</h3>
           <p>In a blend, each component adds its weight and its own number of equivalents. The equivalent weight of the blend is therefore:</p>
           <p class="calc__formula">total weight ÷ sum of (weight ÷ equivalent weight)</p>
@@ -425,17 +431,26 @@
         <div class="prose" data-reveal>
           <h2>Before Mixing</h2>
           <ul>
-            <li>Use the EEW and AHEW from the certificate of analysis or data sheet for the exact grade and batch. For products supplied in solvent or water, use equivalent weights, component weights and densities for the product as supplied. If the equivalent weight is quoted on solids, divide it by the solids mass fraction before entering it.</li>
+            <li>Use the EEW and the AHEW or anhydride equivalent weight from the certificate of analysis or data sheet for the exact grade and batch. For products supplied in solvent or water, use equivalent weights, component weights and densities for the product as supplied. If the equivalent weight is quoted on solids, divide it by the solids mass fraction before entering it.</li>
             <li>For the volume ratio, use densities at the dispensing temperature. The volume of a blend is an estimate unless its own density has been measured.</li>
             <li>An amine value in mg KOH/g is a different measurement from AHEW and cannot be entered in its place.</li>
             <li>Weigh fillers, solvents and other non-reactive additions separately. They are outside the batch size used here.</li>
             <li>The supplier’s recommended ratio may differ from the calculated one. Treat the result as a starting point and confirm it with cure and property tests.</li>
-            <li>The method covers amine hardeners that react through their amine hydrogens. Anhydrides, dicyandiamide, mercaptans and catalytic curing agents need their own calculation.</li>
+            <li>The method covers anhydrides, and amine hardeners that react through their amine hydrogens. Dicyandiamide, mercaptans and catalytic curing agents need their own calculation.</li>
             <li>Curing gives off heat. A large batch or deep pour can overheat, smoke or catch fire, so start small, keep within the supplier’s limits and do not leave mixed material standing in bulk.</li>
             <li>Epoxy resins and amine hardeners can cause skin allergy, and many amines cause burns. Follow the safety data sheets for gloves, eye protection and ventilation.</li>
           </ul>
+          <h3>With an Anhydride</h3>
+          <ul>
+            <li>Keep it dry. Water turns an anhydride into an acid, which changes the ratio and the cure. <a class="link" href="#src-8">[8]</a></li>
+            <li>Mix the resin and the anhydride first, then add the accelerator. Do not add an amine accelerator directly to the anhydride. <a class="link" href="#src-8">[8]</a></li>
+            <li>Plan a heated cure. Typical schedules start at 90–120 °C and finish at 140–200 °C. <a class="link" href="#src-7">[7]</a> The <a class="link" href="https://data.greenchemx.com/tools/catalyst-selector.html">Catalyst and Accelerator Selector</a> compares accelerators.</li>
+            <li>Commercial grades can be blends or already contain an accelerator. Check the data sheet before adding more.</li>
+            <li>Weigh the accelerator. It is left out of the volume ratio.</li>
+            <li>Some anhydrides can cause breathing allergy and asthma. The EU has identified hexahydrophthalic anhydride (HHPA) as a substance of very high concern for this reason. <a class="link" href="#src-12">[12]</a></li>
+          </ul>
           <h3>Sources</h3>
-          <ol class="sources"><li id="src-1"><a class="link" href="https://patents.google.com/patent/US9580381B2/en" rel="noopener">US patent 9,580,381, definitions of amine hydrogen equivalent weight and stoichiometry</a></li><li id="src-2"><a class="link" href="https://polymerinnovationblog.com/wp-content/uploads/2020/08/Huntsman-US-High-Performance-Resins-Sel-Guide.pdf" rel="noopener">Huntsman, high performance components selector guide: epoxy resins, diluents and hardeners (PDF)</a></li><li id="src-3"><a class="link" href="https://products.evonik.com/assets/90/41/Epoxy_curing_agents_product_guide_Americas_EN_Asset_819041.pdf" rel="noopener">Evonik, epoxy curing agents product guide (PDF)</a></li><li id="src-4"><a class="link" href="https://products.evonik.com/assets/43/58/VESTAMIN_Curing_agents_for_epoxy_resin_systems_global_EN_Asset_794358.pdf" rel="noopener">Evonik, amine curing agents for epoxy resin systems (PDF)</a></li><li id="src-5"><a class="link" href="https://polymerinnovationblog.com/wp-content/uploads/2020/08/Huntsman-epoxy_formulations_using_jeffamine_polyetheramines.pdf" rel="noopener">Huntsman, epoxy formulations using polyetheramines (PDF)</a></li></ol>
+          <ol class="sources"><li id="src-1"><a class="link" href="https://patents.google.com/patent/US9580381B2/en" rel="noopener">US patent 9,580,381, definitions of amine hydrogen equivalent weight and stoichiometry</a></li><li id="src-2"><a class="link" href="https://polymerinnovationblog.com/wp-content/uploads/2020/08/Huntsman-US-High-Performance-Resins-Sel-Guide.pdf" rel="noopener">Huntsman, high performance components selector guide: epoxy resins, diluents and hardeners (PDF)</a></li><li id="src-3"><a class="link" href="https://products.evonik.com/assets/90/41/Epoxy_curing_agents_product_guide_Americas_EN_Asset_819041.pdf" rel="noopener">Evonik, epoxy curing agents product guide (PDF)</a></li><li id="src-4"><a class="link" href="https://products.evonik.com/assets/43/58/VESTAMIN_Curing_agents_for_epoxy_resin_systems_global_EN_Asset_794358.pdf" rel="noopener">Evonik, amine curing agents for epoxy resin systems (PDF)</a></li><li id="src-5"><a class="link" href="https://polymerinnovationblog.com/wp-content/uploads/2020/08/Huntsman-epoxy_formulations_using_jeffamine_polyetheramines.pdf" rel="noopener">Huntsman, epoxy formulations using polyetheramines (PDF)</a></li><li id="src-6"><a class="link" href="https://www.threebond.co.jp/en/technical/technicalnews/pdf/tech32.pdf" rel="noopener">ThreeBond Technical News 32, Curing Agents for Epoxy Resin (PDF)</a></li><li id="src-7"><a class="link" href="https://www.nmt.edu/academics/mtls/faculty/mccoy/docs2/chemistry/DowEpoxyResins.pdf" rel="noopener">Dow, liquid epoxy resins guide, Table 6 (PDF)</a></li><li id="src-8"><a class="link" href="https://miller-stephenson.com/wp-content/uploads/2020/05/TDS_NMA.pdf" rel="noopener">Miller-Stephenson, nadic methyl anhydride data sheet (PDF)</a></li><li id="src-9"><a class="link" href="https://www.daicel.com/smart/en/product/epoxy-resin/" rel="noopener">Daicel, cycloaliphatic epoxy resins</a></li><li id="src-10"><a class="link" href="https://patents.google.com/patent/US11286336B2/en" rel="noopener">US patent 11,286,336, low temperature anhydride epoxy cured systems</a></li><li id="src-11"><a class="link" href="https://en.wikipedia.org/wiki/3,4-Epoxycyclohexylmethyl-3%27,4%27-epoxycyclohexane_carboxylate" rel="noopener">Wikipedia, 3,4-Epoxycyclohexylmethyl-3′,4′-epoxycyclohexane carboxylate</a></li><li id="src-12"><a class="link" href="https://infocuria.curia.europa.eu/document/T-0134-2013-13-00000000RD-01-P-01-164047-1-EN.html" rel="noopener">General Court of the European Union, judgment in case T-134/13 on HHPA (2015)</a></li></ol>
         </div>
       </div>
     </div>

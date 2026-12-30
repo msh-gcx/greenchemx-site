@@ -348,7 +348,7 @@
     // A tool page can name its topic. Its figures stay behind: the form asks for a general description.
     var question = form.querySelector('#problem');
     var topic = {
-      '#from=epoxy-amine-calculator': 'Epoxy–amine mix ratio: ',
+      '#from=epoxy-amine-calculator': 'Epoxy mix ratio: ',
       '#from=solvent-selector': 'Solvent change: ',
       '#from=resin-selector': 'Resin choice: ',
       '#from=epoxy-resin-selector': 'Epoxy resin choice: ',
