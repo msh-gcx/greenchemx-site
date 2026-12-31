@@ -542,8 +542,13 @@ p {
   flex: none;
 }
 
+/* The wrapper must not take a gap of its own. */
+.brand picture {
+  display: contents;
+}
+
 .brand__logo {
-  height: 2.5rem;
+  height: 3rem;
   width: auto;
 }
 
@@ -943,12 +948,10 @@ p {
   }
 }
 
-/* Small screens keep the logo mark only; the image still carries the name. */
+/* Small screens get the mark alone (the <picture> in the header); the image still carries the name. */
 @media (max-width: 29.99rem) {
   .nav .brand__logo {
-    width: 2.24rem;
-    object-fit: cover;
-    object-position: left;
+    height: 2.5rem;
   }
 }
 
