@@ -366,6 +366,63 @@
 <p>These requirements suggest a more useful starting point than the drawing of the vessel: which failure would make the new tank unacceptable? Once that is settled, it points to the operating variable to match, the measurement to make in the larger vessel and the other requirements to check afterward.</p>
 <h3>What the Evidence Says</h3>
 <p>The choice cannot be avoided, because the usual matching rules conflict. Suppose the proportions are fixed and only the impeller speed can be adjusted. No single speed will then preserve all three of the quantities engineers commonly try to match: the speed of the blade tips, the agitation power per unit volume of liquid, and the impeller Reynolds number, which compares inertial with viscous effects in the stirred liquid. Hold one constant as the vessel grows, and the others shift. <a class="link" href="#src-2">[2]</a></p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 458" class="cs-chart" role="img" aria-label="Schematic: a tank enlarged in the same proportions. With only impeller speed adjustable, holding blade tip speed, power per volume or impeller Reynolds number constant lets the other two shift.">
+<title>Schematic: one impeller speed cannot preserve all three matching quantities</title>
+<g fill="currentColor" font-size="14" text-anchor="middle">
+<text x="400" y="26" font-size="16" font-weight="bold">Same Proportions, but One Speed Cannot Match All Three</text>
+<g stroke="currentColor" stroke-width="2" fill="none">
+<path d="M220 122 V194 H280 V122"/>
+<path d="M250 112 V176 M236 176 H264"/>
+<path d="M460 50 V194 H580 V50"/>
+<path d="M520 40 V158 M492 158 H548"/>
+</g>
+<path d="M312 164 H420" stroke="#1f8a83" stroke-width="3" fill="none"/>
+<path d="M432 164 L418 157 V171 Z" fill="#1f8a83"/>
+<text x="370" y="150">enlarge</text>
+<text x="250" y="216">Working vessel</text>
+<text x="520" y="216">Larger vessel, same proportions</text>
+<g font-weight="bold">
+<text x="20" y="266" text-anchor="start">Speed set to hold:</text>
+<text x="305" y="266">Blade tip speed</text>
+<text x="495" y="266">Power per volume</text>
+<text x="685" y="248">Impeller</text>
+<text x="685" y="266">Reynolds number</text>
+</g>
+<g text-anchor="start">
+<text x="20" y="303">Tip speed</text>
+<text x="20" y="347">Power per volume</text>
+<text x="20" y="391">Reynolds number</text>
+</g>
+<g fill="#1f8a83" fill-opacity="0.22" stroke="#1f8a83" stroke-width="2">
+<rect x="220" y="280" width="170" height="36" rx="4"/>
+<rect x="410" y="324" width="170" height="36" rx="4"/>
+<rect x="600" y="368" width="170" height="36" rx="4"/>
+</g>
+<g fill="none" stroke="#d0702f" stroke-width="2" stroke-dasharray="6 4">
+<rect x="410" y="280" width="170" height="36" rx="4"/>
+<rect x="600" y="280" width="170" height="36" rx="4"/>
+<rect x="220" y="324" width="170" height="36" rx="4"/>
+<rect x="600" y="324" width="170" height="36" rx="4"/>
+<rect x="220" y="368" width="170" height="36" rx="4"/>
+<rect x="410" y="368" width="170" height="36" rx="4"/>
+</g>
+<g font-weight="bold">
+<text x="305" y="303">Held</text>
+<text x="495" y="347">Held</text>
+<text x="685" y="391">Held</text>
+</g>
+<text x="495" y="303">Shifts</text>
+<text x="685" y="303">Shifts</text>
+<text x="305" y="347">Shifts</text>
+<text x="685" y="347">Shifts</text>
+<text x="305" y="391">Shifts</text>
+<text x="495" y="391">Shifts</text>
+<text x="400" y="440" font-size="13">Schematic. Proportions are fixed and only the impeller speed is adjusted.</text>
+</g>
+</svg>
+<figcaption><strong>Figure 1.</strong> Schematic of the matching conflict: with the proportions fixed and only impeller speed adjustable, holding one of blade tip speed, power per unit volume or impeller Reynolds number constant lets the other two shift as the vessel grows. <a class="link" href="#src-2">[2]</a></figcaption>
+</figure>
 <p>Whether that change matters depends on what the mixing is for. Blending the bulk of a tank relies on circulation through the whole vessel. Breaking up pigment agglomerates or forming an emulsion can depend more on local shear, and on how often the material passes through the zones where shear is high. A rule that protects one of these jobs may therefore not protect the other. <a class="link" href="#src-2">[2]</a></p>
 <p>Even when the job is clear, the best rule can shift with the operating conditions. Solids suspension shows this well. One study used simulations of stirred anaerobic fermenters to ask which rule would keep the distribution of solids comparable as the vessel grew. At intermediate solids loadings, matching blade tip speed came closer. At the lightest loading, the authors favored matching the Weber number, which compares inertial forces with surface tension. Matching the Reynolds number gave poorer suspension in the larger vessel under the conditions modeled. For a slurry, then, "match the tip speed" is an incomplete instruction until the solids loading is stated. <a class="link" href="#src-1">[1]</a></p>
 <p>In all of these cases the question is how fast to turn the impeller. Heat removal shifts attention to the vessel itself. When a tank is enlarged in proportion and the liquid wets the full sidewall, the wall area available for heat exchange grows more slowly than the volume of liquid it has to serve. If cooling relies on that wall, and the heat-transfer coefficient and temperature difference are comparable, each unit of liquid in the larger vessel has less cooling capacity available to it. Here, keeping the proportions is what creates the shortfall. A study of gas hydrate growth met this effect in practice: growth was slower in its larger vessel, and the authors identify the lower thermal conductance per unit volume as a possible contributor. <a class="link" href="#src-3">[3]</a></p>
@@ -373,6 +430,76 @@
 <p>Taken together, the evidence does not support one rule for every vessel. It supports asking first which mechanism sets the limit.</p>
 <h3>What to Test First, and Why</h3>
 <p>The first trial should therefore target the mechanism you suspect, and its result should be judged by the outcome the process needs rather than by whether a chosen number was matched.</p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 492" class="cs-chart" role="img" aria-label="Schematic decision path: name the unacceptable failure, then test solids suspension, blending or shear, cooling, or gas supply, judge each by the outcome the process needs, choose the scale-up rule and check the other requirements.">
+<title>Schematic: from the unacceptable failure to the scale-up rule</title>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M400 54 V70 M104 86 V70 H696 V86 M301 70 V86 M499 70 V86"/>
+<path d="M104 382 V400 H696 V382 M301 382 V400 M499 382 V400 M400 400 V416"/>
+</g>
+<g fill="none" stroke="#1f8a83" stroke-width="2">
+<rect x="180" y="10" width="440" height="44" rx="6"/>
+<rect x="10" y="86" width="189" height="190" rx="6"/>
+<rect x="207" y="86" width="189" height="190" rx="6"/>
+<rect x="404" y="86" width="189" height="190" rx="6"/>
+<rect x="601" y="86" width="189" height="190" rx="6"/>
+</g>
+<g fill="none" stroke="#d0702f" stroke-width="2">
+<rect x="10" y="288" width="189" height="94" rx="6"/>
+<rect x="207" y="288" width="189" height="94" rx="6"/>
+<rect x="404" y="288" width="189" height="94" rx="6"/>
+<rect x="601" y="288" width="189" height="94" rx="6"/>
+<rect x="120" y="416" width="560" height="62" rx="6"/>
+</g>
+<g fill="currentColor" font-size="13" text-anchor="middle">
+<text x="400" y="37" font-size="15" font-weight="bold">Which Failure Would Make the New Tank Unacceptable?</text>
+<g font-size="14" font-weight="bold">
+<text x="104" y="110">Solids suspension</text>
+<text x="301" y="110">Blending or shear</text>
+<text x="499" y="110">Cooling</text>
+<text x="695" y="110">Gas supply</text>
+</g>
+<text x="104" y="138">Compare agitation</text>
+<text x="104" y="156">settings at intended</text>
+<text x="104" y="174">loading, incl. heavy</text>
+<text x="104" y="192">end; sample several</text>
+<text x="104" y="210">heights, one near</text>
+<text x="104" y="228">the base</text>
+<text x="301" y="138">Compare circulation</text>
+<text x="301" y="156">or shear conditions</text>
+<text x="499" y="138">If the reaction gives</text>
+<text x="499" y="156">off heat: before a</text>
+<text x="499" y="174">full-scale batch, find</text>
+<text x="499" y="192">how much heat and</text>
+<text x="499" y="210">gas, and how fast,</text>
+<text x="499" y="228">by calculation and</text>
+<text x="499" y="246">calorimetry; assess</text>
+<text x="499" y="264">the hazard first.</text>
+<text x="695" y="138">Check mass-transfer</text>
+<text x="695" y="156">coefficient; where</text>
+<text x="695" y="174">practicable, vary gas</text>
+<text x="695" y="192">flow and agitation</text>
+<text x="695" y="210">one at a time</text>
+<g font-weight="bold">
+<text x="104" y="309">Judge by</text>
+<text x="301" y="309">Judge by</text>
+<text x="499" y="309">Judge by</text>
+<text x="695" y="309">Judge by</text>
+</g>
+<text x="104" y="331">solids distribution</text>
+<text x="301" y="331">the product attribute</text>
+<text x="301" y="349">being controlled</text>
+<text x="499" y="331">batch temperature</text>
+<text x="499" y="349">profile</text>
+<text x="695" y="331">whether transfer meets</text>
+<text x="695" y="349">what the process</text>
+<text x="695" y="367">requires</text>
+<text x="400" y="442" font-size="15" font-weight="bold">Let the result choose the scale-up rule</text>
+<text x="400" y="465" font-size="14">Then verify those that apply at the chosen setting</text>
+</g>
+</svg>
+<figcaption><strong>Figure 2.</strong> Schematic decision path from the failure that matters to the trial, its acceptance check and the scale-up rule. If the reaction gives off heat, establish thermal safety before any full-scale batch. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-2">[2]</a><a class="link" href="#src-3">[3]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a></figcaption>
+</figure>
 <p>If you suspect suspension, that outcome is the distribution of solids, so agree what is acceptable before the trial begins. Then compare candidate agitation settings at the intended loading. Include the heavy end of the operating range, because tip-speed matching became less suitable in the simulations as loading rose. Sample at several heights and make sure one is near the base, where solids were predicted to accumulate when the Reynolds number was matched. <a class="link" href="#src-1">[1]</a> If the product depends instead on bulk blending or local shear, solids distribution is the wrong test. Compare circulation or shear conditions by the product attribute they are meant to control. <a class="link" href="#src-2">[2]</a></p>
 <p>A suspected cooling limit calls for a different kind of evidence, because an agitation setting may not be the main thing in question. If the reaction gives off heat, do not use a full-scale batch to find out whether the cooling is enough. When heat is produced faster than it is removed, the reaction can run away, and the risk can grow with scale because heat production follows volume while heat removal follows surface area. Establish how much heat and gas the reaction releases, and how fast, by calculation and calorimetry, and have the hazard assessed before the trial. <a class="link" href="#src-5">[5]</a></p>
 <p>Once thermal safety is established, check whether the proposed cooling arrangement holds the batch at the required temperature through the stage of concern, and use the temperature profile as the acceptance check. When comparing vessel designs, set the heat-transfer surface per unit volume of liquid side by side. The wall-area effect makes that comparison worthwhile wherever cooling depends on the vessel wall. <a class="link" href="#src-3">[3]</a></p>
