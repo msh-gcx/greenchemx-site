@@ -542,20 +542,18 @@ p {
   flex: none;
 }
 
-.brand__mark {
-  width: 2rem;
-  height: 2rem;
-  flex: none;
-  color: var(--accent);
+.brand__logo {
+  height: 2.5rem;
+  width: auto;
 }
 
-.brand__name {
-  color: var(--fg);
+.brand__logo--dark,
+[data-theme='dark'] .brand__logo--light {
+  display: none;
 }
 
-.brand__name em {
-  font-style: normal;
-  color: var(--accent);
+[data-theme='dark'] .brand__logo--dark {
+  display: block;
 }
 
 .nav__links {
@@ -945,11 +943,12 @@ p {
   }
 }
 
-/* The smallest screens keep the logo mark; the link still has its name. */
-@media (max-width: 23.4rem) {
-  .nav .brand__name {
-    position: absolute;
-    clip-path: inset(50%);
+/* Small screens keep the logo mark only; the image still carries the name. */
+@media (max-width: 29.99rem) {
+  .nav .brand__logo {
+    width: 2.24rem;
+    object-fit: cover;
+    object-position: left;
   }
 }
 
