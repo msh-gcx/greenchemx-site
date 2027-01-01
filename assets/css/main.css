@@ -548,8 +548,15 @@ p {
 }
 
 .brand__logo {
-  height: 3rem;
+  height: 2rem;
   width: auto;
+}
+
+.footer__about .brand__logo {
+  height: 4rem;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left;
 }
 
 .brand__logo--dark,
@@ -951,7 +958,7 @@ p {
 /* Small screens get the mark alone (the <picture> in the header); the image still carries the name. */
 @media (max-width: 29.99rem) {
   .nav .brand__logo {
-    height: 2.5rem;
+    height: 2.25rem;
   }
 }
 
