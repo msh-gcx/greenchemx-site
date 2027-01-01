@@ -355,6 +355,33 @@
 <h3>What the Pass Covered, and What the Fracture Adds</h3>
 <p>In the ASTM lap-shear method, the coupon is an overlapping joint between metal parts, prepared and loaded under controlled conditions. Within that configuration, the test can compare adhesives, primers and surface treatments. Outside it, the result needs care. A change in substrate or bonding process can change the result, and applying it to a different structural joint calls for an assessment of that joint. <a class="link" href="#src-1">[1]</a></p>
 <p>The returned part offers evidence that the coupon result cannot: its own fracture surface. That surface has to be read with caution, because it may record several stages of fracture. Castro Sousa and colleagues saw this when they loaded epoxy lap joints repeatedly. A crack could start within the adhesive, near the edge of the overlap, and later move to the interface, where the adhesive meets the substrate. The final surface could therefore include a different path from the one the crack took at the start. <a class="link" href="#src-4">[4]</a> On a returned part, then, fracture along the interface does not by itself show that the crack began there.</p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" class="cs-chart" role="img" aria-label="Schematic of a lap joint in which a crack starts within the adhesive near the overlap edge and later moves to the interface" font-size="14">
+<title>Schematic: a crack can start in the adhesive and later follow the interface</title>
+<text x="40" y="28" font-size="17" font-weight="bold" fill="currentColor">The Final Surface May Not Show Where the Crack Began</text>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="40" y="110" width="540" height="50"/>
+<rect x="220" y="220" width="540" height="50"/>
+<rect x="220" y="160" width="360" height="60" stroke-dasharray="3 3"/>
+</g>
+<text x="60" y="140" fill="currentColor">Substrate</text>
+<text x="660" y="250" fill="currentColor">Substrate</text>
+<text x="600" y="195" fill="currentColor">Adhesive layer</text>
+<path d="M220 190 L265 186 L305 194 L350 188 L390 196 L430 220" fill="none" stroke="#d0702f" stroke-width="4"/>
+<path d="M430 220 L580 220" fill="none" stroke="#1f8a83" stroke-width="5" stroke-dasharray="10 5"/>
+<circle cx="220" cy="190" r="7" fill="#d0702f"/>
+<g stroke="currentColor" stroke-width="1">
+<path d="M150 78 L217 184" fill="none"/>
+<path d="M505 300 L505 225" fill="none"/>
+</g>
+<text x="40" y="56" fill="currentColor" font-weight="bold">1. Start (solid line)</text>
+<text x="40" y="74" fill="currentColor">Within the adhesive, near the edge of the overlap</text>
+<text x="400" y="318" fill="currentColor" font-weight="bold">2. Later (dashed line)</text>
+<text x="400" y="338" fill="currentColor">Along the interface with the substrate</text>
+<text x="40" y="368" font-size="13" fill="currentColor">Schematic, not to scale. One possible crack history, not a rule.</text>
+</svg>
+<figcaption><strong>Figure 1.</strong> Schematic of one way a crack can grow in a lap joint: it starts within the adhesive and later moves to the interface, so the final surface can include a path the crack did not take at the start. <a class="link" href="#src-4">[4]</a></figcaption>
+</figure>
 <h3>Three Ways the Part Can Differ From the Coupon</h3>
 <p>If the visible crack path does not settle the cause, the next question is what could have made the part behave differently from the coupon. The evidence here covers three possibilities: how the joint was prepared, what it was exposed to and how it was loaded.</p>
 <p>Preparation is settled before the joint ever carries a load. FAA guidance on qualifying aircraft bonds covers surface preparation, handling before bonding, bondline thickness (the thickness of the adhesive layer) and cure, and all four are worth comparing between the production and qualification records. <a class="link" href="#src-2">[2]</a> To see what a change in surface preparation alone can do, researchers reporting to the FAA prepared bonded composite joints by different routes and measured how well they resisted a crack being pulled open. In the system they tested, some specimens were prepared with nylon peel ply, a fabric layer stripped off before bonding. These tended to fracture at the interface, and they resisted crack growth less than specimens made against a fluoropolymer bagging surface. Here the preparation route tended to change the crack path. Grit blasting did something less visible: it tended to increase resistance to opening fracture in the joints studied, while the broad fracture category stayed the same. <a class="link" href="#src-3">[3]</a> Sorting those fractures by category alone would have missed a real change in performance.</p>
@@ -362,6 +389,53 @@
 <p>The third difference is the load itself. A shear test mainly slides the bonded faces past each other, whereas a peel test is designed to pull them apart. The distinction matters in the aircraft bonding applications covered by the FAA guidance, where peel testing can reveal inadequate adhesion that a shear test may miss. <a class="link" href="#src-2">[2]</a> Repetition matters as well as direction. In the epoxy lap-joint study, the extent of interfacial fracture varied with the level of repeated loading, so the fracture pattern at one load level was a poor guide to the pattern at another. <a class="link" href="#src-4">[4]</a> Your service load history should therefore decide whether the investigation needs to reproduce opening loads, repeated loads or both.</p>
 <h3>What to Test First, and Why</h3>
 <p>Start with the returned joint, since it is the one specimen that has been through the service in question. Examine both mating fracture surfaces and trace changes in the crack path back toward the suspected origin. Mark where the crack appears to have run within the adhesive and where it appears to have followed the interface. Because a crack can move from one to the other as it grows, record your confidence in the origin separately from your confidence in the later path. <a class="link" href="#src-4">[4]</a></p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" class="cs-chart" role="img" aria-label="Schematic decision path for investigating a delaminated bond: returned joint, production records, reference tests, service exposure and loading, comparison with the returned part" font-size="14">
+<title>Schematic: order of investigation for a bond that passed qualification and delaminated in service</title>
+<text x="40" y="28" font-size="17" font-weight="bold" fill="currentColor">Work Backward from the Returned Joint</text>
+<g fill="none" stroke="#1f8a83" stroke-width="2">
+<rect x="40" y="48" width="720" height="68" rx="6"/>
+<rect x="40" y="144" width="720" height="68" rx="6"/>
+<rect x="40" y="240" width="720" height="68" rx="6"/>
+<rect x="40" y="504" width="720" height="68" rx="6"/>
+</g>
+<g fill="none" stroke="#d0702f" stroke-width="2">
+<rect x="40" y="356" width="230" height="112" rx="6"/>
+<rect x="285" y="356" width="230" height="112" rx="6"/>
+<rect x="530" y="356" width="230" height="112" rx="6"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M400 116 V142 M394 134 L400 142 L406 134"/>
+<path d="M400 212 V238 M394 230 L400 238 L406 230"/>
+<path d="M400 308 V332 M155 354 V332 H645 V354 M400 332 V354"/>
+<path d="M149 346 L155 354 L161 346 M394 346 L400 354 L406 346 M639 346 L645 354 L651 346"/>
+<path d="M155 468 V486 H645 V468 M400 468 V502 M394 494 L400 502 L406 494"/>
+</g>
+<g fill="currentColor" text-anchor="middle">
+<text x="400" y="76" font-weight="bold">1. Returned joint</text>
+<text x="400" y="100">Read both fracture surfaces and trace the crack toward its suspected origin</text>
+<text x="400" y="172" font-weight="bold">2. Records: production against qualification</text>
+<text x="400" y="196">Surface preparation, handling before bonding, bondline thickness, cure</text>
+<text x="400" y="268" font-weight="bold">3. Specimens</text>
+<text x="400" y="292">Original test as reference, beside a joint made by the production process</text>
+<text x="155" y="384" font-weight="bold">Heat and moisture</text>
+<text x="155" y="410">Compare heat alone</text>
+<text x="155" y="430">with heat plus moisture</text>
+<text x="155" y="450">at the same temperature</text>
+<text x="400" y="384" font-weight="bold">Temperature cycled</text>
+<text x="400" y="410">Test that cycle as a</text>
+<text x="400" y="430">separate exposure</text>
+<text x="645" y="384" font-weight="bold">Service load</text>
+<text x="645" y="410">Could open the bond:</text>
+<text x="645" y="430">opening or peel test</text>
+<text x="645" y="450">Recurred: repeated load</text>
+<text x="400" y="532" font-weight="bold">4. Back to the returned part</text>
+<text x="400" y="556">Compare initiation site and crack path, not only the final surface</text>
+</g>
+<text x="40" y="592" font-size="13" fill="currentColor">Schematic. Add only the exposures and loads the service history supports.</text>
+</svg>
+<figcaption><strong>Figure 2.</strong> Schematic of the order of investigation, from the returned joint through records and specimens to the exposures and loads the service history calls for, then back to the part. [2, 3, 4, 5]</figcaption>
+</figure>
 <p>With a suspected origin marked, turn to how the joint was made. Compare the production and qualification records before making any specimens, checking surface preparation, handling between preparation and bonding, bondline thickness and cure. <a class="link" href="#src-2">[2]</a> Then repeat the original qualification test as a reference, and set beside it a representative joint made by the documented production process. If the records point to a specific difference in preparation, vary that condition and hold the others steady, so that a change in the result can be tied to it. Compare how the specimens respond to loading as well as where they fracture. The composite-joint tests show why both are needed: resistance to crack growth can change even when the broad fracture category does not. <a class="link" href="#src-3">[3]</a></p>
 <p>If surface preparation is the condition in question, our <a class="link" href="https://greenchemx.com/surface-energy-calculator.html" rel="noopener">Surface Energy Calculator</a> turns contact angles into surface energy and an estimate of wetting, meaning how readily a liquid spreads over the surface.</p>
 <p>The service history then tells you which exposure and loading to add. If the part saw both heat and moisture, compare specimens exposed to heat alone with specimens held at the same temperature in the presence of moisture. Matching the temperature lets you see what the moisture adds, and the epoxy lap-joint study gives a reason to look: the two exposures produced different fracture patterns in its joints. <a class="link" href="#src-4">[4]</a> If the temperature cycled in service, test that cycle as a separate exposure, because repeated temperature changes can add stress of their own. <a class="link" href="#src-5">[5]</a> If the service load could open the bondline, include an opening or peel test suited to the joint. [2, 3] If the load recurred, include repeated loading at a level that reflects service. <a class="link" href="#src-4">[4]</a></p>

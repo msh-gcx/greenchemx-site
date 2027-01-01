@@ -344,7 +344,7 @@
       </ol>
       <h1>Introduced, Carried or Deposited: Tracing Wafer Contamination to Its Source</h1>
       <p class="lede">An inspection shows when wafer contamination was detected, not where it began. Six checks help separate where it was introduced, how it was carried and where it was deposited.</p>
-      <p class="article__meta mt-6">Semiconductors &#183; Dec 2026 &#183; 7 min read</p>
+      <p class="article__meta mt-6">Semiconductors &#183; Dec 2026 &#183; 8 min read</p>
     </div>
   </div>
 
@@ -356,6 +356,55 @@
 <p>When contamination departs from the line's normal pattern, engineers call it an excursion. It is easily treated as one event, but the investigation has to separate three:</p>
 <ul><li><strong>Introduction</strong> is the point where the material entered the process <a class="link" href="#src-2">[2]</a>.</li><li><strong>Transfer</strong> is the way it traveled to the wafer <a class="link" href="#src-1">[1]</a>.</li><li><strong>Deposition or reaction</strong> is the point where it settled on a surface or changed chemically <a class="link" href="#src-5">[5]</a>.</li></ul>
 <p>The enclosed carriers that move wafers between tools show how these events can fall at different steps. A carrier can pick up airborne molecules given off by processed wafers, or taken in from the enclosed space around a process tool. It can release them later, so an upstream step can affect a wafer that is exposed much later <a class="link" href="#src-1">[1]</a>. Even arrival on the wafer may not be the last event. Molecules that settle on wafer or equipment surfaces can react afterward, during plasma exposure, heating or ultraviolet exposure <a class="link" href="#src-5">[5]</a>.</p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 408" class="cs-chart" role="img" aria-label="Schematic: contamination is introduced, transferred, then deposited or reacted. A wafer carrier can pick up molecules and release them later. Inspection shows when a defect was detected, while the material may have entered at a different step.">
+<title>Schematic: introduction, transfer and deposition can fall at different steps</title>
+<g fill="none" stroke="#1f8a83" stroke-width="2">
+<rect x="20" y="46" width="220" height="96" rx="6"/>
+<rect x="290" y="46" width="220" height="96" rx="6"/>
+<rect x="560" y="46" width="220" height="96" rx="6"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="20" y="200" width="220" height="112" rx="6"/>
+<rect x="290" y="200" width="220" height="112" rx="6"/>
+<rect x="560" y="200" width="220" height="112" rx="6"/>
+</g>
+<g stroke="#1f8a83" stroke-width="3" fill="#1f8a83">
+<path d="M246 94 H272 M516 94 H542 M246 246 H272 M516 246 H542"/>
+<path d="M286 94 L272 87 V101 Z M556 94 L542 87 V101 Z M286 246 L272 239 V253 Z M556 246 L542 239 V253 Z" stroke="none"/>
+</g>
+<rect x="150" y="332" width="500" height="62" rx="6" fill="none" stroke="#d0702f" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="currentColor" font-size="14" text-anchor="middle">
+<text x="400" y="26" font-size="16" font-weight="bold">Three Events That Can Fall at Different Steps</text>
+<g font-size="15" font-weight="bold">
+<text x="130" y="76">Introduction</text>
+<text x="400" y="76">Transfer</text>
+<text x="670" y="76">Deposition or reaction</text>
+</g>
+<text x="130" y="104">where the material</text>
+<text x="130" y="124">entered the process</text>
+<text x="400" y="104">how it traveled</text>
+<text x="400" y="124">to the wafer</text>
+<text x="670" y="104">where it settled or</text>
+<text x="670" y="124">changed chemically</text>
+<text x="400" y="180" font-weight="bold">Example: an enclosed wafer carrier</text>
+<text x="130" y="226">Carrier can pick up</text>
+<text x="130" y="246">airborne molecules from</text>
+<text x="130" y="266">processed wafers or from</text>
+<text x="130" y="286">the enclosed space</text>
+<text x="130" y="306">around a process tool</text>
+<text x="400" y="240">It can release</text>
+<text x="400" y="260">them later</text>
+<text x="670" y="226">Molecules on a surface</text>
+<text x="670" y="246">can react later: plasma,</text>
+<text x="670" y="266">heating or ultraviolet</text>
+<text x="670" y="286">exposure</text>
+<text x="400" y="358">Inspection shows when a defect was detected.</text>
+<text x="400" y="380" font-weight="bold">The material may have entered at a different step.</text>
+</g>
+</svg>
+<figcaption><strong>Figure 1.</strong> Schematic of the three events an investigation has to separate, with the wafer carrier as an example of how they can fall at different steps. An inspection establishes when a defect was detected, while the material may have entered the process at a different step. [1, 2, 5]</figcaption>
+</figure>
 <p>Carriers are only one suspect. The industry roadmap for yield enhancement treats supplied materials, delivery equipment and reactions during processing as separate contributors <a class="link" href="#src-2">[2]</a>. Investigations in electronics packaging add equipment, handling, consumables, process liquids and cleanroom infrastructure <a class="link" href="#src-3">[3]</a>. With this many candidates, the useful question is what evidence can tell them apart.</p>
 <h3>What the Evidence Says</h3>
 <p>The published evidence shows which pathways are plausible. It does not establish the source of a specific excursion [1, 2]. Its value to an investigation is in showing where to look and what each method can miss.</p>
@@ -367,6 +416,72 @@
 <h3>What to Test First, and Why</h3>
 <p>Because the published work cannot name the source, the investigation has to compare exposures on the line itself. We would start with the wafer's route and the coverage of earlier inspections. What those two checks show decides which of the others to run, and in what order, because each of the others tests a particular pathway or a later reaction. All six draw on the documented pathways above [1, 2, 3, 5].</p>
 <p>Sampling carriers, gases and process liquids can expose people to hazardous chemicals. Hydrogen fluoride, for example, can severely damage the body <a class="link" href="#src-6">[6]</a>. Leave the sampling to qualified personnel, following the site's approved procedures for the chemicals and pressures involved.</p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 522" class="cs-chart" role="img" aria-label="Schematic decision path: reconstruct the wafer history and check the last good inspection, then use the results to choose among four pathway checks, then test the strongest candidate with a controlled split where possible.">
+<title>Schematic: six checks for tracing wafer contamination</title>
+<g fill="none" stroke="#1f8a83" stroke-width="2">
+<rect x="20" y="10" width="370" height="104" rx="6"/>
+<rect x="410" y="10" width="370" height="104" rx="6"/>
+<rect x="10" y="194" width="189" height="210" rx="6"/>
+<rect x="207" y="194" width="189" height="210" rx="6"/>
+<rect x="404" y="194" width="189" height="210" rx="6"/>
+<rect x="601" y="194" width="189" height="210" rx="6"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M205 114 V128 H595 V114 M400 128 V136"/>
+<path d="M400 166 V178 M104 194 V178 H696 V194 M301 178 V194 M499 178 V194"/>
+<path d="M104 404 V422 H696 V404 M301 404 V422 M499 404 V422 M400 422 V438"/>
+</g>
+<rect x="100" y="438" width="600" height="70" rx="6" fill="none" stroke="#d0702f" stroke-width="2"/>
+<g fill="currentColor" font-size="13" text-anchor="middle">
+<g font-size="14" font-weight="bold">
+<text x="205" y="34">1. Reconstruct the history</text>
+<text x="595" y="34">2. Check the last good inspection</text>
+</g>
+<text x="205" y="58">Tools, chambers, carriers, maintenance,</text>
+<text x="205" y="78">consumables: find exposures that differ</text>
+<text x="205" y="98">between wafers with similar routes</text>
+<text x="595" y="58">A clean result counts only if the method</text>
+<text x="595" y="78">covered the affected surface and could</text>
+<text x="595" y="98">have seen the feature.</text>
+<text x="400" y="155" font-size="14" font-weight="bold">Results of 1 and 2 decide which of 3 to 6 to run, and in what order</text>
+<g font-weight="bold">
+<text x="104" y="220">3. Carrier vs chamber</text>
+<text x="301" y="220">4. Contact, shedding</text>
+<text x="499" y="220">5. Supply vs outlet</text>
+<text x="695" y="220">6. Arrival vs reaction</text>
+</g>
+<text x="104" y="248">Compare shared-chamber</text>
+<text x="104" y="266">and shared-carrier</text>
+<text x="104" y="284">wafer pairs; sample</text>
+<text x="104" y="302">carrier gas; expose</text>
+<text x="104" y="320">matched witness wafers</text>
+<text x="104" y="338">in suspect and</text>
+<text x="104" y="356">reference carriers.</text>
+<text x="301" y="248">Check whether marks</text>
+<text x="301" y="266">line up with a</text>
+<text x="301" y="284">handling surface;</text>
+<text x="301" y="302">compare particle</text>
+<text x="301" y="320">shape and composition</text>
+<text x="301" y="338">with other candidates.</text>
+<text x="301" y="356">A shared element</text>
+<text x="301" y="374">shows compatibility</text>
+<text x="301" y="392">only.</text>
+<text x="499" y="248">If detected at outlet,</text>
+<text x="499" y="266">not in supply: check</text>
+<text x="499" y="284">timing and detection</text>
+<text x="499" y="302">limits first, then the</text>
+<text x="499" y="320">delivery path.</text>
+<text x="695" y="248">Depth-profile where</text>
+<text x="695" y="266">film sequence is kept;</text>
+<text x="695" y="284">compare before and</text>
+<text x="695" y="302">after suspect step</text>
+<text x="400" y="466" font-size="14" font-weight="bold">Where a controlled split is possible, test the strongest candidate</text>
+<text x="400" y="490">Change that one suspected exposure; keep the rest of the route comparable</text>
+</g>
+</svg>
+<figcaption><strong>Figure 2.</strong> Schematic of the order of the six checks: wafer history and earlier inspection coverage decide which pathway or later-reaction tests to run. Sampling belongs to qualified personnel following the site's approved procedures for the chemicals and pressures involved. [1, 2, 3, 4, 5, 6]</figcaption>
+</figure>
 <ol><li><strong>Reconstruct the History.</strong> Trace affected and unaffected wafers through the tools, chambers and carriers they used, including maintenance and consumable changes. The aim is to find an exposure that differs between wafers whose routes were otherwise similar. Any such difference is a candidate for further testing <a class="link" href="#src-2">[2]</a>.</li></ol>
 <ol><li><strong>Check the Last Good Inspection.</strong> A clean earlier result helps only if that inspection could have found the problem. Confirm that the method covered the affected surface and could have seen the feature. Otherwise, it cannot rule out prior contamination [2, 4].</li></ol>
 <ol><li><strong>Separate Carrier from Chamber.</strong> Compare wafers that share a chamber but not a carrier, then wafers that share a carrier but not a chamber. Sample the carrier atmosphere, and expose matched witness wafers in the suspect carrier and a reference carrier under comparable conditions. The two results answer different questions: the gas sample says what was in the sampled atmosphere, and the witness wafer says what reached a surface during that exposure [1, 5].</li></ol>

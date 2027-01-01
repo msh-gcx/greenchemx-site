@@ -356,6 +356,42 @@
 <p>Suppose the drawing for a new composite component carries a porosity limit inherited from an earlier one. The number looks settled, but on its own it does not say what it was based on. Before it decides which parts are accepted, someone has to ask whether it can be trusted on this part.</p>
 <p>The answer lies in the record behind the number. That record should show which material and manufacturing process the limit covered, which inspection procedure was used, and which regions and failure modes the supporting tests addressed. If any of this is missing, treat the inherited limit as a candidate for validation. <a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a></p>
 <p>One reason for caution is the quantity being limited. Bulk void content gives the share of the laminate taken up by voids, but not their size, shape or distribution. Two laminates can therefore give similar results even though one has pores dispersed within its fiber bundles and the other has voids concentrated along the interface between two plies. Where the voids form is influenced by the reinforcement architecture (how the fibers are arranged) and by the manufacturing route. If either changes, the same number may describe a different set of voids. <a class="link" href="#src-1">[1]</a></p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" class="cs-chart" role="img" aria-label="Schematic of two laminates with similar bulk void content: pores dispersed within fiber bundles in one, voids concentrated along one ply interface in the other" font-size="14">
+<title>Schematic: similar bulk void content, different void locations</title>
+<text x="40" y="28" font-size="17" font-weight="bold" fill="currentColor">Similar Bulk Void Content, Different Sets of Voids</text>
+<text x="40" y="66" font-weight="bold" fill="currentColor">Laminate A</text>
+<text x="40" y="86" fill="currentColor">Pores dispersed within fiber bundles</text>
+<text x="430" y="66" font-weight="bold" fill="currentColor">Laminate B</text>
+<text x="430" y="86" fill="currentColor">Voids concentrated between two plies</text>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M40 100 H370 V260 H40 Z M40 140 H370 M40 180 H370 M40 220 H370"/>
+<path d="M430 100 H760 V260 H430 Z M430 140 H760 M430 180 H760 M430 220 H760"/>
+<g stroke-width="1" stroke-dasharray="4 3">
+<ellipse cx="100" cy="120" rx="45" ry="15"/><ellipse cx="260" cy="120" rx="45" ry="15"/>
+<ellipse cx="160" cy="160" rx="45" ry="15"/><ellipse cx="310" cy="160" rx="45" ry="15"/>
+<ellipse cx="100" cy="200" rx="45" ry="15"/><ellipse cx="260" cy="200" rx="45" ry="15"/>
+<ellipse cx="160" cy="240" rx="45" ry="15"/><ellipse cx="310" cy="240" rx="45" ry="15"/>
+<ellipse cx="490" cy="120" rx="45" ry="15"/><ellipse cx="650" cy="120" rx="45" ry="15"/>
+<ellipse cx="550" cy="160" rx="45" ry="15"/><ellipse cx="700" cy="160" rx="45" ry="15"/>
+<ellipse cx="490" cy="200" rx="45" ry="15"/><ellipse cx="650" cy="200" rx="45" ry="15"/>
+<ellipse cx="550" cy="240" rx="45" ry="15"/><ellipse cx="700" cy="240" rx="45" ry="15"/>
+</g>
+</g>
+<g fill="#1f8a83">
+<circle cx="85" cy="118" r="4"/><circle cx="115" cy="124" r="4"/><circle cx="250" cy="122" r="4"/><circle cx="280" cy="117" r="4"/>
+<circle cx="150" cy="163" r="4"/><circle cx="180" cy="156" r="4"/><circle cx="300" cy="157" r="4"/><circle cx="325" cy="163" r="4"/>
+<circle cx="90" cy="203" r="4"/><circle cx="120" cy="197" r="4"/><circle cx="245" cy="196" r="4"/><circle cx="270" cy="204" r="4"/>
+<circle cx="145" cy="237" r="4"/><circle cx="175" cy="244" r="4"/><circle cx="295" cy="243" r="4"/><circle cx="325" cy="238" r="4"/>
+</g>
+<g fill="#d0702f">
+<ellipse cx="480" cy="180" rx="24" ry="6"/><ellipse cx="545" cy="180" rx="30" ry="7"/><ellipse cx="620" cy="180" rx="26" ry="6"/><ellipse cx="695" cy="180" rx="32" ry="7"/>
+</g>
+<text x="40" y="290" fill="currentColor">The single bulk number does not give size, shape or distribution.</text>
+<text x="40" y="316" font-size="13" fill="currentColor">Schematic cross-sections, not to scale. Void areas are not measured or matched.</text>
+</svg>
+<figcaption><strong>Figure 1.</strong> Schematic of two laminates that can give similar bulk void content although one has pores dispersed within its fiber bundles and the other has voids concentrated along a ply interface. <a class="link" href="#src-1">[1]</a></figcaption>
+</figure>
 <p>Another reason is the way the limit is enforced. If the shop-floor procedure judges parts by ultrasonic signal loss, the limit is only as good as the link between that signal and the voids the process produces. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-4">[4]</a> Even a sound link leaves the question of performance, which depends on which voids are present, where they lie and how the component is loaded. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-5">[5]</a> Published studies show how much those conditions matter.</p>
 <h3>Why Location, Loading and Inspection Matter</h3>
 <p>Start with location. One study of carbon fiber–epoxy laminates examined how porosity affects shear strength and failure. The authors ran short-beam tests, which load a small specimen so that its plies tend to slide past one another, and then cut sections through the failed specimens. The more porous specimens had lower shear strength, and the sections showed cracks linking voids within plies and along ply interfaces. <a class="link" href="#src-2">[2]</a> If sliding between plies, or interlaminar shear, is part of your governing failure mode, this is a reason to examine where voids cluster as well as how much void space there is. The study does not set an allowable for a specific component, however. That still needs representative testing. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-5">[5]</a></p>
@@ -363,6 +399,42 @@
 <p>Knowing which voids matter helps only if the inspection can recognize them. Here the carbon fiber–epoxy study offers a caution, because its authors did not read ultrasonic signal loss as porosity alone. Their interpretation of the pulse-echo signal, which is sent and received from the same side of the laminate, also accounted for losses at the surfaces and within the laminate itself. They named realistic void shapes and interactions between voids as areas where their model needed further development. The relationship between signal loss and porosity is therefore something to verify for your own production laminate and inspection setup. <a class="link" href="#src-2">[2]</a></p>
 <h3>What to Test First and Why</h3>
 <p>These findings suggest an order of work: choose where porosity matters on the part, check what the inspection sees there, and then test the material that the inspection would accept.</p>
+<figure class="cs-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" class="cs-chart" role="img" aria-label="Schematic decision path for validating a porosity limit: choose the detail, inspect twice, compare with sections or tomography, test accepted material, record the limit with its basis" font-size="14">
+<title>Schematic: order of work for validating an inherited porosity limit</title>
+<text x="40" y="28" font-size="17" font-weight="bold" fill="currentColor">From an Inherited Number to a Traceable Limit</text>
+<g fill="none" stroke="#d0702f" stroke-width="2" stroke-dasharray="7 4">
+<rect x="40" y="48" width="720" height="68" rx="6"/>
+</g>
+<g fill="none" stroke="#1f8a83" stroke-width="2">
+<rect x="40" y="144" width="720" height="68" rx="6"/>
+<rect x="40" y="240" width="720" height="68" rx="6"/>
+<rect x="40" y="336" width="720" height="68" rx="6"/>
+<rect x="40" y="432" width="720" height="88" rx="6" stroke-width="3"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M400 116 V142 M394 134 L400 142 L406 134"/>
+<path d="M400 212 V238 M394 230 L400 238 L406 230"/>
+<path d="M400 308 V334 M394 326 L400 334 L406 326"/>
+<path d="M400 404 V430 M394 422 L400 430 L406 422"/>
+</g>
+<g fill="currentColor" text-anchor="middle">
+<text x="400" y="76" font-weight="bold">Inherited limit: a candidate if its record is incomplete</text>
+<text x="400" y="100">Material and process, inspection procedure, regions and failure modes</text>
+<text x="400" y="172" font-weight="bold">1. Choose a production-representative detail</text>
+<text x="400" y="196">Where porosity is a concern, with specimens near the acceptance boundary</text>
+<text x="400" y="268" font-weight="bold">2. Check what the inspection sees</text>
+<text x="400" y="292">Inspect, repeat, then cut or scan; include areas the procedure accepts</text>
+<text x="400" y="364" font-weight="bold">3. Test material the inspection would accept</text>
+<text x="400" y="388">Loads and environment chosen around the governing failure mode</text>
+<text x="400" y="460" font-weight="bold">4. Record the limit with its basis</text>
+<text x="400" y="484">Material and process, regions, inspection procedure, structural evidence</text>
+<text x="400" y="506">Revisit if lay-up, cure, geometry or inspection could change the picture</text>
+</g>
+<text x="40" y="548" font-size="13" fill="currentColor">Schematic. Voids that can escape detection also belong in the structural evidence.</text>
+</svg>
+<figcaption><strong>Figure 2.</strong> Schematic of the order of work: choose where porosity matters, check what the inspection sees there, test what it would accept, and record the limit with its basis. Use extraction and protective equipment when cutting, and keep people clear when a specimen is loaded to failure. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-2">[2]</a><a class="link" href="#src-3">[3]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a><a class="link" href="#src-7">[7]</a></figcaption>
+</figure>
 <p>First, choose a production-representative detail from a region where the governing load or failure mode makes porosity a concern. It should use the material, lay-up and manufacturing process that the proposed rule will cover. Within that detail, select specimens near the acceptance boundary, so that the evidence addresses the condition the rule would allow. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-5">[5]</a> Where the limit is written as bulk void content, our <a class="link" href="https://greenchemx.com/composite-laminate-calculator.html" rel="noopener">Composite Laminate Calculator</a> gives void content and fiber volume from measured densities and thickness.</p>
 <p>Next, inspect the detail with the intended production procedure, then repeat the inspection to see whether it reaches the same acceptance decision in the regions that matter. Do this before any specimen is cut, because a sectioned specimen cannot be inspected again as it was. Then compare the indications with sections or X-ray computed tomography. The comparison should establish where the voids lie, what shapes they take and whether they are dispersed or clustered. Include areas the procedure would accept as well as areas with clear indications, since the accepted areas show what the rule lets through. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-6">[6]</a></p>
 <p>Plan this step with its hazards in mind. Cutting or grinding a cured laminate produces fine dust that can be inhaled, so use extraction and suitable protective equipment. <a class="link" href="#src-7">[7]</a> Run tomography under your facility's radiation-safety rules.</p>
