@@ -770,6 +770,8 @@
     initForm();
     initAccount();
     initAdvisor();
+    // The same search box on the Tools page (the advisor starts its own).
+    if (!document.querySelector('[data-advisor]') && document.querySelector('[data-advisor-search]')) initAdvisorSearch(document);
 
     var yearEl = document.querySelectorAll('[data-year]');
     yearEl.forEach(function (el) {
