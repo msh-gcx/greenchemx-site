@@ -543,10 +543,6 @@ p {
 }
 
 /* The wrapper must not take a gap of its own. */
-.brand source {
-  display: none;
-}
-
 .brand picture {
   display: contents;
 }
