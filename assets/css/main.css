@@ -1188,17 +1188,7 @@ body.nav-open {
     font-size: 1.0625rem;
   }
 
-  .hero__proof {
-  color: #c6d6dc;
-  max-width: 56ch;
-  margin-top: var(--sp-6);
-}
-
-.hero__proof .link {
-  color: #fff;
-}
-
-.hero__actions {
+  .hero__actions {
     margin-top: var(--sp-6);
   }
 
@@ -1219,6 +1209,16 @@ body.nav-open {
   font-size: var(--step-1);
   max-width: 48ch;
   margin-top: var(--sp-5);
+}
+
+.hero__proof {
+  color: #c6d6dc;
+  max-width: 56ch;
+  margin-top: var(--sp-6);
+}
+
+.hero__proof .link {
+  color: #fff;
 }
 
 .hero__actions {
