@@ -543,6 +543,10 @@ p {
 }
 
 /* The wrapper must not take a gap of its own. */
+.brand source {
+  display: none;
+}
+
 .brand picture {
   display: contents;
 }
@@ -955,10 +959,21 @@ p {
   }
 }
 
-/* Small screens get the mark alone (the <picture> in the header); the image still carries the name. */
+.mobile-nav__account {
+  display: none;
+}
+
 @media (max-width: 29.99rem) {
   .nav .brand__logo {
-    height: 2.25rem;
+    height: 1.375rem;
+  }
+
+  .nav__account {
+    display: none;
+  }
+
+  .mobile-nav__account {
+    display: flex;
   }
 }
 
@@ -1874,85 +1889,25 @@ legend {
 
 /* ==========================================================================
    Scroll reveal — opacity + transform only, never layout properties.
-   Gated on .has-js so the content is never hidden from a browser that
+   Gated on .has-reveal, set by main.js, so the content is never hidden from a browser that
    cannot un-hide it again.
    ========================================================================== */
 
-.has-js [data-reveal] {
+.has-reveal [data-reveal] {
   opacity: 0;
   transform: translateY(22px);
   transition: opacity 700ms var(--ease-reveal), transform 700ms var(--ease-reveal);
   transition-delay: var(--reveal-delay, 0ms);
 }
 
-.has-js [data-reveal].is-visible {
+.has-reveal [data-reveal].is-visible {
   opacity: 1;
   transform: none;
 }
 
-/* Scroll-linked fades: blocks fade in as they arrive and out as they pass under
-   the header. Browsers without view timelines keep the one-time reveal above.
-   Articles and the enquiry form stay still, for reading and typing. */
 @media screen and (prefers-reduced-motion: no-preference) {
   @view-transition {
     navigation: auto;
-  }
-
-  @supports (animation-timeline: view()) and (animation-range: entry 0% cover 25%) {
-    .has-js [data-reveal] {
-      opacity: 1;
-      transform: none;
-      transition: none;
-    }
-
-    .section-head,
-    .split > [data-reveal]:not(.detail__body, .detail__aside, .notes, :has(form)),
-    .detail__aside,
-    .detail__body > p,
-    .detail__cols > div,
-    .row,
-    .process__step,
-    .accordion > details,
-    .article,
-    .notes > div,
-    .cta-band__inner {
-      animation: scroll-in linear both, scroll-out linear forwards;
-      animation-timeline: view(block 6rem 0px);
-      animation-range: entry 0% cover 25%, exit 40% exit 100%;
-    }
-
-    .hero__inner,
-    .page-head > .container {
-      animation: scroll-out linear both;
-      animation-timeline: scroll();
-      animation-range: 12rem 36rem;
-    }
-
-    /* Tall blocks hold until most of the block has been read. */
-    .detail__aside,
-    .detail__cols > div,
-    .notes > div {
-      animation-range: entry 0% cover 25%, exit 60% exit 100%;
-    }
-
-    /* Keyboard focus must never land on faded content. */
-    :is(.section-head, .split > [data-reveal], .detail__aside, .detail__body > p, .detail__cols > div, .row, .process__step, .accordion > details, .article, .notes > div, .cta-band__inner, .hero__inner, .page-head > .container):has(:focus-visible) {
-      animation: none;
-    }
-  }
-}
-
-@keyframes scroll-in {
-  from {
-    opacity: 0;
-    transform: translateY(28px);
-  }
-}
-
-@keyframes scroll-out {
-  to {
-    opacity: 0;
-    transform: translateY(-14px);
   }
 }
 
@@ -1994,7 +1949,7 @@ legend {
     scroll-behavior: auto !important;
   }
 
-  .has-js [data-reveal] {
+  .has-reveal [data-reveal] {
     opacity: 1;
     transform: none;
   }
@@ -2081,6 +2036,11 @@ legend {
 }
 
 /* Section intros share the ruled lists' column line. */
+.section-head h2,
+.cta-band h2 {
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+}
+
 @media (min-width: 56rem) {
   .section-head--split,
   .split--top {
@@ -2093,6 +2053,32 @@ legend {
 .section-head + .rows,
 .section-head + .accordion {
   margin-top: calc(var(--sp-3) * -1);
+}
+
+/* Two published pieces side by side, so they do not read as a third list. */
+.rows--feature {
+  border-top: 0;
+}
+
+.rows--feature .row {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  border-top: 2px solid var(--accent);
+  border-bottom: 0;
+}
+
+.rows--feature .row h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--step-3);
+}
+
+@media (min-width: 56rem) {
+  .rows--feature {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--sp-8);
+  }
 }
 
 .footer__col h2 {

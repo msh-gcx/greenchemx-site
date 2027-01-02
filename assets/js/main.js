@@ -262,6 +262,9 @@
       return;
     }
 
+    // Hide only once this script is here to un-hide.
+    document.documentElement.classList.add('has-reveal');
+
     var observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -508,6 +511,11 @@
       }
       link.href = member ? url.origin + '/account' : signIn;
       link.lastChild.textContent = member ? 'Account' : 'Sign In';
+      var inMenu = document.querySelector('.mobile-nav__account');
+      if (inMenu) {
+        inMenu.href = link.href;
+        inMenu.textContent = link.lastChild.textContent;
+      }
     }
 
     show();
@@ -607,7 +615,7 @@
         status.append('No tool matches. See ');
         add(status, 'all tools', 'tools.html');
         status.append(', or ');
-        add(status, 'describe the problem to us', 'contact.html#from=tool-advisor');
+        add(status, 'describe the question', 'contact.html#from=tool-advisor');
         status.append('.');
       }
       if (missing) {
